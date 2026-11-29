@@ -17,10 +17,13 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 
 ## İlerleme günlüğü
 - 2026: 8/8 tamam. Sonuç belgesi olanlar: 001 Alaşehir, 002 Balıkesir, 003 Bodrum, 008 Trabzon. Sonucu arşivde olmayanlar: 004 Keçiören, 005 Kuşadası, 006 Muğla, 007 Samsun.
+- 2025: 5/5 tamam. Sonuçlu: 003 Dışişleri Şehitleri Anıtı, 004 Kadıköy Belediyesi. Sonuçsuz: 001 Biga, 002 Bursa Setbaşı, 005 Trabzon Ortahisar.
 
 ## Arşivde tespit edilen sorunlar
 - Kullanıcının yerinde açtığı 1_/3_/4_ klasörlerindeki bazı dosyalar yanlış sınıflanmış (zemin etüdü "rapor", yol kotu tutanağı "tutanak" sayılmış). Paylaşım ağacında içeriğe göre düzeltildi.
 - 2026007_samsun/5_projeler içindeki proje rumuzları Balıkesir (2026002) kazananlarıyla aynı → yanlış klasör olabilir.
+- 2025005_trabzon_ortahisar/2_soru_yanit içindeki dosyalar 2026008 Trabzon Kültür Merkezi'ne ait.
+- 2025004_kadikoy/4_tutanak: her tutanak 3 kopya (orijinal, kopya_2, kopya_3).
 
 ## Yöntem notları
 - Klasör başına: 1_/2_/3_/4_ alt klasörlerinin doğrudan çocukları + kök listelenir (sartname_ekleri ve 5_projeler atlanır).
