@@ -1,0 +1,244 @@
+# Yarışma Arşivi Özeti
+
+Toplam işlenen yarışma: **16** · Sonucu arşivde olan: **8**
+
+
+## 2026
+
+### 2026008 — Trabzon Büyükşehir Belediyesi Kültür ve Sanat Merkezi Ulusal Mimari Proje Yarışması
+- **İdare:** Trabzon Büyükşehir Belediyesi, Fen İşleri Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal, tek kademeli mimari proje yarışması
+- **Takvim:** ilan: 2026-05-08; soru_son: 2026-06-03; cevap_ilan: 2026-06-09; yer_gorme_son: 2026-06-26 17:00; teslim: 2026-08-05 18:30; posta_son: 2026-08-07 18:30; juri_baslangic: 2026-08-13; kolokyum_odul: Sonra açıklanacak
+- **Ödüller:** 1: 2.000.000 TL; 2: 1.500.000 TL; 3: 1.000.000 TL; mansiyon: 5 x 600.000 TL; satin_alma: Toplam 600.000 TL
+- **Asli jüri:** Semra Uygur (Mimar, Jüri Başkanı), Melike Altınışık (Mimar), Prof. Dr. Ahmet Can Altunışık (İnşaat Mühendisi), Prof. Dr. Ahmet Melih Öksüz (Mimar), Cem Sorguç (Mimar)
+- **Kazananlar:**
+  - 1. Ödül (21086): Buğrahan Miraç Eser (Mimar, ekip temsilcisi), T. Didem Altun (Mimar), Yenal Akgün (Mimar), Hikmet Gökmen (Mimar)
+  - 2. Ödül (65931): Fatih Yavuz (Y. Mimar, ekip temsilcisi), Ömer Emre Şavural (Mimar), Emre Yetkin (Mimar)
+  - 3. Ödül (52837): Bilge Altuğ Polat (Mimar, ekip temsilcisi), Demet Dinçer (Dr. Mimar), Mehmet Metin Polat (Y. Mimar)
+  - 1. Mansiyon (18634): Regaip Adem (Mimar, ekip temsilcisi), Berkay Türk (Mimar), Ahmet Vehbi Yılmaz (İnşaat Mühendisi), Bülent Çanakçı (Elektrik Mühendisi), Ali Yüzüak (Makine Mühendisi), Müge Özikinci (Peyzaj Mimarı)
+  - 2. Mansiyon (31580): Sacit Arda Karaatlı (Mimar, ekip temsilcisi), Lebriz Atan Karaatlı (Mimar), Okan Taşğın (Mimar)
+  - 3. Mansiyon (29831): Kerim Miskavi (Mimar)
+  - 4. Mansiyon (94372): İbrahim Güney Gültekin (Mimar, ekip temsilcisi), Sezgin Karaman (Peyzaj Mimarı), Mehmet Kılıç (İnşaat Mühendisi), Ali Serkan Kasap (Makine Mühendisi), Onur Yüksel (Elektrik-Elektronik Mühendisi)
+  - 5. Mansiyon (84397): İbrahim Tolga Han (Mimar, ekip temsilcisi), Kerem Ganiç (Y. Mimar), Mert Kalkan (Y. Mimar), Gizem Ulukardeşler (Mimar), Prof. Dr. Ozan Önder Özener (Y. Mimar)
+  - Satın Alma (73195): Mehmet Ziya İmren (Mimar, ekip temsilcisi), Onur Yüncü (Mimar), Tamara Nazari İmren (Mimar), Kübra Yalçınkaya (Mimar)
+  - Satın Alma (16027): Kerem Meral (Mimar, ekip temsilcisi), Gözde İrem Cebir Meral (Dr. Mimar), Emine Zeynep Azman (Yüksek Şehir Plancısı)
+  - Satın Alma (27385): Güzin Şeyma Haliloğlu (Mimar, ekip temsilcisi), Cemal Azmi Gedikoğlu (Mimar), Burak Koç (Mimar), Selahattin Özdeniz (Elektrik Mühendisi), Çağdaş Tunç (İnşaat Mühendisi), Ender Sönmez (Makine Mühendisi), Gözde Yavaş Baba (Peyzaj Yüksek Mimarı)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1jLKVZqZE6_YSnaum3OrWufpRMqruCxVn
+- _Not: raporlar.pdf sonuç listesiyle başlıyor; jüri raporu değil, ödül alan ekipler/proje raporları derlemesi olabilir. Ayrı jüri raporu/tutanağı arşivde görünmüyor._
+
+### 2026007 — Samsun Büyükşehir Belediyesi Hizmet Binası, Kültür Merkezi, Cami, Kentsel Tasarım ve Mimari Proje Yarışması
+- **İdare:** Samsun Büyükşehir Belediyesi (TMMOB Mimarlar Odası Samsun Şubesi işbirliğiyle)  
+- **Tür:** Serbest, ulusal, iki aşamalı proje yarışması
+- **Takvim:** ilan: 2026-03-09; a1_soru_son: 2026-03-27; a1_cevap: 2026-03-30; a1_teslim: 2026-05-11 18:00; a1_kargo: 2026-05-14 18:00; a1_juri: 2026-05-21; a2_ilan: 2026-06-01; a2_yer_gorme_son: 2026-06-12; a2_soru_son: 2026-06-17; a2_cevap: 2026-06-20; a2_teslim: 2026-07-28 18:00; a2_kargo: 2026-07-31; a2_juri: 2026-08-06; kolokyum_odul: Daha sonra açıklanacak
+- **Ödüller:** 1: 2.500.000 TL; 2: 1.500.000 TL; 3: 1.000.000 TL; mansiyon: 5 x 500.000 TL; satin_alma: Toplam 500.000 TL; ikinci_asama_on_odeme: Her ekibe 150.000 TL (ödülden mahsup)
+- **Asli jüri:** Faruk Bozkurt Gürsoytrak (Mimar), Semra Uygur (Y. Mimar), Prof. Dr. Derya Oktay (Mimar & Kentsel Tasarımcı, Fenerbahçe Üniv.), Alişan Çırakoğlu (Mimar), Can Kubin (Y. Şehir Plancısı), Ergün Tercanlı (İnşaat Mühendisi), Cemil Aktaş (Peyzaj Mimarı)
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1sKuasPXhuXKuSOIAd2HRZLvkAMS4WWG6
+- _Not: Yerindeki 5_projeler klasöründeki proje rumuzları (1. ÖDÜL 03971, SATIN ALMA 73945, 29310) Balıkesir 2026002 kazananlarıyla eşleşiyor; yanlış klasöre konmuş olabilir — kontrol edilmeli. Ayrıca 'Samsun BB Organizasyon Şeması.pdf' şartname ekidir._
+
+### 2026006 — Muğla Büyükşehir Belediyesi Sosyal, Kültürel ve İdari Hizmetler Binası Mimari Proje Yarışması
+- **İdare:** T.C. Muğla Büyükşehir Belediyesi, Etüt ve Projeler Dairesi Başkanlığı  
+- **Tür:** Serbest, tek aşamalı, ulusal mimari proje yarışması
+- **Takvim:** ilan: 2026-05-08; soru_son: 2026-06-01; cevap_ilan: 2026-06-15; teslim: 2026-08-10 17:00; kargo_son: 2026-08-12 17:00; juri_baslangic: 2026-08-24; kolokyum_odul: Sonuç ilanıyla açıklanacak
+- **Ödüller:** 1: 1.300.000 TL; 2: 1.000.000 TL; 3: 800.000 TL; mansiyon: 5 x 600.000 TL (eşdeğer); satin_alma: Toplam 800.000 TL
+- **Asli jüri:** Prof. Dr. Hüseyin L. Kahvecioğlu (Mimar), Prof. Dr. Öncü Başoğlan Avşar (Mimar), Alper Sinan Timoçin (Mimar), Niyazi Parlar (İnşaat Mühendisi), Suat Selvi (Mimar)
+- **Kazananlar:** — Arşivde sonuç tutanağı/raporu yok
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1eh5-rSoyeWrJDO6itgk2LjBVbVCtpBqQ
+- _Not: Yerinde 4_tutanak/3_rapor içindeki 'Plankote-Yol Kotu Tutanağı' ve 'Zemin Etüt Raporu' aslında şartname ekidir._
+
+### 2026005 — Kuşadası Belediyesi Hizmet Binası Mimari Proje Yarışması
+- **İdare:** Kuşadası Belediyesi, Özel Kalem Müdürlüğü (Aydın)  
+- **Tür:** Serbest, tek aşamalı, ulusal mimari proje yarışması
+- **Takvim:** ilan: 2026-05-08; soru_son: 2026-06-12 23:59; cevap_ilan: 2026-06-30; teslim: 2026-09-01 18:00; posta_son: 2026-09-04 18:00; juri_baslangic: 2026-09-14; kolokyum_odul: Sonra açıklanacak
+- **Ödüller:** 1: 1.500.000 TL; 2: 1.250.000 TL; 3: 1.000.000 TL; mansiyon: 3 x 500.000 TL; satin_alma: Toplam 2.000.000 TL
+- **Asli jüri:** Prof. Dr. Celal Abdi Güzer (Mimar, Jüri Başkanı), Prof. Dr. Ayhan Usta (Mimar), Prof. Dr. Hüseyin Kahvecioğlu (Mimar), Doç. Dr. Ülkü İnceköse (Mimar), Aslı Odabaşı (Y. İnşaat Mühendisi)
+- **Kazananlar:** — Arşivde sonuç tutanağı/raporu yok (jüri 14.09.2026'da başlamış olmalı) — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1R_oeUa1DbaOr7DZgtmJC5n0AY2q-w0xx
+- _Not: Yerinde 3_rapor ('2699-5 tüm rapor' = zemin etüdü) ve 4_tutanak ('yol kotu tutanağı') dosyaları şartname ekidir._
+
+### 2026004 — Ankara Keçiören Belediyesi Fatih Stadı Alanı Tasarımı Fikir Projesi Yarışması
+- **İdare:** Keçiören Belediyesi (Ankara)  
+- **Tür:** Serbest, ulusal, tek aşamalı fikir projesi yarışması (öğrenci kategorisi dahil)
+- **Takvim:** ilan: 2026-01-30; soru_son: 2026-02-28; cevap_ilan: 2026-03-09; teslim: 2026-04-09 17:00 (dijital); juri_baslangic: 2026-04-11; kolokyum_odul: Sonradan ilan edilecek
+- **Ödüller:** esdeger_odul: 3 x 1.000.000 TL; esdeger_mansiyon: 3 x 600.000 TL; satin_alma: Toplam 600.000 TL; ogrenci: 10 x 60.000 TL (toplam 600.000 TL)
+- **Asli jüri:** Melike Altınışık (Mimar, Jüri Başkanı), Kutlu İnanç Bal (Mimar), Prof. Dr. Fatma Cânâ Bilsel (Mimar, ODTÜ), Prof. Dr. Celal Abdi Güzer (Mimar, ODTÜ), Dr. Öğr. Üyesi Oktan Nalbantoğlu (Peyzaj Mimarı, Bilkent), Murat Tabanlıoğlu (Mimar), Semra Uygur (Mimar)
+- **Kazananlar:** — Arşivde sonuç tutanağı/raporu yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/12LnJH_ibhzKzs_YZ63ZehtvY7z5NvuZM
+
+### 2026003 — Bodrum Değirmenburnu Tarihi Yel Değirmenleri ve Yakın Çevresi Fikir Projesi Yarışması
+- **İdare:** Bodrum Belediyesi (Mimarlar Odası Bodrum Temsilciliği desteğiyle)  
+- **Tür:** Serbest, ulusal, tek aşamalı fikir yarışması
+- **Takvim:** ilan: 2026-03-25; soru_son: 2026-04-15; cevap_ilan: 2026-04-24; teslim: 2026-06-30; posta_son: 2026-07-03; juri_baslangic: 2026-07-16 (fiilen 2026-07-08); kolokyum_odul: 2026-08-01
+- **Ödüller:** esdeger_odul: 3 x 1.000.000 TL; esdeger_mansiyon: 5 x 500.000 TL
+- **Asli jüri:** Prof. Dr. Zeynep Ş. Enlil (Şehir Plancısı, Jüri Başkanı), Evren Başbuğ (Y. Mimar), Prof. Dr. Deniz Dokgöz (Mimar), Ahmet İğdirligil (Y. Mimar), Hüseyin Sinan Omacan (Y. Mimar), Aslı Özbay (Y. Mimar), Münire Sağat (Peyzaj Mimarı)
+- **Kazananlar:**
+  - Eşdeğer Ödül (94831): Zeynep Altınbaşlı (Y. Mimar, ekip temsilcisi), Tuna Han Koç (Mimar)
+  - Eşdeğer Ödül (94725): M. Batu Kepekçioğlu (Y. Mimar, ekip temsilcisi), Ömer Akman (Y. Peyzaj Mimarı), Nihan Balkan (Y. Şehir Plancısı), Emre Söylemez (Y. Şehir Plancısı), Begüm Diker (Y. Mimar), Laçin Karaöz (Y. Mimar), Nilüfer Baturayoğlu (Y. Mimar, Restorasyon Uzmanı), Abdüllatif Sarıkaya (Y. Mimar), Beyza Öztürk (Peyzaj Mimarı), Esra Nur Aras (Mimar), Mustafa Haki Eraslan (Mimar)
+  - Eşdeğer Ödül (31580): Sacit Arda Karaatlı (Mimar, ekip temsilcisi), Lebriz Atan Karaatlı (Mimar)
+  - Eşdeğer Mansiyon (96253): Mehmet Erdönmez (Mimar, ekip temsilcisi), Ayça Bel, Aslıhan Kumru, Batuhan Kumru
+  - Eşdeğer Mansiyon (25713): Emre Özcan (Mimar, ekip temsilcisi)
+  - Eşdeğer Mansiyon (31976): Sevgi Türkkan Sroka (Mimar, ekip temsilcisi), Çağrı Helvacıoğlu Aydoğu, Beyza Ertek, Ece Engin, Bükre Pazar
+  - Eşdeğer Mansiyon (48615): Fuat Arabacı (Mimar, ekip temsilcisi)
+  - Eşdeğer Mansiyon (46925): Burak Pelenk (Mimar), Nisa Turna Taşdemir (Peyzaj Mimarı), Beyza Erdoğan (Şehir Bölge Tasarımcısı)
+  - Satın Alma (25714): Gencay Çubuk (Mimar, ekip temsilcisi), Şükrü Köse (Mimar), Helin Gündem (Mimar)
+  - Satın Alma (73014): Hüseyin Öztürk (Peyzaj Mimarı, ekip temsilcisi), Selçuk Aksoy (Peyzaj Mimarı)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1fI3q-eaOPhRDwztuoFkT0Rha__5UdDyz
+- _Not: Şartnamede satın alma bedeli belirtilmemiş; jüri 2 satınalma vermiştir. Ek_4'te 'açılabilir' zarflı ~45 katılımcının kimlikleri de var._
+
+### 2026002 — Balıkesir Cumhuriyet Meydanı Sosyal Merkezi Mimari Proje Yarışması
+- **İdare:** Balıkesir Büyükşehir Belediyesi, Fen İşleri Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal mimarlık yarışması
+- **Takvim:** ilan: 2026-02-06; soru_son: 2026-03-02; cevap_ilan: 2026-03-07; teslim: 2026-05-05; kargo_son: 2026-05-07; juri_baslangic: 2026-05-09; sonuc_tutanak_tarihi: 2026-06-28; kolokyum_odul: İlan edilecek
+- **Ödüller:** 1: 1.500.000 TL; 2: 1.250.000 TL; 3: 1.000.000 TL; mansiyon: 3 x 500.000 TL; satin_alma: Toplam 400.000 TL
+- **Asli jüri:** Prof. Dr. Yusuf Yıldız (Mimar, Jüri Başkanı), Ceren Ayata (Mimar, Şehir Plancısı), Hayri Sinan Balcı (Mimar), Gürkan Özcan (İnşaat Mühendisi, İMO Balıkesir Şube Başkanı), Sıddık Güvendi (Mimar)
+- **Kazananlar:**
+  - 1. Ödül (03971): Can Kalınsazlıoğlu
+  - 2. Ödül (17362): Regaip Adem
+  - 3. Ödül (31065): Ebru Yılmaz
+  - 1. Mansiyon (14705): İsmail Kocataş
+  - 2. Mansiyon (29310): İlker Fatih Özorhon
+  - 3. Mansiyon (92740): Efe Kurtoğlu
+  - Satın Alma (19250): Bahadır Kantarcı
+  - Satın Alma (70315): Furkan Şanlı
+  - Satın Alma (73945): Berkayhan Soybora
+  - Satın Alma (52981): İbrahim Güney Gültekin
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1hH8n_U6KZZtgK1ARZhPEI_65QxcjQf3y
+
+### 2026001 — Alaşehir Kent Merkezi Kentsel Tasarım Projesi Yarışması
+- **İdare:** Alaşehir Belediyesi (Manisa)  
+- **Tür:** Serbest, ulusal, iki kademeli kentsel tasarım yarışması
+- **Takvim:** ilan: 2026-04-17; k1_soru_son: 2026-05-09 18:00; k1_cevap: 2026-05-15; k1_teslim: 2026-06-25 23:59; k1_juri: 2026-07-04; k2_ilan: 2026-07-13; k2_soru_son: 2026-07-26 17:00; k2_cevap: 2026-07-31; yer_gorme_son: 2026-07-31 17:00; k2_teslim: 2026-08-24 17:00; posta_son: 2026-08-27 17:00; k2_juri: 2026-08-31; sonuc_ilan: 2026-09-05; kolokyum_odul: Web sitesinden duyurulacak
+- **Ödüller:** 1: 1.250.000 TL; 2: 1.000.000 TL; 3: 800.000 TL; mansiyon: 3 x 400.000 TL (eşdeğer)
+- **Asli jüri:** Mehmet Nazım Özer (Y. Şehir Plancısı, Jüri Başkanı), İsa Eren Akbıyık (Y. Peyzaj Mimarı), Prof. Dr. Yenal Akgün (Y. Mimar), Hatice Büşra Al Özdilek (Y. Mimar), Melis Varkal Deligöz (Y. Mimar), Prof. Dr. Erhan Vecdi Küçükerbaş (Y. Peyzaj Mimarı), Prof. Dr. Murat Cemal Yalçıntan (Y. Şehir Plancısı)
+- **Kazananlar:**
+  - 1. Ödül (46917): Burak Mangut (ekip temsilcisi), Hüseyin Ali Korkut, Tuğçe Taşlıcalı, Feyza Kekeç
+  - 2. Ödül (21746): Alper Tüfekçioğlu (ekip temsilcisi), Kutlu Bal, Okan Can, Hakan Evkaya, Gizem Karabaycan
+  - 3. Ödül (50481): Furkan Şanlı (ekip temsilcisi), Nagihan Damgacı, Beril Güleç, Sude Çetinkaya
+  - Eşdeğer Mansiyon (21563): Orhan Ersan (ekip temsilcisi), Deniz Dokgöz, Ferhat Hacıalibeyoğlu, Selen Özdoğan, Gökay Karakalpakoğulları
+  - Eşdeğer Mansiyon (73869): Mehmet Karaca (ekip temsilcisi), Şafak Sakçak, Can Gölgelioğlu, Elif Karaca, Yeliz Alevsaçanlar
+  - Eşdeğer Mansiyon (18378): Berrenur Yalçın (ekip temsilcisi), Berfin Yıldız, Fatma Betül Hakyemez, Mehmet Emin Sarıhan, Rafet Barkın Sarıhan, Sedef Ülkü Yıldırım
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/146DjAYU3ZS_hWRuAbFQd8FhDxA9K83Xh
+
+
+## 2025
+
+### 2025005 — Trabzon Ortahisar Sanayi Mahallesi Kentsel Tasarım Fikir Yarışması
+- **İdare:** Trabzon Büyükşehir Belediyesi, İmar ve Şehircilik Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal, tek kademeli kentsel tasarım fikir yarışması
+- **Takvim:** ilan: 2025-11-12; soru_son: 2025-12-10 17:00; cevap_ilan: 2025-12-17; teslim: 2026-04-14 17:00; posta_son: 2026-04-17 17:00; juri: 2026-04-24 – 2026-05-04; sonuc_ilan: 2026-05-06; kolokyum_odul: İdarece duyurulacak
+- **Ödüller:** 1: 1.500.000 TL; 2: 1.250.000 TL; 3: 1.000.000 TL; mansiyon: 3 x 500.000 TL
+- **Asli jüri:** Prof. Dr. Şevkiye Şence Türk (Şehir Plancısı, İTÜ, Jüri Başkanı), Doç. Dr. Deniz Aslan (Mimar), Ömer Selçuk Baz (Mimar), Bünyamin Derman (Y. Mimar), Dr. Öğr. Üyesi Gökhan Hüseyin Erkan (Şehir Plancısı, KTÜ), Doç. Dr. A. Oktan Nalbantoğlu (Peyzaj Mimarı, İDBÜ), Prof. Dr. Cenap Sancar (Mimar, KTÜ)
+- **Kazananlar:** — Arşivde sonuç belgesi yok (sonuç ilanı 06.05.2026) — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/15IBPjMUePFd9rU7Z_Q3qo0E_KB_157c_
+- _Not: Yerindeki 2_soru_yanit içindeki 'Soru ve Yanıtlar.pdf' ve ekleri 2026008 Trabzon Kültür ve Sanat Merkezi'ne ait (yanlış klasör). Bu yarışmanın kendi soru-yanıtı arşivde yok._
+
+### 2025004 — Kadıköy Belediyesi Hizmet Binası Mimari Proje Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Etüd ve Projeler Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal mimarlık yarışması
+- **Takvim:** ilan: 2025-01-06; soru_son: 2025-02-04 23:59; cevap_ilan: 2025-02-10; teslim: 2025-04-07 18:00; kargo_son: 2025-04-09 18:00; juri: 2025-04-17/21; kolokyum_odul: Sonra açıklanacak
+- **Ödüller:** 1: 1.000.000 TL; 2: 800.000 TL; 3: 600.000 TL; mansiyon: 5 x 300.000 TL; satin_alma: Toplam 200.000 TL
+- **Asli jüri:** Tülin Hadi (Mimar, Jüri Başkanı), Mehmet Zafer Akdemir (Mimar), Oğuz Cem Çelik (İnşaat Mühendisi), Nevzat Oğuz Özer (Mimar), Cem Sorguç (Mimar)
+- **Kazananlar:**
+  - 1. Ödül (17245): Özgür Bingöl (Mimar, ekip temsilcisi), İlke Barka (Mimar), Merve Şen (Mimar), A. Günkut Barka (İnşaat Mühendisi)
+  - 2. Ödül (26478): Hüseyin L. Kahvecioğlu (Mimar, ekip temsilcisi), Nurbin Paker Kahvecioğlu (Mimar), Melike Ekin Saraçgil (Mimar), Bahadır Özcihan (İnşaat Mühendisi)
+  - 3. Ödül (85713): Regaip Adem (Mimar, ekip temsilcisi), Ahmet Tatlı (İnşaat Mühendisi)
+  - 1. Mansiyon (42167): Sinan Şerifoğlu (Mimar, ekip temsilcisi), Batuhan Uluğ (İnşaat Mühendisi)
+  - 2. Mansiyon (52640): Osman Can Bagatır (Mimar, ekip temsilcisi), Ece Kandemir (Y. Mimar), Coşkun Özden (İnşaat Mühendisi)
+  - 3. Mansiyon (18025): Ece Avcı Kantarcı (Mimar, ekip temsilcisi), Bahadır Kantarcı (Mimar), Mithat Bora Bulut (İnşaat Mühendisi)
+  - 4. Mansiyon (97315): Ayhan Usta (Mimar, ekip temsilcisi), Gülay Usta (Mimar), Ali Kemal Şeremet (Mimar), O. Güneş Erden (Mimar), Zihni Tekin (İnşaat Mühendisi)
+  - 5. Mansiyon (71849): Batu Kepekçioğlu (Mimar, ekip temsilcisi), Ayşe Dede Kepekçioğlu, Erkan Akan, Begüm Diker, Beyza Portakal, Feray Karaca, Sueda Parlak, Alperen Şahin, Ayşe Betül Simsar, Özüm Uçan, Mert Can Aşar, Orhan İlkay Ergüneş (İnşaat Mühendisi)
+  - Satın Alma (29413): Mert Eyiler (Mimar, ekip temsilcisi), Hüdai Kaya (İnşaat Mühendisi)
+  - Satın Alma (18359): T. Didem Altun (Mimar, ekip temsilcisi), Yenal Akgün (Mimar), Buğrahan Miraç Eser (Mimar), Hande Eser (Mimar), Orçun Onur (İnşaat Mühendisi)
+  - Satın Alma (30851): Ömer Emre Şavural (Mimar, ekip temsilcisi), Fatih Yavuz (Mimar), Kutay Kaynak (Mimar), Aykan Aras (Mimar), Zeynep Eraydın (Kentsel Tasarımcı), Zafer Kınacı (İnşaat Mühendisi)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1kknC418dDRA1G6mriTFeQYbWnJo7BN_G
+- _Not: Arşiv klasör adı 'kadikoy_belediyesi' ancak yarışmayı açan idare İBB. 4_tutanak içinde her tutanağın 3 kopyası var (orijinal, _kopya_2, _kopya_3) — paylaşım ağacına yalnızca orijinaller alındı._
+
+### 2025003 — Dışişleri Şehitleri Anıtı ve Anı Mekânı Fikir Projesi Yarışması
+- **İdare:** Ankara Büyükşehir Belediyesi, Kültür ve Tabiat Varlıkları Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal, tek kademeli fikir projesi yarışması
+- **Takvim:** ilan: 2025-01-27; soru_son: 2025-02-21; cevap_ilan: 2025-03-07; teslim: 2025-04-28 18:00; kargo_son: 2025-04-30 18:00; juri: 2025-05-10/11; kolokyum: 2025-05-30
+- **Ödüller:** esdeger_odul: 3 x 500.000 TL; esdeger_mansiyon: 5 x 250.000 TL
+- **Asli jüri:** Oktan Nalbantoğlu (Peyzaj Mimarı, Jüri Başkanı), Engin Türker (E. Büyükelçi / Sanatçı), Erdal Duman (Sanatçı), Filiz Yenişehirlioğlu (Arkeolog ve Sanat Tarihçisi), Lale Özgenel (Mimar)
+- **Kazananlar:**
+  - Eşdeğer Ödül (68172): Mehra Geylan Duygulu, Serenay Gürelli, Tuğba Nur Topaloğlu
+  - Eşdeğer Ödül (75862): Koray Bayraktutan, Y. Burak Dolu, Merve Torlak, Kutay Şengöçmen, Osman Kongul, Zeynep Kılıç
+  - Eşdeğer Ödül (42091): Sinan Günay, Nurhayat Öz, Esra Baştarcan
+  - Eşdeğer Mansiyon (12047): Selçuk Kişmir
+  - Eşdeğer Mansiyon (37269): Alpcan Balcı, Hazal Özkan, Sevcan Bayram, Şevval Gökkılıç, Ege Çanlı
+  - Eşdeğer Mansiyon (19608): Cevdet Ege Çakır, Cemre Önertürk
+  - Eşdeğer Mansiyon (39284): Can Kalınsazlıoğlu, M. Harun Beyhan
+  - Eşdeğer Mansiyon (90752): Bilge Kardelen Bekiroğlu
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1a4ve0afvTGagFCukt6bxuS1h3ZY_YdXW
+
+### 2025002 — Bursa Setbaşı-Yeşil-Emirsultan Tarihi Aksı Kentsel Tasarım Fikir Yarışması
+- **İdare:** Bursa Yıldırım Belediyesi – TMMOB Mimarlar Odası Bursa Şubesi (protokol; Şehir Plancıları ve Peyzaj Mimarları Odası Bursa Şubeleri paydaş)  
+- **Tür:** Ulusal, tek aşamalı, serbest ortakçıl fikir yarışması (TMMOB Mimarlar Odası Yarışmalar Yönetmeliği)
+- **Takvim:** ilan: 2025-08-04; soru_son: 2025-09-03; cevap_ilan: 2025-09-10; yer_gorme_son: 2025-11-11; teslim: 2025-11-18 18:00 (dijital); juri_baslangic: 2025-11-29; sonuc_ilan: 2025-12-02; kolokyum_odul: Daha sonra duyurulacak
+- **Ödüller:** esdeger_odul: 3 x 1.000.000 TL; esdeger_mansiyon: 3 x 500.000 TL; satin_alma: Toplam 1.000.000 TL
+- **Asli jüri:** Prof. Dr. Celal Abdi Güzer (Y. Mimar, Jüri Başkanı), Prof. Dr. Tülin Vural Arslan (Y. Mimar), Prof. Dr. Gül Sayan Atanur (Y. Peyzaj Mimarı), Ali Çalışkan (Mimar), Can Kubin (Y. Şehir Plancısı), Aslı Özbay (Y. Mimar), Prof. Dr. Handan Türkoğlu (Y. Mimar, Şehir Plancısı)
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1OrZBfesc1LedItOXFwvy8NaHu_Z2DD0M
+- _Not: Yerindeki 2_soru_yanit klasöründe yalnız soru-yanıt ekleri (dwg/otopark pdf) var; soru-yanıt metni yok._
+
+### 2025001 — Biga Belediyesi Çiçeklidede Meydanı ve Parkı ile Yakın Çevresi Ulusal Kentsel Tasarım ve Mimari Fikir Yarışması
+- **İdare:** Biga Belediyesi (Çanakkale)  
+- **Tür:** Serbest, ulusal, tek kademeli kentsel tasarım ve mimari fikir yarışması
+- **Takvim:** ilan: 2025-09-10; soru_son: 2025-10-13 17:00; cevap_ilan: 2025-10-15; teslim: 2025-11-19 16:00; juri: 2025-11-29; sonuc_ilan: 2025-12-04; kolokyum_odul: Sonra belirlenecek
+- **Ödüller:** 1: 550.000 TL; 2: 400.000 TL; 3: 200.000 TL; mansiyon: 3 x 100.000 TL
+- **Asli jüri:** Ali Kural (Mimar), Prof. Dr. Ayşe Derin Öncel (MSGSÜ), Hayri Sinan Balcı (Mimar), Nazan Çapoğlu Bakırcı (Mimar), Ali Emrah Ünlü (Mimar), Prof. Dr. Arzu Başaran Uysal (ÇOMÜ, Şehir ve Bölge Planlama), Prof. Dr. Abdullah Kelkit (ÇOMÜ, Peyzaj Mimarlığı)
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1WVRnFnG022oofK7RNjvzaYQhhKpe1ARJ
+
+
+## 2024
+
+### 2024003 — Bodrum Sağlık Vakfı Fizyoterapi ve Hidroterapi Merkezi Ulusal Mimari Proje Yarışması
+- **İdare:** Bodrum Sağlık Vakfı – TMMOB Mimarlar Odası Muğla Şubesi Bodrum Temsilciliği  
+- **Tür:** Ulusal, tek aşamalı mimari proje yarışması (TMMOB Mimarlar Odası Yarışmalar Yönetmeliği)
+- **Takvim:** ilan: 2024-11-04; soru_son: 2024-11-22 17:00; cevap_ilan: 2024-11-29; teslim: 2025-01-14 18:00; kargo_son: 2025-01-17 18:00; juri: 2025-01-31 – 2025-02-03; kolokyum_odul: Sonuç ilanıyla duyurulacak
+- **Ödüller:** 1: 240.000 TL; 2: 180.000 TL; 3: 120.000 TL; mansiyon: 5 x 60.000 TL (eşdeğer); satin_alma: Toplam 60.000 TL
+- **Asli jüri:** Özgür Bingöl (Mimar, Jüri Başkanı), Hamdi Erdoğan (Mimar), Erol Şahin (Mimar), Erkut Şahinbaş (Mimar), Alper Sinan Timoçin (Mimar)
+- **Kazananlar:**
+  - 1. Ödül (27584): Fatma Zeynep Altınbaşlı (Y. Mimar, ekip temsilcisi), Tuna Han Koç (Mimar)
+  - 2. Ödül (47035): Ervin Garip (Mimar, ekip temsilcisi), Banu Garip (Mimar)
+  - 3. Ödül (86375): Utku Doğanay (Y. Mimar, ekip temsilcisi), Halil Baha Akyar (Mimar), Selinnur Demirel (Mimar), Efekan Doğanay (Mimar)
+  - Eşdeğer Mansiyon (16720): İlker Fatih Özorhon (Mimar, ekip temsilcisi), Güliz Özorhon (Mimar), Kerem Meral (Mimar)
+  - Eşdeğer Mansiyon (18209): Ece Avcı (Mimar, ekip temsilcisi)
+  - Eşdeğer Mansiyon (20534): Deniz Dokgöz (Mimar, ekip temsilcisi), Ferhat Hacıalibeyoğlu (Mimar)
+  - Eşdeğer Mansiyon (13758): İbrahim Güney Gültekin (Mimar, ekip temsilcisi), Erhan Arslan (Mimar)
+  - Eşdeğer Mansiyon (94027): Furkan Şanlı (Mimar, ekip temsilcisi), Bilge Kardelen Bekiroğlu (Mimar)
+  - Satın Alma (18348): Ali Sinan (Y. Mimar, ekip temsilcisi), Hasan Okan Çetin (Y. Mimar), Nuran Özkam (Y. Mimar), Oğuzhan Muzıkacı (Mimar)
+  - Satın Alma (83764): Burak Pelenk (Mimar, ekip temsilcisi)
+  - Satın Alma (40831): Halil Soysal Cirit (Mimar, ekip temsilcisi)
+  - Satın Alma (41752): Osman Can Bagatır (Mimar, ekip temsilcisi), Ece Kandemir Bagatır (Mimar)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1SDNnmFiGrBD4i76l5l7d_Ld0MwE8xzPC
+- _Not: Arşiv klasörü 2024 altında; jüri ve sonuçlar Şubat 2025._
+
+### 2024002 — Çok Katmanlı Doğal ve Kültürel Bir Yaşam Koridoru olarak Balavca Deresi ve Yakın Çevresi Fikir Projesi Yarışması
+- **İdare:** Milas Belediyesi (Muğla)  
+- **Tür:** Serbest, ulusal, tek kademeli fikir projesi yarışması
+- **Takvim:** ilan: 2024-01-22; soru_son: 2024-02-05 23:59; cevap_ilan: 2024-02-09; teslim: 2024-03-22 23:59 (dijital); juri_baslangic: 2024-03-25; sonuc_ilan: 2024-03-29; kolokyum_odul: Sonuç ilanıyla duyurulacak
+- **Ödüller:** 1: 300.000 TL; 2: 250.000 TL; 3: 200.000 TL; mansiyon: 5 x 50.000 TL
+- **Asli jüri:** Prof. Dr. A. Güliz Bilgin Altınöz (Mimar, Koruma Uzmanı, Jüri Başkanı), Aslıhan Demirtaş (Y. Mimar), Ata Turak (Orman Y. Mühendisi, Peyzaj Plancısı), Barış Ekmekçi (Y. Peyzaj Mimarı), Prof. Dr. Koray Velibeyoğlu (Şehir Plancısı), Dr. Özgün Özçakır (Mimar, Koruma Uzmanı), Dr. Zeynep Eraydın (Şehir Plancısı, Kentsel Tasarım Uzmanı)
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1yWfwE5FC3qaP55nPnhfkWbMFUQLUr0tc
+- _Not: Yerindeki 3_rapor içindeki 'Milas_TrafikEtutRaporu_2018.pdf' şartname eki (2.1.7)._
+
+### 2024001 — Bir Kıyı Yerleşimi Bağlamında Hopa İlçesi Kent Merkezi Fikir Projesi Yarışması
+- **İdare:** Hopa Belediyesi (Artvin)  
+- **Tür:** Serbest, tek aşamalı, ulusal fikir projesi yarışması
+- **Takvim:** ilan: 2024-11-22; soru_son: 2024-12-09 17:00; cevap_ilan: 2024-12-12; teslim: 2025-02-17 17:00 (güncellenmiş, dijital); juri: 2025-02-28 – 2025-03-02 (şartnamede 21.02.2025); sonuc_ilan: 2025-02-28 (planlanan); kolokyum_odul: Daha sonra duyurulacak
+- **Ödüller:** esdeger_odul: 3 x 400.000 TL; esdeger_mansiyon: 3 x 100.000 TL; satin_alma: Toplam 150.000 TL (en fazla 3)
+- **Asli jüri:** Prof. Dr. Ayhan Usta (Mimar, Jüri Başkanı), Akif Burak Atlar (Şehir Plancısı), Prof. Dr. Banu Çiçek Kurdoğlu (Peyzaj Mimarı), Cemil Hamdi Okumuş (Peyzaj Mimarı), İnci Olgun (Mimar), Doç. Dr. Doruk Görkem Özkan (Peyzaj Mimarı), Doç. Dr. Kevser İsmet Üstündağ (Şehir Plancısı)
+- **Kazananlar:**
+  - Eşdeğer Ödül (70598): Furkan Şanlı (Mimar, ekip temsilcisi), Bilge Kardelen Bekiroğlu (Mimar), Beyza Portakal (Mimar), Müge Özkan (Mimar)
+  - Eşdeğer Ödül (91503): İsmail Kocataş (Mimar, ekip temsilcisi)
+  - Eşdeğer Ödül (47935): Süleyman Can Çinkılıç (Peyzaj Mimarı, ekip temsilcisi), Melih Yılmaz (Şehir Plancısı)
+  - Eşdeğer Mansiyon (94837): H. Serdar Kaya (Mimar, Şehir Plancısı, ekip temsilcisi), Meltem Erdem Kaya (Peyzaj Mimarı), Mine Çiçek (Mimar)
+  - Eşdeğer Mansiyon (17580): Burak Baş (Peyzaj Mimarı, ekip temsilcisi), Şeyma Kahraman Baş (Peyzaj Mimarı), Tuğçe Dilan Özdemir (Mimar)
+  - Eşdeğer Mansiyon (35827): Ahmet Oktan Nalbantoğlu (Peyzaj Mimarı, ekip temsilcisi), Ferdi İnanlı (Peyzaj Mimarı)
+  - Satın Alma (96250): Efe Kurtoğlu (Mimar, ekip temsilcisi)
+  - Satın Alma (47359): Birşen Zontur (Peyzaj Mimarı, ekip temsilcisi), Didem Yıldız (Mimar), Kübra Gülçen Akyüz (Mimar)
+  - Satın Alma (94305): Hayriye Eşbah Tunçay (Peyzaj Mimarı, ekip temsilcisi), Kaan Kağızman (Mimar), Nergis Şenkaya (Peyzaj Mimarı), Zeynep Ece Katipoğlu (Mimar)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Fj6tQcnVVM_ySjhM0H7NykA-l6JJC71u
+- _Not: Arşiv klasörü 2024 altında ama sonuçlar Mart 2025. 4_tutanak içinde _kopya_2 kopyaları var._
