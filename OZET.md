@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **16** · Sonucu arşivde olan: **8**
+Toplam işlenen yarışma: **18** · Sonucu arşivde olan: **9**
 
 
 ## 2026
@@ -242,3 +242,35 @@ Toplam işlenen yarışma: **16** · Sonucu arşivde olan: **8**
   - Satın Alma (94305): Hayriye Eşbah Tunçay (Peyzaj Mimarı, ekip temsilcisi), Kaan Kağızman (Mimar), Nergis Şenkaya (Peyzaj Mimarı), Zeynep Ece Katipoğlu (Mimar)
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Fj6tQcnVVM_ySjhM0H7NykA-l6JJC71u
 - _Not: Arşiv klasörü 2024 altında ama sonuçlar Mart 2025. 4_tutanak içinde _kopya_2 kopyaları var._
+
+
+## 2023
+
+### 2023002 — İzmir Büyükşehir Belediyesi Bir Uygarlık Odağı Olarak Başkanlık ve Şehir Meclisleri Fikir Projesi Yarışması
+- **İdare:** İzmir Büyükşehir Belediyesi, Kültür ve Sanat Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal, iki aşamalı fikir projesi yarışması (disiplinlerarası; ekipte en az bir mimar)
+- **Takvim:** ilan: 2023-04-14; soru_son: 2023-05-08; cevap_ilan: 2023-05-16; a1_teslim: 2023-07-03 17:00; a1_kargo_son: 2023-07-05; a1_juri: 2023-07-12/14; a2_teslim: 2023-09-29 17:00; a2_kargo_son: 2023-10-02; a2_juri: 2023-10-04/06; kolokyum_odul: Sonuç ilanıyla duyurulacak
+- **Ödüller:** 1: 500.000 TL; 2: 400.000 TL; 3: 300.000 TL; mansiyon: 5 x 100.000 TL; ikinci_asama_on_odeme: 8 x 50.000 TL (ödülden mahsup)
+- **Asli jüri:** Nevzat Sayın (Mimar, Jüri Başkanı), Emre Arolat (Mimar), Prof. Dr. Erhan Vecdi Küçükerbaş (Peyzaj Mimarı), Ersen Gürsel (Mimar), Prof. Dr. Hikmet Gökmen (Mimar), Prof. Dr. İlhan Tekeli (İnşaat Mühendisi, Şehir ve Bölge Plancısı), Prof. Meriç Hızal (Heykeltıraş)
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1X1xvOdgPxXzUECs6IUZjN-0_q-6j6KJ1
+
+### 2023001 — İBB Kültür ve Sanat Odağı Mimari Proje Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Etüd ve Projeler Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal, tek kademeli mimarlık yarışması
+- **Takvim:** ilan: 2023-08-22; soru_son: 2023-09-12; cevap_ilan: 2023-09-19; teslim: 2023-11-22 17:00; posta_son: 2023-11-24 17:30; juri: 2023-12-01 – 2023-12-04; kolokyum_odul: Sonuç ilanıyla açıklanacak
+- **Ödüller:** 1: 900.000 TL; 2: 700.000 TL; 3: 500.000 TL; mansiyon: 5 x 250.000 TL; satin_alma: Toplam 300.000 TL
+- **Asli jüri:** Tülin Hadi (Mimar, Jüri Başkanı), Sevince Bayrak (Mimar), Cafer Bozkurt (Mimar), Hüseyin Kahvecioğlu (Mimar), Niyazi Parlar (İnşaat Mühendisi)
+- **Kazananlar:**
+  - 1. Ödül (21983): Ramazan Avcı (Mimar, ekip temsilcisi), Kutlu İnanç Bal (Mimar), Seden Cinasal Avcı (Mimar), Hakan Evkaya (Mimar), Altan Çakılyılmaz (İnşaat Mühendisi)
+  - 2. Ödül (54017): Nil Bıçak (Mimar, ekip temsilcisi), Kemal Bal (Mimar)
+  - 3. Ödül (41022): İbrahim Eyup (Mimar, ekip temsilcisi), Hakan Deniz Özdemir (Mimar), Olcay Ovalı Eyup (Mimar)
+  - 1. Mansiyon (19423): Özgür Bingöl (Y. Mimar, ekip temsilcisi), İlke Barka (Y. Mimar), Merve Şen (Mimar), A. Günkut Barka (İnşaat Mühendisi)
+  - 2. Mansiyon (28407): İsmail Kocataş (Mimar, ekip temsilcisi), Mücahit Kocataş (İnşaat Mühendisi)
+  - 3. Mansiyon (17896): Sıddık Güvendi (Mimar, ekip temsilcisi), Cihan Sevindik (Mimar), Mehmet Ali Yılmaz (İnşaat Mühendisi)
+  - 4. Mansiyon (50271): Mehmet Metin Polat (Y. Mimar, ekip temsilcisi), Bilge Altuğ (Mimar)
+  - 5. Mansiyon (13257): Regaip Adem (Mimar, ekip temsilcisi)
+  - Satın Alma (51974): Bora Diken (Mimar, ekip temsilcisi)
+  - Satın Alma (19537): Furkan Şanlı (Mimar, ekip temsilcisi), Yunus Emre Görgüç (Mimar), Ezgi Oğur (Mimar), Burak Can Gün (İnşaat Mühendisi)
+  - Satın Alma (37068): Mehmet Ziya İmren (Mimar, ekip temsilcisi)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Iu0nZmNMrU0hPLm1bn81A4_meZeM5-_A
