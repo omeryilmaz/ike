@@ -14,3 +14,14 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 ## Dosyalar
 - data/yarismalar.jsonl — yarışma başına bir kayıt
 - data/dosyalar.csv — dosya envanteri ve sınıflandırması
+
+## İlerleme günlüğü
+- 2026: 8/8 tamam. Sonuç belgesi olanlar: 001 Alaşehir, 002 Balıkesir, 003 Bodrum, 008 Trabzon. Sonucu arşivde olmayanlar: 004 Keçiören, 005 Kuşadası, 006 Muğla, 007 Samsun.
+
+## Arşivde tespit edilen sorunlar
+- Kullanıcının yerinde açtığı 1_/3_/4_ klasörlerindeki bazı dosyalar yanlış sınıflanmış (zemin etüdü "rapor", yol kotu tutanağı "tutanak" sayılmış). Paylaşım ağacında içeriğe göre düzeltildi.
+- 2026007_samsun/5_projeler içindeki proje rumuzları Balıkesir (2026002) kazananlarıyla aynı → yanlış klasör olabilir.
+
+## Yöntem notları
+- Klasör başına: 1_/2_/3_/4_ alt klasörlerinin doğrudan çocukları + kök listelenir (sartname_ekleri ve 5_projeler atlanır).
+- Okuma önceliği: ilan_metni (kısa) → sonuç/kimlik tutanağı → şartname (uzunsa dosyadan bölüm çekilir).
