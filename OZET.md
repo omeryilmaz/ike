@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **89** · Sonucu arşivde olan: **32**
+Toplam işlenen yarışma: **108** · Sonucu arşivde olan: **35**
 
 
 ## 2026
@@ -1266,3 +1266,185 @@ Toplam işlenen yarışma: **89** · Sonucu arşivde olan: **32**
   - 5. Mansiyon (35247): Zeynep Canan Sevindik, Cihan Sevindik, Münire Sağat, Barış Ekmekçi, Özge Müberra Akyüz
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
 - _Not: Ödül tutarları şartnameden okunmadı. 1_sartname klasöründe 5 şartname sürümü (20161116–20170123)._
+
+
+## 2016
+
+### 2016019 — Makine İhtisas OSB yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2016018 — Bandırma Design Park uluslararası yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname İngilizce ('Specification')._
+
+### 2016017 — EVKA-3 Gençlik Merkezi yarışması
+- **İdare:** Bornova Belediyesi (teyit edilmeli)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. 4_tutanak'ta 2016-2017 jüri toplantı tutanakları (okunmadı) — sonuç içerebilir._
+
+### 2016016 — İzmir Ulaşım Entegrasyon Merkezi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2016015 — Selçuk (İzmir) yarışması
+- **İdare:** Selçuk Belediyesi (teyit edilmeli)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2016014 — Efeler (Aydın) yarışması
+- **İdare:** Efeler Belediyesi (teyit edilmeli)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2016013 — Balıkesir Belediyesi hizmet binası yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. 4_tutanak'ta tutanak_1-3 (Şubat 2017) var, okunmadı — sonuç içerebilir._
+
+### 2016012 — Çaycuma Belediyesi Çaycuma Bilim Merkezi Mimari Proje Yarışması
+- **İdare:** Çaycuma Belediyesi  
+- **Tür:** Mimari proje yarışması
+- **Takvim:** kimlik_tespit: 2016-08-08
+- **Ödüller:** 
+- **Kazananlar:**
+  - 1. Ödül (72698): Soner Akçam, Emrah Bal, Ahmet İlyas Sözeri, Cemil Hamdi Okumuş, Can Sırlıbaş
+  - 2. Ödül (15215): Tamer Başbuğ, Mehmet Naci Elmalı, Özlem Doğan Mangıroğlu
+  - 3. Ödül (17543): Sıddık Güvendi, Burak Pelenk, Barış Demir, Gökşen Ezgi Boz, Murat Akyüz
+  - 1. Mansiyon (27036): Tuna Han Koç, Fatma Zeynep Altınbaşlı, Derya Bayrakçı, Özgür Şentürk
+  - 2. Mansiyon (42173): Zeynep Öktem, Onat Öktem, Murat Zübeyir Memlük, Zafer Kınacı
+  - 3. Mansiyon (16293): Damla Göre, Samet Mor, Mehlika Afra Cebeci, Ufuk Mustafa Karadon
+  - 4. Mansiyon (27015): Mehmet Yiğit Öztürk, Mustafa Kanlı, Uyfar Okman
+  - 5. Mansiyon (97582): Ceyda Gökoğlu İğdeli, İlker İğdeli, Erdem Usta, Ahmet Kurtuluş
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1hY4vOSUpFq7p9RXejm2-uXUJITsYrpBI
+- _Not: Jüri ve ödül tutarları okunmadı._
+
+### 2016011 — Adana Seyhan yarışması
+- **İdare:** Seyhan Belediyesi (teyit edilmeli)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2016010 — Şehitkamil Belediyesi Sanat Merkezi Ulusal Mimari Fikir Projesi Yarışması
+- **İdare:** Şehitkamil Belediyesi  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Ad v3 sitesindeki 2016010 kaydından. 4_tutanak klasöründe dosya listelenemedi._
+
+### 2016009 — Kırşehir Gezegenevi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2016008 — İnegöl Belediyesi Hizmet Binası Mimari Proje Yarışması
+- **İdare:** İnegöl Belediyesi  
+- **Tür:** Mimari proje yarışması
+- **Takvim:** kimlik_tespit: 2016-05-31
+- **Ödüller:** 
+- **Asli jüri:** Nurbin Paker, Cem Sorguç, Güven Şener, Adem Bakır, Fatih Yavuz
+- **Kazananlar:**
+  - 1. Ödül (None): M. Arif Suyabatmaz, Hakan Demirel
+  - 2. Ödül (None): İbrahim Eyup, Olcay Ovalı Eyup
+  - 3. Ödül (None): Can Tamirci, Hüseyin Komşuoğlu, Can Özcan, Oğuzhan Zeytinoğlu, Evren Başbuğ
+  - Eşdeğer Mansiyon (None): Umut İyigün, Murat Aksu, Çağlan Çelebi, Nezahat Melis Eraydın
+  - Eşdeğer Mansiyon (None): Burak Pelenk, Barış Demir, Sıddık Güvendi
+  - Eşdeğer Mansiyon (None): Gürcan Demirtaş
+  - Eşdeğer Mansiyon (None): Çağlar İşbilir, Pakize Kübra Ünal, Kaan Zontul, Hasan Aykaç, Deniz Kemaldar
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1hY4vOSUpFq7p9RXejm2-uXUJITsYrpBI
+- _Not: Ödül tutarları okunmadı._
+
+### 2016007 — Bornova Çocuk Dünyası yarışması
+- **İdare:** Bornova Belediyesi (teyit edilmeli)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Klasörde rumuz listesi, sorular, .rar ve tarama var; şartname pdf yok._
+
+### 2016006 — Caferağa Spor Salonu yarışması (Kadıköy)
+- **İdare:** Kadıköy Belediyesi (teyit edilmeli)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Klasörde şartname taslakları (docx), çalıştay görüşleri, ikinci kademe rapor/oy belgesi var; kesin şartname/sonuç belirsiz._
+
+### 2016005 — Lüleburgaz Yüzme Akademisi yarışması
+- **İdare:** Lüleburgaz Belediyesi  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. 4_tutanak'ta 1. aşama tutanak ve raporları (3.9MB, okunmadı) — iki aşamalı olabilir._
+
+### 2016004 — Beylikdüzü Valley of Life (Yaşam Vadisi) yarışması
+- **İdare:** Beylikdüzü Belediyesi (teyit edilmeli)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2016003 — Çaycuma Belediyesi Çaycuma Spor Merkezi Mimari Proje Yarışması
+- **İdare:** Çaycuma Belediyesi  
+- **Tür:** Mimari proje yarışması
+- **Takvim:** kimlik_tespit: 2016-03-28
+- **Ödüller:** 
+- **Kazananlar:**
+  - 1. Ödül (28046): Cenk Çeşmeli, Tolga Çeşmeli
+  - 2. Ödül (04875): Derya Ekim Öztepe, Ozan Öztepe, Can Sırlıbaş, Mukadder Gültekin, Yılmaz Oğralı
+  - 3. Ödül (75319): Arman Tolga Akdoğan, Sukan Külekçi
+  - 1. Mansiyon (12501): Miraç Çağlar Yazıcı, Hasan Akkar
+  - 2. Mansiyon (30716): Güray Oskay, Ersin Deniz Çınar
+  - 3. Mansiyon (86315): Mehmet Can Günay, Seçil Yavuz, Ahmet Özakcan
+  - 4. Mansiyon (16237): Samet Mor, Fatma Derya Marangoz, Damla Göre, Yeşim Vardar, Özge Karakaş, Doğan Ayan, Baran Mang
+  - 5. Mansiyon (26418): Emrah Bal, Can Sırlıbaş
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1hY4vOSUpFq7p9RXejm2-uXUJITsYrpBI
+- _Not: Jüri ve ödül tutarları şartnameden okunmadı._
+
+### 2016002 — Sivas Kızılırmak yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2016001 — Sivas köprü yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._

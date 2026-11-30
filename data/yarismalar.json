@@ -12150,5 +12150,888 @@
     "gomme": "https://drive.google.com/file/d/1rTtArCWF5ecMN30RoO41h81mHUugTuhQ/preview"
    }
   ]
+ },
+ {
+  "kod": "2016019",
+  "klasor": "2016019_makine_ihtisas",
+  "klasor_id": "0B3fZgOL--WoEdGM5czBCTl9KU0k",
+  "ad": "Makine İhtisas OSB yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": null,
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "1PingApcLjARlElDJrlhmAj8uAoFZj7yw",
+   "program": "1JT35xa5PtonMDf_ZjPRZlv1m9RT729Ay",
+   "soru_cevap": "1n3bLwlboQO1fYPNzK_aqnDK2S7-yTSrW"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016018",
+  "klasor": "2016018_bandirma_design_park",
+  "klasor_id": "0B3fZgOL--WoEekVfdFRPbVZSSGc",
+  "ad": "Bandırma Design Park uluslararası yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Balıkesir, Bandırma",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "specification": "0BwG-Uw6KqHAHRy1JSzEtUGpjM00"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname İngilizce ('Specification').",
+  "belgeler": []
+ },
+ {
+  "kod": "2016017",
+  "klasor": "2016017_evka3",
+  "klasor_id": "0B3fZgOL--WoEV2pnaEdUaFhOWTQ",
+  "ad": "EVKA-3 Gençlik Merkezi yarışması",
+  "idare": "Bornova Belediyesi (teyit edilmeli)",
+  "tur": null,
+  "yer": "İzmir, Bornova — Evka-3",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoEQ0prVzlyUDVTY3c",
+   "juri_toplanti_tutanagi": "0B3fZgOL--WoER2FFMllaSnJ4Q0k",
+   "toplanti_170325": "0B3fZgOL--WoEQnU5bWI2dDQ4VFU"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. 4_tutanak'ta 2016-2017 jüri toplantı tutanakları (okunmadı) — sonuç içerebilir.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016016",
+  "klasor": "2016016_izmir_ulasim_entegrasyon_merkezi",
+  "klasor_id": "0B3fZgOL--WoEQUZIS3R1el9NQ3c",
+  "ad": "İzmir Ulaşım Entegrasyon Merkezi yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "İzmir",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoEWXdEc1NFNzdoM3M"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016015",
+  "klasor": "2016015_selcuk",
+  "klasor_id": "0B3fZgOL--WoEUUg3X20xOEpDMW8",
+  "ad": "Selçuk (İzmir) yarışması",
+  "idare": "Selçuk Belediyesi (teyit edilmeli)",
+  "tur": null,
+  "yer": "İzmir, Selçuk",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoES0ZNMW1WWmtxdVk"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016014",
+  "klasor": "2016014_efeler",
+  "klasor_id": "0B3fZgOL--WoESlloTk8xbTFLWVE",
+  "ad": "Efeler (Aydın) yarışması",
+  "idare": "Efeler Belediyesi (teyit edilmeli)",
+  "tur": null,
+  "yer": "Aydın, Efeler",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B_c4IcQgsGQ6ZkduSmNodndKSTQ"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016013",
+  "klasor": "2016013_balikesir_belediye",
+  "klasor_id": "0B3fZgOL--WoERXlNX0pqQnkzMlk",
+  "ad": "Balıkesir Belediyesi hizmet binası yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Balıkesir",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoEblNLT21kRFZYdEk",
+   "tutanak_1": "0B_c4IcQgsGQ6eGxZS3ZQNlpCZTA",
+   "tutanak_2": "0B_c4IcQgsGQ6UDZ1VFB4OUtwdXM",
+   "tutanak_3": "0B_c4IcQgsGQ6QVAzeF9SVVJzLWs"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. 4_tutanak'ta tutanak_1-3 (Şubat 2017) var, okunmadı — sonuç içerebilir.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016012",
+  "klasor": "2016012_caycuma_bilim_merkezi",
+  "klasor_id": "0B3fZgOL--WoETXZqZXNnMnEzQnM",
+  "ad": "Çaycuma Belediyesi Çaycuma Bilim Merkezi Mimari Proje Yarışması",
+  "idare": "Çaycuma Belediyesi",
+  "tur": "Mimari proje yarışması",
+  "yer": "Zonguldak, Çaycuma",
+  "takvim": {
+   "kimlik_tespit": "2016-08-08"
+  },
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": "22",
+    "rumuz": "72698",
+    "muellifler": [
+     "Soner Akçam",
+     "Emrah Bal",
+     "Ahmet İlyas Sözeri",
+     "Cemil Hamdi Okumuş",
+     "Can Sırlıbaş"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": "51",
+    "rumuz": "15215",
+    "muellifler": [
+     "Tamer Başbuğ",
+     "Mehmet Naci Elmalı",
+     "Özlem Doğan Mangıroğlu"
+    ],
+    "danismanlar": [
+     "Hasan Özbay",
+     "Aslı Özbay",
+     "C. Baran İdil"
+    ],
+    "yardimcilar": [
+     "Kerem Sivri",
+     "Dilan Sak",
+     "İrem Gürses",
+     "Oğuzhan Zeytinoğlu",
+     "Tuna Ekici"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": "30",
+    "rumuz": "17543",
+    "muellifler": [
+     "Sıddık Güvendi",
+     "Burak Pelenk",
+     "Barış Demir",
+     "Gökşen Ezgi Boz",
+     "Murat Akyüz"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Damla İçyer",
+     "Oğuzhan Yılmaz",
+     "Merve Eflatun",
+     "Ebru Elif Aydın",
+     "Ahmet Yaymanoğlu"
+    ]
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": "11",
+    "rumuz": "27036",
+    "muellifler": [
+     "Tuna Han Koç",
+     "Fatma Zeynep Altınbaşlı",
+     "Derya Bayrakçı",
+     "Özgür Şentürk"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Ayşe Nur Çabuk"
+    ]
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": "19",
+    "rumuz": "42173",
+    "muellifler": [
+     "Zeynep Öktem",
+     "Onat Öktem",
+     "Murat Zübeyir Memlük",
+     "Zafer Kınacı"
+    ],
+    "danismanlar": [
+     "Ekin Çoban Turhan"
+    ],
+    "yardimcilar": [
+     "Melih Tokaç",
+     "Figen Yücel",
+     "Esat Can Meker"
+    ]
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": "8",
+    "rumuz": "16293",
+    "muellifler": [
+     "Damla Göre",
+     "Samet Mor",
+     "Mehlika Afra Cebeci",
+     "Ufuk Mustafa Karadon"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Alperen Türk"
+    ]
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": "32",
+    "rumuz": "27015",
+    "muellifler": [
+     "Mehmet Yiğit Öztürk",
+     "Mustafa Kanlı",
+     "Uyfar Okman"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Berna İtah",
+     "Ceren Bilgili",
+     "Serhad Karaoğlu"
+    ]
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": "20",
+    "rumuz": "97582",
+    "muellifler": [
+     "Ceyda Gökoğlu İğdeli",
+     "İlker İğdeli",
+     "Erdem Usta",
+     "Ahmet Kurtuluş"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Ozan Çelik",
+     "S. Zeynep Yılmaz",
+     "Gökay Türkmen"
+    ]
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağından (08.08.2016). Ayrıca kimlik zarfı açılabilir 3 yarışmacı (1, 18, 25 sıra no).",
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoEU25kbF9VTjBUMUE",
+   "kimlik_tespit": "0B3fZgOL--WoEMlY5eUcyalE4UG8tLVZfU2xqeFhhMS03Z1RB"
+  },
+  "notlar": "Jüri ve ödül tutarları okunmadı.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1hY4vOSUpFq7p9RXejm2-uXUJITsYrpBI",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "2016012_caycuma_bilim_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1W3_3sr150pqLs7UQEfFhiuKTlKau6eBe/view",
+    "gomme": "https://drive.google.com/file/d/1W3_3sr150pqLs7UQEfFhiuKTlKau6eBe/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "2016012_caycuma_bilim_kimlik_tespit.pdf",
+    "goruntule": "https://drive.google.com/file/d/1YiLpoAA0bLs1nX95K0qN0gfeI-x-0_Yl/view",
+    "gomme": "https://drive.google.com/file/d/1YiLpoAA0bLs1nX95K0qN0gfeI-x-0_Yl/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2016011",
+  "klasor": "2016011_adana_seyhan",
+  "klasor_id": "0B3fZgOL--WoEZTh1YXVoeDlCQWs",
+  "ad": "Adana Seyhan yarışması",
+  "idare": "Seyhan Belediyesi (teyit edilmeli)",
+  "tur": null,
+  "yer": "Adana, Seyhan",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoEWWlYX0FoaFFXejQ"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016010",
+  "klasor": "2016010_gaziantep_sehit_kamil",
+  "klasor_id": "0B7l8MR0xx8ddek02bFBjZ2RmM28",
+  "ad": "Şehitkamil Belediyesi Sanat Merkezi Ulusal Mimari Fikir Projesi Yarışması",
+  "idare": "Şehitkamil Belediyesi",
+  "tur": null,
+  "yer": "Gaziantep, Şehitkamil",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoENXlJVXJOYnM4VWs"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Ad v3 sitesindeki 2016010 kaydından. 4_tutanak klasöründe dosya listelenemedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016009",
+  "klasor": "2016009_kirsehir_gezegenevi",
+  "klasor_id": "0B3fZgOL--WoERXpqRFFwbVBIems",
+  "ad": "Kırşehir Gezegenevi yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Kırşehir",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoESFlITzZ2Ym9EWms"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016008",
+  "klasor": "2016008_inegol_belediye",
+  "klasor_id": "0B3fZgOL--WoEOFc5VDZmeWJqTmM",
+  "ad": "İnegöl Belediyesi Hizmet Binası Mimari Proje Yarışması",
+  "idare": "İnegöl Belediyesi",
+  "tur": "Mimari proje yarışması",
+  "yer": "Bursa, İnegöl",
+  "takvim": {
+   "kimlik_tespit": "2016-05-31"
+  },
+  "juri": {
+   "danisman": [
+    "Alinur Aktaş",
+    "Adil Kansu",
+    "Suat Gülçimen",
+    "Murat Memlük",
+    "Ömer Yılmaz"
+   ],
+   "asli": [
+    "Nurbin Paker",
+    "Cem Sorguç",
+    "Güven Şener",
+    "Adem Bakır",
+    "Fatih Yavuz"
+   ],
+   "yedek": [
+    "Ayhan Abanozcu",
+    "Kaya Sönmezler",
+    "Banu Erim"
+   ],
+   "raportor": [
+    "Başak Arslan",
+    "Murat Doğan Yazlı",
+    "Elif Demiroğlu"
+   ],
+   "raportor_yardimcisi": [
+    "Zeynep Kaçar"
+   ]
+  },
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": null,
+    "rumuz": null,
+    "muellifler": [
+     "M. Arif Suyabatmaz",
+     "Hakan Demirel"
+    ],
+    "danismanlar": [
+     "Tarık Yaşar",
+     "Bülent Deveci",
+     "Hasan Özoğul"
+    ],
+    "yardimcilar": [
+     "Elif Yılmaz",
+     "Aylin Güllüoğlu",
+     "Orhun Ülgen",
+     "Mustafa Uzman",
+     "Eda Yazkurt",
+     "Murat Küçük (maket)"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": null,
+    "rumuz": null,
+    "muellifler": [
+     "İbrahim Eyup",
+     "Olcay Ovalı Eyup"
+    ],
+    "danismanlar": [
+     "Şenol Tüysüz",
+     "Ersin Deniz Çınar",
+     "Ahmet Naci Boybada",
+     "Sabri Pehlivan"
+    ],
+    "yardimcilar": [
+     "Hakan Deniz Özdemir",
+     "Hale Özdemir"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": null,
+    "rumuz": null,
+    "muellifler": [
+     "Can Tamirci",
+     "Hüseyin Komşuoğlu",
+     "Can Özcan",
+     "Oğuzhan Zeytinoğlu",
+     "Evren Başbuğ"
+    ],
+    "danismanlar": [
+     "Başak Taş Özdemir",
+     "Abuzer Sarı",
+     "Kanber Korkmaz",
+     "Dilşad Kurtoğlu"
+    ],
+    "yardimcilar": [
+     "Sezin Taner",
+     "Hakan Taş"
+    ]
+   },
+   {
+    "derece": "Eşdeğer Mansiyon",
+    "sira_no": null,
+    "rumuz": null,
+    "muellifler": [
+     "Umut İyigün",
+     "Murat Aksu",
+     "Çağlan Çelebi",
+     "Nezahat Melis Eraydın"
+    ],
+    "danismanlar": [
+     "Onur Yüzer",
+     "Abuzer Sarı",
+     "Metin Dağıstanlı"
+    ],
+    "yardimcilar": [
+     "David Rato",
+     "Omar Araar",
+     "Hande Tunç",
+     "Ayşe Selda Turan",
+     "Suhair Rahman"
+    ]
+   },
+   {
+    "derece": "Eşdeğer Mansiyon",
+    "sira_no": null,
+    "rumuz": null,
+    "muellifler": [
+     "Burak Pelenk",
+     "Barış Demir",
+     "Sıddık Güvendi"
+    ],
+    "danismanlar": [
+     "Ceyda Özbilen",
+     "Murat Akyüz",
+     "Orhan Murat Gürson"
+    ],
+    "yardimcilar": [
+     "Soyer Bayraktar",
+     "Dilara Demiralp",
+     "Damla İçyer",
+     "Oğuzhan Yılmaz"
+    ]
+   },
+   {
+    "derece": "Eşdeğer Mansiyon",
+    "sira_no": null,
+    "rumuz": null,
+    "muellifler": [
+     "Gürcan Demirtaş"
+    ],
+    "danismanlar": [
+     "Duygu Uzeler Ünsal",
+     "Cemal Bayram",
+     "Tuncay Taş"
+    ],
+    "yardimcilar": [
+     "Haki Çoşkun",
+     "Rahim Can"
+    ]
+   },
+   {
+    "derece": "Eşdeğer Mansiyon",
+    "sira_no": null,
+    "rumuz": null,
+    "muellifler": [
+     "Çağlar İşbilir",
+     "Pakize Kübra Ünal",
+     "Kaan Zontul",
+     "Hasan Aykaç",
+     "Deniz Kemaldar"
+    ],
+    "danismanlar": [
+     "Emel Kuşçuluoğlu",
+     "Emre Can Dursun",
+     "Hande Nuralan"
+    ],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağından (31.05.2016); tutanakta sıra no/rumuz yok. Jüri başkanı Nurbin Paker.",
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoEVkJEd2lxRnZBTm8",
+   "kimlik_tespit": "0B_c4IcQgsGQ6aENEcHM1Y21QbTQ"
+  },
+  "notlar": "Ödül tutarları okunmadı.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1hY4vOSUpFq7p9RXejm2-uXUJITsYrpBI",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "2016008_inegol_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/15iYgJ5ahWUBJunn97foIebjBQHIgsPBQ/view",
+    "gomme": "https://drive.google.com/file/d/15iYgJ5ahWUBJunn97foIebjBQHIgsPBQ/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "2016008_inegol_kimlik_tespit.pdf",
+    "goruntule": "https://drive.google.com/file/d/1bQJ4o_CT4dd-Vn-mbKuUjqcLvoJEw69U/view",
+    "gomme": "https://drive.google.com/file/d/1bQJ4o_CT4dd-Vn-mbKuUjqcLvoJEw69U/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2016007",
+  "klasor": "2016007_bornova_cocuk",
+  "klasor_id": "0B3fZgOL--WoEa3JzcDlUc3o1WkE",
+  "ad": "Bornova Çocuk Dünyası yarışması",
+  "idare": "Bornova Belediyesi (teyit edilmeli)",
+  "tur": null,
+  "yer": "İzmir, Bornova",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "rumuz_listesi": "0B3fZgOL--WoEbWp1M2J5X3AwY3c",
+   "sorular": "0B3fZgOL--WoEeERQdGRreXMyejJrcE05OTd4di1fSHZkbTRj"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Klasörde rumuz listesi, sorular, .rar ve tarama var; şartname pdf yok.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016006",
+  "klasor": "2016006_caferaga",
+  "klasor_id": "0B3fZgOL--WoEQ1RVVTBORnZidGs",
+  "ad": "Caferağa Spor Salonu yarışması (Kadıköy)",
+  "idare": "Kadıköy Belediyesi (teyit edilmeli)",
+  "tur": null,
+  "yer": "İstanbul, Kadıköy, Caferağa — 1017 ada",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "juri": "0B3fZgOL--WoERjl3WWlscWEwUU8xaEZod1k2dWJGWTZQNVV3",
+   "ikinci_kademe_rapor_oy": "0B3fZgOL--WoENlo4VHQxeTBUeUE"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Klasörde şartname taslakları (docx), çalıştay görüşleri, ikinci kademe rapor/oy belgesi var; kesin şartname/sonuç belirsiz.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016005",
+  "klasor": "2016005_luleburgaz_yuzme",
+  "klasor_id": "0B3fZgOL--WoEcjctb2RWMVplN2s",
+  "ad": "Lüleburgaz Yüzme Akademisi yarışması",
+  "idare": "Lüleburgaz Belediyesi",
+  "tur": null,
+  "yer": "Kırklareli, Lüleburgaz",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoEQU1YUXc5ZUl3dlE",
+   "asama1_tutanak_raporlar": "0B3fZgOL--WoEamZWS2dJZmhydjg",
+   "katilim_tutanagi": "0B3fZgOL--WoEdzRtRnZDQzZySEk"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. 4_tutanak'ta 1. aşama tutanak ve raporları (3.9MB, okunmadı) — iki aşamalı olabilir.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016004",
+  "klasor": "2016004_beylikduzu_valley_of_life",
+  "klasor_id": "0B3fZgOL--WoEYzNRNWVTZVlObk0",
+  "ad": "Beylikdüzü Valley of Life (Yaşam Vadisi) yarışması",
+  "idare": "Beylikdüzü Belediyesi (teyit edilmeli)",
+  "tur": null,
+  "yer": "İstanbul, Beylikdüzü",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoENlB5OG9uTHFtc2M"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016003",
+  "klasor": "2016003_caycuma_spor_merkezi",
+  "klasor_id": "0B3fZgOL--WoEdS1kWXdkYno2VGM",
+  "ad": "Çaycuma Belediyesi Çaycuma Spor Merkezi Mimari Proje Yarışması",
+  "idare": "Çaycuma Belediyesi",
+  "tur": "Mimari proje yarışması",
+  "yer": "Zonguldak, Çaycuma",
+  "takvim": {
+   "kimlik_tespit": "2016-03-28"
+  },
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": "55",
+    "rumuz": "28046",
+    "muellifler": [
+     "Cenk Çeşmeli",
+     "Tolga Çeşmeli"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Müge Erkılıç"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": "73",
+    "rumuz": "04875",
+    "muellifler": [
+     "Derya Ekim Öztepe",
+     "Ozan Öztepe",
+     "Can Sırlıbaş",
+     "Mukadder Gültekin",
+     "Yılmaz Oğralı"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Umut Sert",
+     "Zsofıa Török"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": "97",
+    "rumuz": "75319",
+    "muellifler": [
+     "Arman Tolga Akdoğan",
+     "Sukan Külekçi"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Felix Madrazo",
+     "Eren Özad",
+     "Ferhat Doğan",
+     "Hazal Ceylan",
+     "Davıde Grandi",
+     "Pablo Roquero"
+    ]
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": "37",
+    "rumuz": "12501",
+    "muellifler": [
+     "Miraç Çağlar Yazıcı",
+     "Hasan Akkar"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": "111",
+    "rumuz": "30716",
+    "muellifler": [
+     "Güray Oskay",
+     "Ersin Deniz Çınar"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": "36",
+    "rumuz": "86315",
+    "muellifler": [
+     "Mehmet Can Günay",
+     "Seçil Yavuz",
+     "Ahmet Özakcan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Sümeyye Kaymak"
+    ]
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": "91",
+    "rumuz": "16237",
+    "muellifler": [
+     "Samet Mor",
+     "Fatma Derya Marangoz",
+     "Damla Göre",
+     "Yeşim Vardar",
+     "Özge Karakaş",
+     "Doğan Ayan",
+     "Baran Mang"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": "51",
+    "rumuz": "26418",
+    "muellifler": [
+     "Emrah Bal",
+     "Can Sırlıbaş"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Rumuzlu kimlik tespit tutanağından (28.03.2016). Ayrıca 'kimlik zarfı açılabilir' yarışmacılar tutanağı var (okunmadı).",
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoEVWZHNUNjRUoyNEk",
+   "kimlik_tespit": "0B3fZgOL--WoEYXVIOXJnbEY0OExad3p2OFJIRWxmTDFxeHc4",
+   "tutanak_1_2_3": "0B3fZgOL--WoEa2I1Rl9aN3FKN2hvMU5SazREX2VVSjVGNW1j"
+  },
+  "notlar": "Jüri ve ödül tutarları şartnameden okunmadı.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1hY4vOSUpFq7p9RXejm2-uXUJITsYrpBI",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "2016003_caycuma_spor_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1kAc9Fxo0acNkJs6t_JKOOHohj7bWv6pd/view",
+    "gomme": "https://drive.google.com/file/d/1kAc9Fxo0acNkJs6t_JKOOHohj7bWv6pd/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "2016003_caycuma_spor_kimlik_tespit.pdf",
+    "goruntule": "https://drive.google.com/file/d/1dv2Zlf2rcEhvR9lrlctBKezdK2euinTM/view",
+    "gomme": "https://drive.google.com/file/d/1dv2Zlf2rcEhvR9lrlctBKezdK2euinTM/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2016002",
+  "klasor": "2016002_sivas_kizilirmak",
+  "klasor_id": "0B3fZgOL--WoEOUp1cUxSMl9Senc",
+  "ad": "Sivas Kızılırmak yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Sivas, Kızılırmak",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoET1gzX2JRdGlTRkk"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2016001",
+  "klasor": "2016001_sivas_kopru",
+  "klasor_id": "0B3fZgOL--WoERHJPZDNwVGM4aTQ",
+  "ad": "Sivas köprü yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Sivas",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "0B3fZgOL--WoETTFmNzFDZy1iaUk"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
  }
 ]

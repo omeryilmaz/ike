@@ -46,6 +46,7 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2018'den itibaren paylaşım klasöründe alt klasör (1_sartname/4_tutanak) açılmadı; kopyalar doğrudan yarışma klasöründe, kategori dosyalar.csv'de.
 - 2017'den itibaren yarışma klasörü de açılmadı: kopyalar yıl klasörüne `<kod>_<ad>_<tür>` adıyla konuyor; drive_klasorleri.csv'de her kod yıl klasörünü gösteriyor.
 - 2017: 15 klasör (011 yok — sitede 2017011 'Aksanat'; ayrıca kodsuz 'sehitlikler' klasörü). Sonuçlu: 001 Samsun 19 Mayıs İzleği (8 kazanan, kimlik tutanağı). 009 Süleymanpaşa: jüri tutanağında yalnız sıra no'ları (42/14/13, mansiyon 33/68/70/3/39), kimlik tutanağı yok. 002, 003, 005, 006, 007, 008, 010, 014 adları klasör adından — şartnameden teyit edilmeli.
+- 2016: 19 yarışma. Sonuçlu: 003 Çaycuma Spor Merkezi (8), 008 İnegöl Belediye Hizmet Binası (7, sıra no'suz), 012 Çaycuma Bilim Merkezi (8). Okunmamış ama sonuç içerebilecek tutanaklar: 013 Balıkesir (tutanak_1-3), 017 EVKA-3 (jüri toplantı tutanakları), 005 Lüleburgaz Yüzme (1. aşama raporu). 006 Caferağa ve 007 Bornova'da kesin şartname yok. Paylaşım klasörüne yalnız sonuçlu 3 yarışmanın şartname+kimlik tutanağı kopyalandı (kısa kayıtların şartnamesi kopyalanmadı, orijinal ID kaynak alanında).
 
 ## Yöntem notları
 - Klasör başına: 1_/2_/3_/4_ alt klasörlerinin doğrudan çocukları + kök listelenir (sartname_ekleri ve 5_projeler atlanır).
