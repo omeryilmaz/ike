@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **53**
+Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **61**
 
 
 ## 2026
@@ -2886,12 +2886,21 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **53**
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1992033 — Fethiye Belediyesi Rant Tesisleri Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** T.C. Fethiye Belediyesi  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1992-05-28/29; sergi: 1992-06-01/15 Fethiye; 1992-06-22/30 Ankara; kolokyum_odul: 1992-06-30
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Şevki Vanlı (Jüri Başkanı), Özer Olgun, Atilla Yücel, Merih Karaaslan, M. Mürşit Günday (yedekten)
+- **Kazananlar:**
+  - 1. Ödül (00842): Özkan Sunar, Cem İlhan
+  - 2. Ödül (23591): Suzan Sanlı, Özlem Berk Bozkoyunlu
+  - 3. Ödül (15989): N. Çiçek Uluğ, M. Murat Uluğ, Erdal Sorgucu, Haldun Aşçıkoca
+  - 1. Mansiyon (11305): Süleyman Bayrak, Ahmet Yertutan
+  - 2. Mansiyon (40025): Mehmet Soylu, Mete Öz
+  - 3. Mansiyon (43872): Yusuf Dino
+  - 4. Mansiyon (10071): Tamer Başbuğ, Hasan Özbay, Baran İdil
+  - 5. Mansiyon (15068): Hüsmen Ersöz
+- _Not: 1. Ödül tatbik kabiliyeti oybirliği._
 
 ### 1992029 — Aydın Belediye Sarayı ve Çevre Düzenlemesi Mimari Proje Yarışması
 - **İdare:** None  
@@ -2901,20 +2910,34 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **53**
 - **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
-### 1992022 — Nevşehir Hacı Bektaş-ı Veli Kültür Merkezi Mimari Proje Yarışması
-- **İdare:** None  
+### 1992022 — Hacı Bektaş-ı Veli Kültür Merkezi Mimari Proje Yarışması
+- **İdare:** T.C. Kültür Bakanlığı  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Takvim:** juri: 1992-12-01
+- **Ödüller:** 1: 100.000.000 TL; 2: 75.000.000 TL; 3: 50.000.000 TL; mansiyon: 3 × 25.000.000 TL
+- **Asli jüri:** Turgut Cansever (Dr.), Muammer Onat (Prof. Dr.), Vacit İmamoğlu (Prof. Dr.), Adnan Taşpınar (Prof. Dr.), Muammer Hacıbaloğlu (Prof. Dr.), Yıldırım Yavuz (Doç. Dr.), Fatin Uluengin
+- **Kazananlar:**
+  - 1. Ödül (65580): Merih Karaaslan, Mürşit Günday
+  - 2. Ödül (33712): Selim Velioğlu, Bora Borçin, Özel Kılıç, Nafi Çil
+  - 3. Ödül (77662): Selamettin Şerifoğlu
+  - 1. Mansiyon (12912): Suzan Kamışlı, Erhan Kamışlı
+  - 2. Mansiyon (65296): Özgür Ecevit, Azize Ecevit, Nüket Ünsal
+  - 3. Mansiyon (10077): Hasan Özbay, Baran İdil, Tamer Başbuğ
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
-### 1992019 — Kütahya Belediyesi Alışveriş Merkezi ve Sosyal Tesisleri Mimari Proje Yarışması
-- **İdare:** None  
+### 1992019 — Kütahya Belediyesi Alışveriş Merkezi ve Sosyal Tesisleri Kompleksi Mimari Proje Yarışması
+- **İdare:** Kütahya Belediyesi  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1992-11-02/04
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** İlgi Yüce Aşkun (Yrd. Doç. Dr., Jüri Başkanı), Feyza Çinicioğlu (Doç. Dr.), Saliha Pekin (okuma belirsiz), M. Demet Noğay, Necat Yılmaz (okuma belirsiz)
+- **Kazananlar:**
+  - 1. Ödül (15109): Nuran Ünsal Karaaslan, Ertan Ergin
+  - 2. Ödül (14561): Kurtul Erkmen, S. Gürhan Bakırküre
+  - 3. Ödül (54935): Cem Açıkkol
+  - 1. Mansiyon (10075): Hasan Özbay, Tamer Başbuğ, Baran İdil
+  - 2. Mansiyon (68125): Taner Erdoğan, Şeniz Erdoğan
+  - 3. Mansiyon (77007): Hüseyin Akdeniz
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1992004 — Ankara Ulus Tarihi Kent Merkezi Saraçlar Çarşısı Mimari Proje Yarışması
@@ -2928,9 +2951,18 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **53**
 ### 1992003 — Ankara 250 Yataklı Çocuk Hastanesi Mimari Proje Yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1992-11-05/07
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Neşet Arolat (Jüri Başkanı), Tülay Taşçıoğlu, Yavuz Önen, Tansu Torun, Müslim Karakayalı
+- **Kazananlar:**
+  - 1. Ödül (75631): 
+  - 2. Ödül (24571): 
+  - 3. Ödül (13579): 
+  - 1. Mansiyon (01505): 
+  - 2. Mansiyon (77235): 
+  - 3. Mansiyon (00011): Güntekin Aydoğan
+  - 4. Mansiyon (25375): Edip Önder Us, Oğuzhan Özturan
+  - 5. Mansiyon (33379): Cem Açıkkol
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1992001 — Atatürk Kültür Merkezi Cumhurbaşkanlığı Senfoni Orkestrası Konser Salonu ve Koro Çalışma Binaları
@@ -2945,12 +2977,21 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **53**
 ## 1991
 
 ### 1991021 — Bursa Hükümet Konağı Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** T.C. Bayındırlık ve İskan Bakanlığı (Bursa Valiliği için)  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1992-01-27/31
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Nezih Eldem (Prof., Jüri Başkanı), Metin Sözen (Prof. Dr.), Gündüz Gökçe (Prof.), P. İlgi Yüce Aşkun (Yrd. Doç. Dr.), İnal Uşşaklı, Mahmut Küçük (yedekten)
+- **Kazananlar:**
+  - 1. Ödül (14192/B): B. Haldun Erdoğan, Nurettin Ünal
+  - 2. Ödül (56823): Mustafa Aytöre, Orhan Akkurt (okuma belirsiz)
+  - 3. Ödül (63755): Ayşegül Arolat, İsmet Babuş, Erdoğan Atakar
+  - 1. Mansiyon (12312): Ümit Asutay, Abdurrahman Yıldırım
+  - 2. Mansiyon (64708): Faruk Eşim, Oğuz Sualp Güreşçioğlu
+  - 3. Mansiyon (13275): Özgür Ecevit, Yahya Kesser
+  - 4. Mansiyon (33333): Arif Birkan İzgin, Şener Nuhut
+  - 5. Mansiyon (10068): Tamer Başbuğ, Hasan Özbay
+- _Not: 8 proje şartnameye aykırılıktan yarışma dışı._
 
 ### 1991020 — Bursa Cumhuriyet Alanı ve Atatürk Caddesi Düzenlemesi Proje Yarışması
 - **İdare:** None  
@@ -2961,12 +3002,21 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **53**
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1991019 — Konya Mevlana Kültür Merkezi Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** T.C. Kültür Bakanlığı  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Takvim:** juri: 1991-04-04
+- **Ödüller:** 1: 100.000.000 TL; 2: 75.000.000 TL; 3: 50.000.000 TL; mansiyon: 5 × 35.000.000 TL
+- **Asli jüri:** Gündüz Gökçe (Prof., Jüri Başkanı), Erten Altaban (Kültür Bak. Müsteşar Yrd.), Yılmaz Batur, Kaya Özgen (Prof. Dr.), Haluk Karamağralı (Prof. Dr.), Suphi Saatçı, Necip Dinç (yedekten; Vedat Dalokay vefatı)
+- **Kazananlar:**
+  - 1. Ödül (11964): Hasan Şener, Hasan Dörter
+  - 2. Ödül (12386): Celal Ersöz, Oğuzhan Öztüran, Edip Önder Us
+  - 3. Ödül (13349): Canan Erselçuk, Cengiz Eren
+  - 1. Mansiyon (12358): Yüksel Erdemir, Mete Öz, Mehmet Soylu
+  - 2. Mansiyon (12412): Suzan Kamışlı, Erhan Kamışlı
+  - 3. Mansiyon (92817): M. Serdar Işık, Faruk Koçak, İbrahim Bakır, S. Şenol Aydın, Çiğdem Çiftçi, Derya Erenler
+  - 4. Mansiyon (12121): Faruk Eşim, Hayri Anamurluoğlu, Sualp Gürüşçioğlu
+  - 5. Mansiyon (83281): Ali Hazım Günvar
+- _Not: Asli jüri üyesi Vedat Dalokay değerlendirme sırasında vefat etti. Kolokyum yapılmadı._
 
 ### 1991017 — İstanbul Bakırköy Surdışı Adalet Binaları Mimari Proje Yarışması
 - **İdare:** None  
@@ -2977,11 +3027,18 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **53**
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1991015 — Düzce İş Merkezi Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** Düzce Belediyesi  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1991-05-25
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Selçuk Batur (Jüri Başkanı), Ersen Gürsel, Cafer Bozkurt, Öcal Ertüzün, Ali Oygan
+- **Kazananlar:**
+  - 1. Ödül (41390): Salih Salalı, Fatih Açıkalın
+  - 2. Ödül (02029): Özcan Uygur, Semra Uygur
+  - 3. Ödül (43627): Atilla Özkaynakçı, Adnan Titiz, Ç. Baysan Bayıcın (okuma belirsiz)
+  - 1. Mansiyon (10066): Hasan Özbay, Tamer Başbuğ, Baran İdil
+  - 2. Mansiyon (12345): Erdal Özyurt, Haydar Karabey
+  - 3. Mansiyon (22591): Mehmet Ertan Yollu
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1991007 — Güzel Ankara Projesi Kent Omurgası Kuzey Bölümü Kentsel Tasarım Yarışması
@@ -3012,11 +3069,13 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **53**
 ## 1990
 
 ### 1990020 — Kayseri Kocasinan Belediyesi Hizmet Binası Sınırlı Ulusal Mimari Proje Yarışması
-- **İdare:** None  
-- **Tür:** None
-- **Takvim:** 
+- **İdare:** Kayseri Kocasinan Belediyesi  
+- **Tür:** Sınırlı (davetli, 7 grup) ulusal mimari proje yarışması
+- **Takvim:** teslim: 1990-09-28; juri: 1990-09-29
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Şevki Vanlı (Jüri Başkanı), Ünal Tümer, Coşkun Erkal, Mehmet Yerebasar
+- **Kazananlar:**
+  - 1. (Birincilik) (None): Mehmet Soylu, Mete Öz
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1990016 — (Adsız klasör 1990016)
