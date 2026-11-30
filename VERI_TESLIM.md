@@ -34,3 +34,22 @@ Kapsam: 2020–2026, 60 yarışma (2019 ve öncesi henüz işlenmedi). Arşiv i�
 - Kayıtlarda "kısa kayıt" olanlarda `takvim`/`juri`/`oduller` boş nesne olabilir.
 - Mevcut sitedeki yarışmalarla eşleştirme `ad` + yıl üzerinden yapılmalı; `kod` sitede yoksa yeni kayıt.
 - Sitede zaten olan ve elle girilmiş bilgilerin üzerine yazmadan önce farklar kontrol edilmeli.
+
+## v3 veritabanı şemasına eşleme (Prisma modelleri)
+
+| JSON | Tablo / alan |
+| --- | --- |
+| `kod` | `yarismalar.arsiv_no` (eşleştirme anahtarı); `yil` = ilk 4 hane |
+| `ad`, `tur`, `yer` | `yarismalar.ad`; `tur` → `yarisma_turleri` (veya `ek_bilgi`); `yer` → `aciklama`/`ek_bilgi` |
+| `idare` | `idareler` (ad ile bul ya da oluştur; `tur` çoğunlukla `belediye`) |
+| `takvim.ilan / soru_son / cevap_ilan / teslim / juri / kimlik_tespit / kolokyum*` | `yarisma_takvimi.ilan_tarihi / soru_son_tarihi / cevap_tarihi / teslim_tarihi / juri_tarihi / sonuc_tarihi / kolokyum_tarihi` (yalnız `YYYY-MM-DD` olanlar; diğerleri `ek_bilgi`) |
+| `juri.danisman / asli / yedek / raportor` | `juri_gorevleri.gorev` = `danisman_juri / asli_juri / yedek_juri / raportor`; "Jüri Başkanı" geçen kişiye ayrıca `juri_baskani`; kişi `kisiler` (ad_soyad; parantez içi unvan → `unvan`/`meslek`) |
+| `juri.raportor_yardimcisi` | enum karşılığı yok → `ek_bilgi` |
+| `kazananlar[]` | her öğe: `ekipler` + `ekip_uyeleri` (`muellifler`→`proje_muellifi`, `danismanlar`→`danisman`, `yardimcilar`→`yardimci`) + `oduller` |
+| `kazananlar[].derece` | "1./2./3. Ödül"→`birinci/ikinci/ucuncu_odul`, "Eşdeğer Ödül"→`esdeger_odul`, "N. Mansiyon"→`mansiyon` (`sira`=N), "Eşdeğer Mansiyon"→`esdeger_mansiyon`, "Satın Alma"→`satinalma`; "4./5. Ödül", "Teşvik Ödülü" ve bölüm önekleri (ör. "3. Bölge — …") için `ek_bilgi`/ekip_adi kullan |
+| `kazananlar[].rumuz`, `sira_no` | `ekipler.ekip_adi` (ör. "Rumuz 13746 · Sıra 2") |
+| `oduller` | tutarlar `oduller.tutar` (metin → sayı; "TL"/"€" → `para_birimi`) |
+| `belgeler[]` | `yarisma_belgeleri`: `tur` = kategoriye göre `sartname/soru_yanit/rapor/tutanak`, `drive_id` = linkteki `/d/{id}/`, `url` = `goruntule`, `baslik` = `ad` |
+| `kazananlar_notu`, `notlar`, `paylasim` | `ek_bilgi` |
+
+Kural: `kazananlar` null ise sitedeki ödül kayıtlarına dokunma. Mevcut kayıtta dolu alanların üzerine yazmadan önce farkı raporla. Kişi eşleştirmede aynı ad_soyad varsa yeni kişi açma.
