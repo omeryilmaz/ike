@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **131** · Sonucu arşivde olan: **36**
+Toplam işlenen yarışma: **145** · Sonucu arşivde olan: **37**
 
 
 ## 2026
@@ -1647,3 +1647,127 @@ Toplam işlenen yarışma: **131** · Sonucu arşivde olan: **36**
 - **Ödüller:** 
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+
+## 2014
+
+### 2014019 — Roboski anıtı yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014018 — TOKİ 7 İklim 7 Bölge yarışması (2014)
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014017 — Erbaa yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014016 — Anamur yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014015 — Düzce Üniversitesi Konuralp Yerleşkesi Gelişim Planı Kentsel Tasarım Proje Yarışması
+- **İdare:** Düzce Üniversitesi  
+- **Tür:** Kentsel tasarım proje yarışması (iki kademeli)
+- **Takvim:** sonuc: 2015-02
+- **Ödüller:** 
+- **Kazananlar:**
+  - 1. Ödül (12769): Doğu Kaptan, Sema Uğurlu, Seda Kurt, Oya Tabanoğlu, Erkan Göray, Ahmet Turan Köksal
+  - 2. Ödül (42089): Erce Funda, Feride Önal, Orkun Özüer, Ersen Gömleksiz, Selim Velioğlu
+  - 3. Ödül (63709): Banu Gürkan Karabey, Emre Özdemir, Erkan Pilgir
+  - 1. Mansiyon (63184): İbrahim Alp, Mehmet Zeyat Hattapoğlu, Jülide Alp, Oknur Çalışkan
+  - 2. Mansiyon (28048): Cenk Çeşmeli, Reva Şermet
+  - 3. Mansiyon (15468): Mehmet Karaca, Elif Karaca, Tamer Şenver, Fatih Eravcı, Engin Esen, H. H. Miraç Gül
+  - 4. Mansiyon (21379): Süleyman Akkaş, Nihal Şenkaya Akkaş
+  - 5. Mansiyon (27345): Serdar Köroğlu, Hakkı Can Özkan
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1F02uQglI3T1QV569Y9ugN1lM_v_Qg6uu
+- _Not: Yarışma 2014'te açıldı, sonuç Şubat 2015. Jüri ve ödül tutarları okunmadı._
+
+### 2014014 — Antalya Konyaaltı yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014011 — Lapseki yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014010 — Çanakkale sosyal konut yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014009 — Eskişehir yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014007 — EXPO Kulesi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014005 — Gökçeada yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014004 — Adana Ticaret Odası yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014003 — Kayseri Ticaret Odası yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+### 2014001 — Odak alanları yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._

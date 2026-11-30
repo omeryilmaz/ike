@@ -13680,5 +13680,410 @@
   "kaynak": {},
   "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli.",
   "belgeler": []
+ },
+ {
+  "kod": "2014019",
+  "klasor": "2014019_roboski",
+  "klasor_id": "1EPyWJtcPEqs2Z1q8lNObAO8sUqnjyqbk",
+  "ad": "Roboski anıtı yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Şırnak, Uludere, Roboski",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014018",
+  "klasor": "2014018_toki_7iklim7bolge",
+  "klasor_id": "0B3fZgOL--WoEWlhiV0N4amZYZnM",
+  "ad": "TOKİ 7 İklim 7 Bölge yarışması (2014)",
+  "idare": null,
+  "tur": null,
+  "yer": null,
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014017",
+  "klasor": "2014017_erbaa",
+  "klasor_id": "0B3fZgOL--WoEOF9BZjNKNlRWNlk",
+  "ad": "Erbaa yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Tokat, Erbaa",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014016",
+  "klasor": "2014016_anamur",
+  "klasor_id": "0B3fZgOL--WoEUXVyN1BNOFg4Szg",
+  "ad": "Anamur yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Mersin, Anamur",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014015",
+  "klasor": "2014015_duzce_universitesi",
+  "klasor_id": "0B3fZgOL--WoEcnlNdEoxbDE4Z1U",
+  "ad": "Düzce Üniversitesi Konuralp Yerleşkesi Gelişim Planı Kentsel Tasarım Proje Yarışması",
+  "idare": "Düzce Üniversitesi",
+  "tur": "Kentsel tasarım proje yarışması (iki kademeli)",
+  "yer": "Düzce, Konuralp Yerleşkesi",
+  "takvim": {
+   "sonuc": "2015-02"
+  },
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": "3",
+    "rumuz": "12769",
+    "muellifler": [
+     "Doğu Kaptan",
+     "Sema Uğurlu",
+     "Seda Kurt",
+     "Oya Tabanoğlu",
+     "Erkan Göray",
+     "Ahmet Turan Köksal"
+    ],
+    "danismanlar": [
+     "Hüseyin Kaptan",
+     "Marco Lombardini",
+     "Murat Er"
+    ],
+    "yardimcilar": [
+     "Süheyda Aylin İnce",
+     "Fatma Gençdoğuş",
+     "Yonca Temizkan",
+     "Ufuk İpek Çevik",
+     "Gabriella Colacicco",
+     "Anne-Lise Roussat-Noyerie",
+     "Enza Di Pinto",
+     "Francesco Stefanini",
+     "Ediz Akyalçın"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": "27",
+    "rumuz": "42089",
+    "muellifler": [
+     "Erce Funda",
+     "Feride Önal",
+     "Orkun Özüer",
+     "Ersen Gömleksiz",
+     "Selim Velioğlu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": "37",
+    "rumuz": "63709",
+    "muellifler": [
+     "Banu Gürkan Karabey",
+     "Emre Özdemir",
+     "Erkan Pilgir"
+    ],
+    "danismanlar": [
+     "Hayri Haydar Karabey",
+     "Seher Demet Yücel"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": "36",
+    "rumuz": "63184",
+    "muellifler": [
+     "İbrahim Alp",
+     "Mehmet Zeyat Hattapoğlu",
+     "Jülide Alp",
+     "Oknur Çalışkan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": "15",
+    "rumuz": "28048",
+    "muellifler": [
+     "Cenk Çeşmeli",
+     "Reva Şermet"
+    ],
+    "danismanlar": [
+     "Tutku Gökalp"
+    ],
+    "yardimcilar": [
+     "Müge Erkılıç",
+     "Mehtap Us"
+    ]
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": "8",
+    "rumuz": "15468",
+    "muellifler": [
+     "Mehmet Karaca",
+     "Elif Karaca",
+     "Tamer Şenver",
+     "Fatih Eravcı",
+     "Engin Esen",
+     "H. H. Miraç Gül"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Nejat Semerci"
+    ]
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": "13",
+    "rumuz": "21379",
+    "muellifler": [
+     "Süleyman Akkaş",
+     "Nihal Şenkaya Akkaş"
+    ],
+    "danismanlar": [
+     "Gülsev Kapucu",
+     "Nevzat Utkan Ilıcalı"
+    ],
+    "yardimcilar": [
+     "Cihat Ömer Akgün",
+     "Necatican Kaytan"
+    ]
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": "56",
+    "rumuz": "27345",
+    "muellifler": [
+     "Serdar Köroğlu",
+     "Hakkı Can Özkan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Ödül ve mansiyon grubu kimlik zarfı belgesinden (Şubat 2015). kimlik_zarflari.docx'te ayrıca birinci kademede elenen 12 ekibin kimlikleri var.",
+  "kaynak": {
+   "odul_mansiyon_kimlik": "0B3fZgOL--WoEbzJ2NkhjdWRxNXM",
+   "birinci_kademe_elenenler_kimlik": "0B3fZgOL--WoERlZSaVdHTTBtQm8",
+   "kimlik_zarflari": "0B3fZgOL--WoEblR0UVhsOGkzVlk"
+  },
+  "notlar": "Yarışma 2014'te açıldı, sonuç Şubat 2015. Jüri ve ödül tutarları okunmadı.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1F02uQglI3T1QV569Y9ugN1lM_v_Qg6uu",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "4_tutanak",
+    "ad": "2014015_duzce_odul_mansiyon_kimlik.pdf",
+    "goruntule": "https://drive.google.com/file/d/1S2kD736GQDQnHz5TH0YRzQVXmE906HIN/view",
+    "gomme": "https://drive.google.com/file/d/1S2kD736GQDQnHz5TH0YRzQVXmE906HIN/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2014014",
+  "klasor": "2014014_antalya_konyaalti",
+  "klasor_id": "0B3fZgOL--WoEazBzNXI5UzQ2Qkk",
+  "ad": "Antalya Konyaaltı yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Antalya, Konyaaltı",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014011",
+  "klasor": "2014011_lapseki",
+  "klasor_id": "0B3fZgOL--WoEZF9wZU5QTEtXWWM",
+  "ad": "Lapseki yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Çanakkale, Lapseki",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014010",
+  "klasor": "2014010_canakkale_sosyal_konut",
+  "klasor_id": "0B3fZgOL--WoEZUJORWpWVk11MTg",
+  "ad": "Çanakkale sosyal konut yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Çanakkale",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014009",
+  "klasor": "2014009_eskisehir",
+  "klasor_id": "0B3fZgOL--WoEeTlZYnhCRklWUWs",
+  "ad": "Eskişehir yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Eskişehir",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014007",
+  "klasor": "2014007_expo_kulesi",
+  "klasor_id": "0B3fZgOL--WoEa01qZ1JhQjdJdmc",
+  "ad": "EXPO Kulesi yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Antalya (EXPO 2016)",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014005",
+  "klasor": "2014005_gokceada",
+  "klasor_id": "0B3fZgOL--WoEalJXX0dBU3BoTjg",
+  "ad": "Gökçeada yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Çanakkale, Gökçeada",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014004",
+  "klasor": "2014004_adana_to",
+  "klasor_id": "0B3fZgOL--WoEQVhudlFhWlR1Ukk",
+  "ad": "Adana Ticaret Odası yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Adana",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014003",
+  "klasor": "2014003_kayseri_to",
+  "klasor_id": "0B3fZgOL--WoESjEySGs1cFpjWkE",
+  "ad": "Kayseri Ticaret Odası yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Kayseri",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
+ },
+ {
+  "kod": "2014001",
+  "klasor": "2014001_odak_alanlari",
+  "klasor_id": "0B3fZgOL--WoEejdXMmxLZHFVNnM",
+  "ad": "Odak alanları yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": null,
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi.",
+  "belgeler": []
  }
 ]
