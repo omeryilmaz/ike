@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **66** · Sonucu arşivde olan: **30**
+Toplam işlenen yarışma: **74** · Sonucu arşivde olan: **31**
 
 
 ## 2026
@@ -1025,4 +1025,96 @@ Toplam işlenen yarışma: **66** · Sonucu arşivde olan: **30**
 - **Ödüller:** 
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1BokGriu8HqDm8G2drJ63E7jPYYqY25_K
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._
+
+
+## 2018
+
+### 2018008 — Cami Tasarımı Fikir Yarışması
+- **İdare:** T.C. Çevre ve Şehircilik Bakanlığı (şartname kapağı: Çevre Bakanlığı Hizmet Binası)  
+- **Tür:** Fikir yarışması, iki kategori: 200 kişilik ve 1000 kişilik cami
+- **Takvim:** ilan: 2018-12
+- **Ödüller:** 
+- **Asli jüri:** Mahmut Sami Kirazoğlu, Hacı Mehmet Güner, Sami Kalfaoğlu, Emine Öğün, Ali Uzay Peker, Mustafa Levent Sungur, Metin Tekin
+- **Kazananlar:**
+  - 200 Kişilik Cami — 1. Ödül (13061): Emrah Bal, İbrahim Bal
+  - 200 Kişilik Cami — 2. Ödül (18927): Celâleddin Hacıbey Çelik, Fatıma Hut, Selcen Çelik
+  - 200 Kişilik Cami — 3. Ödül (63741): Esra Aydoğan Moza
+  - 200 Kişilik Cami — Mansiyon (28540): Talha Haksever, Beyza Yazıcı, Hilal Güneş, Fatma Öztürk, Çisel Ezgi Karakoyun, Durukan Devrim
+  - 200 Kişilik Cami — Mansiyon (72619): İbrahim Hakkı Yiğit, Bekir Sami Ateşçi, Osman Balak, Şeyma Bilbey, Numan Ebubekir Yüksel, Recep Sir, Mustafa Öncü, Esra Gökbel, Esma Kişmiroğlu, Abdullah Musab Kepenek, Mehmet Ashi, Samet Lülecioğlu, Melek Naldemirci Kaya, Elif Alkan
+  - 200 Kişilik Cami — Mansiyon (81407): Mustafa Mumcu, Cansu Arcan Mumcu
+  - 200 Kişilik Cami — Satın Alma (36910): İlker İğdeli
+  - 200 Kişilik Cami — Satın Alma (92681): Abdullah Ateş, Şeyma Köse Ateş
+  - 1000 Kişilik Cami — 1. Ödül (47251): Bünyamin Atan
+  - 1000 Kişilik Cami — 2. Ödül (12401): Fırat Doğan, Burcu Kırcan Doğan
+  - 1000 Kişilik Cami — 3. Ödül (25173): Ahmet Yılmaz, Bekir Sami Ateşçi, Osman Balak, Şeyma Bilbey, Numan Ebubekir Yüksel, Recep Sir, Mustafa Öncü, Esra Gökbel, Esma Kişmiroğlu, Abdullah Musab Kepenek, Mehmet Ashi, Samet Lülecioğlu, Melek Naldemirci Kaya, Elif Alkan
+  - 1000 Kişilik Cami — Mansiyon (79083): Cihan Sevindik, Senem Müştak
+  - 1000 Kişilik Cami — Mansiyon (03519): Murat Demircan, Şeyma Alkan, Asiye Aktaş
+  - 1000 Kişilik Cami — Mansiyon (75614): Abdullah Ateş, Şeyma Köse Ateş
+  - 1000 Kişilik Cami — Satın Alma (61797): Neşe Dokuzer
+  - 1000 Kişilik Cami — Satın Alma (19767): Kamil Kaptan, Begüm Yalçın
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1wkG375hUJ8cLbF2UFemeN6rtOTZZajCP
+- _Not: Ödül tutarları ve takvim şartnameden (6.7MB .doc) okunmadı. Abdullah Ateş/Şeyma Köse Ateş iki kategoride ödül aldı (A satın alma, B mansiyon); 'Ateşçi' ekibi de iki kategoride._
+
+### 2018007 — Kentsel Belleğin İzleri Üzerinden Akhisar Eski Belediye Meydanı ve Yakın Çevresi Ulusal Mimarlık ve Kentsel Tasarım Fikir Yarışması
+- **İdare:** Akhisar Belediyesi  
+- **Tür:** Ulusal mimarlık ve kentsel tasarım fikir yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1LIwxCT9KR89mCo2oR7XEewp5_uOy4sTc
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._
+
+### 2018006 — İstanbul Sanayi Odası Odakule Pasajı Ulusal Tasarım Yarışması
+- **İdare:** İstanbul Sanayi Odası  
+- **Tür:** Serbest ulusal tasarım yarışması (tüm tasarım ve sanat alanlarına açık)
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Uyn5PnWZaUbXR8DbF7WJcKGN-K5Yk-Wb
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._
+
+### 2018005 — Lüleburgaz Belediyesi Kore Savaşı Anma Alanı ve Ziyaretçi Merkezi Mimari Proje Yarışması
+- **İdare:** Lüleburgaz Belediyesi  
+- **Tür:** Mimari proje yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1oC0Tc15T3HsZjCRaLSCRMOMQqEFEpVn4
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Şartname Kasım 2018. Klasörde ombudsman raporu ve katılım tutanağı var (okunmadı)._
+
+### 2018004 — Kamu Binaları Tasarımı Fikir Yarışması
+- **İdare:** İller Bankası A.Ş.  
+- **Tür:** Fikir yarışması (4734 sayılı KİK)
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1oY-P8m9M60WZrO935ThoiF8d2AMzpSCg
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Şartname Haziran 2018._
+
+### 2018003 — Orhan Dinç Mezarı Ulusal Fikir Yarışması
+- **İdare:** Türk Serbest Mimarlar Derneği (TSMD)  
+- **Tür:** Ulusal fikir yarışması (TSMD gönüllülük esaslı yarışma yönetmeliği)
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1iaWgLezCwvgg6A3hjidbJSmYNk1D5IuJ
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Şartname Nisan 2018._
+
+### 2018002 — Çanakkale Belediyesi Çarşı, Yaşam Merkezi ve Otopark ile Yakın Çevresi Ulusal Mimari Proje Yarışması
+- **İdare:** Çanakkale Belediyesi  
+- **Tür:** Ulusal mimari proje yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1ZaKk99jOj1MCOzoMsH0v4qLXft6SUt0I
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._
+
+### 2018001 — Mersin Büyükşehir Belediyesi Tevfik Sırrı Gür Stadyumu ile Çamlıbel Limanı Arası Kıyı ve Rekreasyon Düzenlemesi Fikir Projesi Yarışması
+- **İdare:** Mersin Büyükşehir Belediyesi  
+- **Tür:** Fikir projesi yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1zbniQjOpPc4Y0nKtNGKjZBWrnOk96p6Z
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._

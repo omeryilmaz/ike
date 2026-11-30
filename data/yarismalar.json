@@ -10887,5 +10887,578 @@
     "gomme": "https://drive.google.com/file/d/1Ldi3antEFYBGrGebVa9E3U9NI64-x-mY/preview"
    }
   ]
+ },
+ {
+  "kod": "2018008",
+  "klasor": "2018008_cami_tasarimi",
+  "klasor_id": "1o0BdYhYRoe6cwQstbWTit_O5cG0szqgz",
+  "ad": "Cami Tasarımı Fikir Yarışması",
+  "idare": "T.C. Çevre ve Şehircilik Bakanlığı (şartname kapağı: Çevre Bakanlığı Hizmet Binası)",
+  "tur": "Fikir yarışması, iki kategori: 200 kişilik ve 1000 kişilik cami",
+  "yer": null,
+  "takvim": {
+   "ilan": "2018-12"
+  },
+  "juri": {
+   "danisman": [
+    "Fatma Varank",
+    "Banu Aslan Can",
+    "Yusuf Büyük",
+    "Haydar Bekiroğlu"
+   ],
+   "asli": [
+    "Mahmut Sami Kirazoğlu",
+    "Hacı Mehmet Güner",
+    "Sami Kalfaoğlu",
+    "Emine Öğün",
+    "Ali Uzay Peker",
+    "Mustafa Levent Sungur",
+    "Metin Tekin"
+   ],
+   "yedek": [
+    "Murat Akınbingöl",
+    "Alidost Ertuğrul",
+    "Dursun Duyar",
+    "Bilgin Köseoğlu"
+   ],
+   "raportor": [],
+   "raportor_yardimcisi": []
+  },
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": [
+   {
+    "derece": "200 Kişilik Cami — 1. Ödül",
+    "sira_no": "1 (A)",
+    "rumuz": "13061",
+    "muellifler": [
+     "Emrah Bal",
+     "İbrahim Bal"
+    ],
+    "danismanlar": [
+     "Ezel Yağmur Çebi Okumuş",
+     "Cemil Hamdi Okumuş"
+    ],
+    "yardimcilar": [
+     "Abdülsamed Tankız",
+     "Ufuk Şencanlı",
+     "Ufuk Gündağ"
+    ]
+   },
+   {
+    "derece": "200 Kişilik Cami — 2. Ödül",
+    "sira_no": "77 (A)",
+    "rumuz": "18927",
+    "muellifler": [
+     "Celâleddin Hacıbey Çelik",
+     "Fatıma Hut",
+     "Selcen Çelik"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Reşad Çoban",
+     "Melisa Boztepe",
+     "Şeyma Büyükkoçak"
+    ]
+   },
+   {
+    "derece": "200 Kişilik Cami — 3. Ödül",
+    "sira_no": "103 (A)",
+    "rumuz": "63741",
+    "muellifler": [
+     "Esra Aydoğan Moza"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Damla Tarhan",
+     "Ayşe Karahasanoğlu",
+     "Merve Tuygar"
+    ]
+   },
+   {
+    "derece": "200 Kişilik Cami — Mansiyon",
+    "sira_no": "74 (A)",
+    "rumuz": "28540",
+    "muellifler": [
+     "Talha Haksever",
+     "Beyza Yazıcı",
+     "Hilal Güneş",
+     "Fatma Öztürk",
+     "Çisel Ezgi Karakoyun",
+     "Durukan Devrim"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "200 Kişilik Cami — Mansiyon",
+    "sira_no": "83 (A)",
+    "rumuz": "72619",
+    "muellifler": [
+     "İbrahim Hakkı Yiğit",
+     "Bekir Sami Ateşçi",
+     "Osman Balak",
+     "Şeyma Bilbey",
+     "Numan Ebubekir Yüksel",
+     "Recep Sir",
+     "Mustafa Öncü",
+     "Esra Gökbel",
+     "Esma Kişmiroğlu",
+     "Abdullah Musab Kepenek",
+     "Mehmet Ashi",
+     "Samet Lülecioğlu",
+     "Melek Naldemirci Kaya",
+     "Elif Alkan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "200 Kişilik Cami — Mansiyon",
+    "sira_no": "120 (A)",
+    "rumuz": "81407",
+    "muellifler": [
+     "Mustafa Mumcu",
+     "Cansu Arcan Mumcu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Mehmet Dikici",
+     "Meryem Yiyen",
+     "Haşim Atmaca"
+    ]
+   },
+   {
+    "derece": "200 Kişilik Cami — Satın Alma",
+    "sira_no": "28 (A)",
+    "rumuz": "36910",
+    "muellifler": [
+     "İlker İğdeli"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Tuğçe Sert",
+     "Zehra Yeğin",
+     "Oğuzhan Karacan",
+     "Aybike Can",
+     "Batuhan Pavlenko"
+    ]
+   },
+   {
+    "derece": "200 Kişilik Cami — Satın Alma",
+    "sira_no": "179 (A)",
+    "rumuz": "92681",
+    "muellifler": [
+     "Abdullah Ateş",
+     "Şeyma Köse Ateş"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Ahmet Çakmak",
+     "Mert Büyükbakır",
+     "Sinem Türkmen"
+    ]
+   },
+   {
+    "derece": "1000 Kişilik Cami — 1. Ödül",
+    "sira_no": "105 (B)",
+    "rumuz": "47251",
+    "muellifler": [
+     "Bünyamin Atan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Oğuzhan Yılmaz"
+    ]
+   },
+   {
+    "derece": "1000 Kişilik Cami — 2. Ödül",
+    "sira_no": "56 (B)",
+    "rumuz": "12401",
+    "muellifler": [
+     "Fırat Doğan",
+     "Burcu Kırcan Doğan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1000 Kişilik Cami — 3. Ödül",
+    "sira_no": "61 (B)",
+    "rumuz": "25173",
+    "muellifler": [
+     "Ahmet Yılmaz",
+     "Bekir Sami Ateşçi",
+     "Osman Balak",
+     "Şeyma Bilbey",
+     "Numan Ebubekir Yüksel",
+     "Recep Sir",
+     "Mustafa Öncü",
+     "Esra Gökbel",
+     "Esma Kişmiroğlu",
+     "Abdullah Musab Kepenek",
+     "Mehmet Ashi",
+     "Samet Lülecioğlu",
+     "Melek Naldemirci Kaya",
+     "Elif Alkan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1000 Kişilik Cami — Mansiyon",
+    "sira_no": "1 (B)",
+    "rumuz": "79083",
+    "muellifler": [
+     "Cihan Sevindik",
+     "Senem Müştak"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Ezgi Atalayın",
+     "Fatıma Sak",
+     "Cansu Kılıç"
+    ]
+   },
+   {
+    "derece": "1000 Kişilik Cami — Mansiyon",
+    "sira_no": "6 (B)",
+    "rumuz": "03519",
+    "muellifler": [
+     "Murat Demircan",
+     "Şeyma Alkan",
+     "Asiye Aktaş"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1000 Kişilik Cami — Mansiyon",
+    "sira_no": "81 (B)",
+    "rumuz": "75614",
+    "muellifler": [
+     "Abdullah Ateş",
+     "Şeyma Köse Ateş"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Ahmet Çakmak",
+     "Mert Büyükbakır"
+    ]
+   },
+   {
+    "derece": "1000 Kişilik Cami — Satın Alma",
+    "sira_no": "21 (B)",
+    "rumuz": "61797",
+    "muellifler": [
+     "Neşe Dokuzer"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1000 Kişilik Cami — Satın Alma",
+    "sira_no": "75 (B)",
+    "rumuz": "19767",
+    "muellifler": [
+     "Kamil Kaptan",
+     "Begüm Yalçın"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı (Jüri Değerlendirme Çalışmaları Tutanak II, taranmış jpg) okunarak girildi; jüri adları tutanak imza bloğundan.",
+  "kaynak": {
+   "sartname": "1ZboSY5ZVR3T0qoUWyuz6g3uzTPFMvfHD",
+   "kimlik_tespit_jpg": [
+    "1t5hbXavLFo3_K-NDqjMCV2JdzCI6MyG-",
+    "1rnUwvemWsJK9HpF4SD1M6v8FO7AeVP5Z",
+    "1NIiP-eb629Riu37tIzCNkoObY5gcsAaP",
+    "1VXqKc0_DIBnTfO6005GdBfBIvpMFR71D"
+   ],
+   "juri_raporu_klasor": "1aQ5Q41oowibN5oL8WWpIuN678oTLYVOm"
+  },
+  "notlar": "Ödül tutarları ve takvim şartnameden (6.7MB .doc) okunmadı. Abdullah Ateş/Şeyma Köse Ateş iki kategoride ödül aldı (A satın alma, B mansiyon); 'Ateşçi' ekibi de iki kategoride.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1wkG375hUJ8cLbF2UFemeN6rtOTZZajCP",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "cami_tasarimi_sartname.doc",
+    "goruntule": "https://drive.google.com/file/d/1JzXLGZmI7eXsjXA_FHSE18CjgbhSPC0k/view",
+    "gomme": "https://drive.google.com/file/d/1JzXLGZmI7eXsjXA_FHSE18CjgbhSPC0k/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "cami_kimlik_tespit_1.jpg",
+    "goruntule": "https://drive.google.com/file/d/1qijK2orkb6UeCaSWwp8fndAIiWofHBPz/view",
+    "gomme": "https://drive.google.com/file/d/1qijK2orkb6UeCaSWwp8fndAIiWofHBPz/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "cami_kimlik_tespit_2.jpg",
+    "goruntule": "https://drive.google.com/file/d/183XLIgNjVyvq_IFeVkl4y-ohJoJdQYCE/view",
+    "gomme": "https://drive.google.com/file/d/183XLIgNjVyvq_IFeVkl4y-ohJoJdQYCE/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "cami_kimlik_tespit_3.jpg",
+    "goruntule": "https://drive.google.com/file/d/1pIGLQW6dDD5d_on_ALya3BiaNx2na-Fh/view",
+    "gomme": "https://drive.google.com/file/d/1pIGLQW6dDD5d_on_ALya3BiaNx2na-Fh/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "cami_kimlik_tespit_4.jpg",
+    "goruntule": "https://drive.google.com/file/d/1tOs5W0AYMfY67HI9_JiK0XBGk3kHllHA/view",
+    "gomme": "https://drive.google.com/file/d/1tOs5W0AYMfY67HI9_JiK0XBGk3kHllHA/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2018007",
+  "klasor": "2018007_akhisar",
+  "klasor_id": "18jR1wmne4bKQoV9Cmg4CmLclKo2oPqPk",
+  "ad": "Kentsel Belleğin İzleri Üzerinden Akhisar Eski Belediye Meydanı ve Yakın Çevresi Ulusal Mimarlık ve Kentsel Tasarım Fikir Yarışması",
+  "idare": "Akhisar Belediyesi",
+  "tur": "Ulusal mimarlık ve kentsel tasarım fikir yarışması",
+  "yer": "Manisa, Akhisar — Eski Belediye Meydanı ve yakın çevresi",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "1DXGluEkid8zEKEzHsVEjxYbLBF1f7eod"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1LIwxCT9KR89mCo2oR7XEewp5_uOy4sTc",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "akhisar_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1I5AjsmMW_2P4LGii1AR8HmzKddzYW0lm/view",
+    "gomme": "https://drive.google.com/file/d/1I5AjsmMW_2P4LGii1AR8HmzKddzYW0lm/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2018006",
+  "klasor": "2018006_odakule",
+  "klasor_id": "14ITEAt540LP6AdVeK0Kcp6vOpEv58ERc",
+  "ad": "İstanbul Sanayi Odası Odakule Pasajı Ulusal Tasarım Yarışması",
+  "idare": "İstanbul Sanayi Odası",
+  "tur": "Serbest ulusal tasarım yarışması (tüm tasarım ve sanat alanlarına açık)",
+  "yer": "İstanbul, Beyoğlu — Odakule Binası pasajı (Meşrutiyet ve İstiklal caddeleri arası)",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "1VHjnkQNBtSqrZcmgLFHQmsyvXWrU9-j1"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1Uyn5PnWZaUbXR8DbF7WJcKGN-K5Yk-Wb",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "odakule_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1Ig0qC2d7g4_lQF9qpk1gdVEL2K4UldF_/view",
+    "gomme": "https://drive.google.com/file/d/1Ig0qC2d7g4_lQF9qpk1gdVEL2K4UldF_/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2018005",
+  "klasor": "2018005_luleburgaz_kore",
+  "klasor_id": "15Qhy45ZAcRDZ8Qe9_8RDL-TBgg0PESsg",
+  "ad": "Lüleburgaz Belediyesi Kore Savaşı Anma Alanı ve Ziyaretçi Merkezi Mimari Proje Yarışması",
+  "idare": "Lüleburgaz Belediyesi",
+  "tur": "Mimari proje yarışması",
+  "yer": "Lüleburgaz, Kırklareli",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "1w5T9UFEjBB0MZgCZ78G1B0gjZkjpJfCg",
+   "soru_yanit": "1a7kCJS8zlPROswVHpmAFjxAfim9UQH1p",
+   "ombudsman": "1CgnuKdwA8M86H_Int9l_zSGtH8KS4hQ-",
+   "katilim_tutanagi": "1OoA8WddsZsT-vxoDlXCWO7hQemWFNgNt"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Şartname Kasım 2018. Klasörde ombudsman raporu ve katılım tutanağı var (okunmadı).",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1oC0Tc15T3HsZjCRaLSCRMOMQqEFEpVn4",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "luleburgaz_kore_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1gv454DM_5ReydGvltQtYRG4XdC9htKCs/view",
+    "gomme": "https://drive.google.com/file/d/1gv454DM_5ReydGvltQtYRG4XdC9htKCs/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2018004",
+  "klasor": "2018004_kamu_binalari",
+  "klasor_id": "1CHCR-qd-X2C22FYFlaLcC36e5YaGcs4e",
+  "ad": "Kamu Binaları Tasarımı Fikir Yarışması",
+  "idare": "İller Bankası A.Ş.",
+  "tur": "Fikir yarışması (4734 sayılı KİK)",
+  "yer": null,
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "16H2lxHZEPQ42Qq59Qp7QkELQdECYeeWM"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Şartname Haziran 2018.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1oY-P8m9M60WZrO935ThoiF8d2AMzpSCg",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "kamu_binalari_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1689rKDk9RSDWX_mF8WGxhcTTZ_2vrtrD/view",
+    "gomme": "https://drive.google.com/file/d/1689rKDk9RSDWX_mF8WGxhcTTZ_2vrtrD/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2018003",
+  "klasor": "2018003_orhan_dinc_yarismasi",
+  "klasor_id": "1M3ojxMH2F5ONJ13yS9phIap50tmSWbz3",
+  "ad": "Orhan Dinç Mezarı Ulusal Fikir Yarışması",
+  "idare": "Türk Serbest Mimarlar Derneği (TSMD)",
+  "tur": "Ulusal fikir yarışması (TSMD gönüllülük esaslı yarışma yönetmeliği)",
+  "yer": null,
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "1Oshs0kBfvykwA5tb6ptHSfXLAdC9vyXs"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Şartname Nisan 2018.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1iaWgLezCwvgg6A3hjidbJSmYNk1D5IuJ",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "orhan_dinc_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1Fo7usxiOjac1iLAlhB23ti7geRs0BnJO/view",
+    "gomme": "https://drive.google.com/file/d/1Fo7usxiOjac1iLAlhB23ti7geRs0BnJO/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2018002",
+  "klasor": "2018002_canakkale_carsi",
+  "klasor_id": "1wAAsemNXGfmBNT9y6itzKV3FEy4xmaIh",
+  "ad": "Çanakkale Belediyesi Çarşı, Yaşam Merkezi ve Otopark ile Yakın Çevresi Ulusal Mimari Proje Yarışması",
+  "idare": "Çanakkale Belediyesi",
+  "tur": "Ulusal mimari proje yarışması",
+  "yer": "Çanakkale Merkez, Kemalpaşa Mah., 178 ada 20-22, 47, 48 parseller (6.756 m², mevcut Belediye İş Merkezi ve Katlı Otopark)",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "1XU8EvkRpwIOYVP9opOxD9kNo5VJhafM6"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1ZaKk99jOj1MCOzoMsH0v4qLXft6SUt0I",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "canakkale_carsi_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1aHFv2vlTuEOuniIxqGgR6u8SSDammBEK/view",
+    "gomme": "https://drive.google.com/file/d/1aHFv2vlTuEOuniIxqGgR6u8SSDammBEK/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2018001",
+  "klasor": "2018001_mersin_tevfik_sirri_gur",
+  "klasor_id": "1AuewNVNDp6aLuiph3WVyiVcYQccnaw2N",
+  "ad": "Mersin Büyükşehir Belediyesi Tevfik Sırrı Gür Stadyumu ile Çamlıbel Limanı Arası Kıyı ve Rekreasyon Düzenlemesi Fikir Projesi Yarışması",
+  "idare": "Mersin Büyükşehir Belediyesi",
+  "tur": "Fikir projesi yarışması",
+  "yer": "Mersin — Tevfik Sırrı Gür Stadyumu ile Çamlıbel Limanı arası kıyı",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {
+   "sartname": "1Hku_X5ySSmG6JuZQ3pXQraSO4N50ncNz"
+  },
+  "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1zbniQjOpPc4Y0nKtNGKjZBWrnOk96p6Z",
+   "sartname": "https://drive.google.com/drive/folders/",
+   "soru_yanit": "https://drive.google.com/drive/folders/",
+   "rapor": "https://drive.google.com/drive/folders/",
+   "tutanak": "https://drive.google.com/drive/folders/"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "mersin_kiyi_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1EonsoUvemnH_atw7mWhYmDgm5uyPfFI_/view",
+    "gomme": "https://drive.google.com/file/d/1EonsoUvemnH_atw7mWhYmDgm5uyPfFI_/preview"
+   }
+  ]
  }
 ]

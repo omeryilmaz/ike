@@ -42,6 +42,8 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2019: 6 yarışma. Sonuçlu: 005 Erenköy (11 kazanan), 006 Torbalı (6). Sonuçsuz/kısa: 001 İztuzu, 002 İTÜ İşletme (yalnız taslak ilan okundu; yeni docx 1JopoeE1PFhoW9fI504JbNxunX0DiBUB4 okunmadı), 003 OliVelo, 004 10 Ekim.
 - 2019004 10 Ekim (Emek, Barış, Demokrasi Anıt Meydanı) ile sitedeki 2020022 '10 Ekim Anıtı ve Anma Yeri' aynı yarışma olabilir — kontrol edilmeli.
 - 2019 paylaşım klasörü: 19-0ePJjwdBrZCer2q5IKiuX79AvoVtz4 (yalnız şartname/ilan ve sonuç belgeleri kopyalandı).
+- 2018: 8 yarışma. Sonuçlu yalnız 008 Cami Tasarımı (Çevre ve Şehircilik Bak., iki kategori, 16 ödül; kimlik tutanağı taranmış jpg'den okundu). Diğer 7'si kısa kayıt (yalnız şartname). 007 Akhisar/3_rapor'da 50MB'lık şartname ekleri; 005 Lüleburgaz'da ombudsman raporu ve katılım tutanağı (okunmadı).
+- 2018'den itibaren paylaşım klasöründe alt klasör (1_sartname/4_tutanak) açılmadı; kopyalar doğrudan yarışma klasöründe, kategori dosyalar.csv'de.
 
 ## Yöntem notları
 - Klasör başına: 1_/2_/3_/4_ alt klasörlerinin doğrudan çocukları + kök listelenir (sartname_ekleri ve 5_projeler atlanır).
