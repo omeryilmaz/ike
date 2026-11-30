@@ -32,7 +32,7 @@ Kapsam: 2020–2026, 60 yarışma (2019 ve öncesi henüz işlenmedi). Arşiv i�
 
 ## Dikkat
 - Kayıtlarda "kısa kayıt" olanlarda `takvim`/`juri`/`oduller` boş nesne olabilir.
-- Mevcut sitedeki yarışmalarla eşleştirme `ad` + yıl üzerinden yapılmalı; `kod` sitede yoksa yeni kayıt.
+- Mevcut sitedeki yarışmalarla eşleştirme `kod` = `yarismalar.arsiv_no` üzerinden yapılmalı (yoksa ad + yıl); hiçbiri tutmazsa yeni kayıt.
 - Sitede zaten olan ve elle girilmiş bilgilerin üzerine yazmadan önce farklar kontrol edilmeli.
 
 ## v3 veritabanı şemasına eşleme (Prisma modelleri)
