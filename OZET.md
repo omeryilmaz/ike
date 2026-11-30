@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **80**
+Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
 
 
 ## 2026
@@ -3493,13 +3493,20 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **80**
 - **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
-### 1985015 — İstanbul Çamlıca Dinlenme Merkezi ve Rekreasyon Alanı Proje Yarışması
-- **İdare:** None  
+### 1985015 — İstanbul Çamlıca Dinlenme ve Rekreasyon Merkezi Mimari Proje Yarışması
+- **İdare:** T.C. Bayındırlık ve İskan Bakanlığı  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** teslim: 1985-09-02; juri: 1985-09-11/12
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Maruf Önal (Jüri Başkanı), Sevim Tiryaki, Yılmaz Küçük (yedekten), Ergun Unaran, Hami Gürün, Ragıp Buluç
+- **Kazananlar:**
+  - 1. Ödül (70867): Nafiz Aköz, İsmail Erdoğmuş
+  - 2. Ödül (00533): Cüneyt Pekel, Besim Ömer Dartan
+  - 3. Ödül (90019): Burhanettin Haldun Erdoğan
+  - 1. Mansiyon (12367): Emine Eken, H. Serdar Gürol, Başol Tosun
+  - 2. Mansiyon (22885): Nuran Karaaslan, Merih Karaaslan
+  - 3. Mansiyon (42474): Çiçek Tuncer
+- _Not: 5 ve 20 sıra no'lu projeler çatı örtüsü şartı nedeniyle yarışma dışı._
 
 ### 1985014 — İstanbul Yenikapı Kültür ve Eğlence Parkı Mimari Proje ve Çevre Düzenlemesi Yarışması
 - **İdare:** None  
@@ -3510,19 +3517,34 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **80**
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1985013 — Erzincan Hükümet Konağı Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** T.C. Bayındırlık ve İskan Bakanlığı  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1985-09-13/15
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Doğan Kuban (Prof., Jüri Başkanı), Tanju Kaptanoğlu, Ragıp Buluç, Sadık Sümer, İhsan Onrat
+- **Kazananlar:**
+  - 1. Ödül (54321): Orhan Genç, N. Kurtuluş Konur
+  - 2. Ödül (31416): Öner Olcay, Yurdanur Sepkin, I. Seda Özyılmaz
+  - 3. Ödül (33007): Mustafa Aytöre, Hayri Anamurluoğlu
+  - 1. Mansiyon (11082): 
+  - 2. Mansiyon (42475): Çiçek Tuncer, Ebubekir Özmert
+  - 3. Mansiyon (27649): Şükrü Ünal
+  - 4. Mansiyon (71284): Yakup Hazan
+  - 5. Mansiyon (11133): Alpay Aşkun, P. İlgi Yüce Aşkun
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
-### 1985011 — Batıkent Gençlik ve Toplum Merkezi ile İslam Kültür Merkezi Mimari Proje Yarışması
-- **İdare:** None  
+### 1985011 — Batıkent Gençlik ve Toplum Merkezi ile İslam Kültür Merkezi Ulusal Mimari Proje Yarışması
+- **İdare:** Kent-Koop (Batıkent Konut Üretim Yapı Kooperatifleri Birliği)  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1985-08-01/02
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Nezih Eldem (Prof., Jüri Başkanı), Mustafa Aslaner, Doğan Kuban, Şevki Vanlı, Haluk Karamağralı, Coşkun Erkal, Emre Madran (yedekten), Ersin Arısoy (yedekten)
+- **Kazananlar:**
+  - 1. Ödül (21876): Özgür Ecevit
+  - 2. Ödül (60231): Baran İdil, Hasan Özbay, Tamer Başbuğ
+  - 3. Ödül (56379): Aynur Gençata, Cengiz Gençata
+  - 1. Mansiyon (15703): Edip Önder Us, Nuran Karaaslan, Merih Karaaslan
+  - 2. Mansiyon (43970): Ergun Aksel (okuma belirsiz)
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1985008 — Ankara Şehirlerarası Otobüs Terminali ve Çevre Düzenlemesi Proje Yarışması

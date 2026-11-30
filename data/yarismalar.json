@@ -21803,18 +21803,116 @@
   "kod": "1985015",
   "klasor": "1985015_istanbul_camlica_dinlenme_merkezi_ve_rekreasyon_alani_proje_yarismasi",
   "klasor_id": "1MR6t0jUTOSuOzUb8pdbdNC-GKBsb5AhI",
-  "ad": "İstanbul Çamlıca Dinlenme Merkezi ve Rekreasyon Alanı Proje Yarışması",
-  "idare": null,
+  "ad": "İstanbul Çamlıca Dinlenme ve Rekreasyon Merkezi Mimari Proje Yarışması",
+  "idare": "T.C. Bayındırlık ve İskan Bakanlığı",
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "teslim": "1985-09-02",
+   "juri": "1985-09-11/12"
+  },
+  "juri": {
+   "asli": [
+    "Maruf Önal (Jüri Başkanı)",
+    "Sevim Tiryaki",
+    "Yılmaz Küçük (yedekten)",
+    "Ergun Unaran",
+    "Hami Gürün",
+    "Ragıp Buluç"
+   ],
+   "danisman": [
+    "Fahrettin Kerim Gökay (katılmadı)",
+    "Tülinay Demirkol (katılmadı)",
+    "Adil Üçok (katılmadı)",
+    "Sevim Saatçi",
+    "Mustafa Atukalp"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
-  "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
+  "katilim": 23,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 6,
+    "rumuz": "70867",
+    "muellifler": [
+     "Nafiz Aköz",
+     "İsmail Erdoğmuş"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 18,
+    "rumuz": "00533",
+    "muellifler": [
+     "Cüneyt Pekel",
+     "Besim Ömer Dartan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 1,
+    "rumuz": "90019",
+    "muellifler": [
+     "Burhanettin Haldun Erdoğan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Öner Ahmet Köse"
+    ]
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 10,
+    "rumuz": "12367",
+    "muellifler": [
+     "Emine Eken",
+     "H. Serdar Gürol",
+     "Başol Tosun"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Kemal Dündar Gürol",
+     "Ali Çetin"
+    ]
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 22,
+    "rumuz": "22885",
+    "muellifler": [
+     "Nuran Karaaslan",
+     "Merih Karaaslan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "İlker Aksu",
+     "Okan Erdal",
+     "Kutgün Eyüpgiller"
+    ]
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 11,
+    "rumuz": "42474",
+    "muellifler": [
+     "Çiçek Tuncer"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Ebubekir Özmert"
+    ]
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı (OCR). 1. Ödül uygulanabilirliği saptandı.",
+  "kaynak": {
+   "tutanak": "1985015_1_tutanak_ocr.pdf (1QZsKH1-8ZP_Vr3wsKjVZXTI4ExtA5xrY)"
+  },
+  "notlar": "5 ve 20 sıra no'lu projeler çatı örtüsü şartı nedeniyle yarışma dışı.",
   "belgeler": []
  },
  {
@@ -21840,16 +21938,131 @@
   "klasor": "1985013_erzincan_hukumet_konagi_mimari_proje_yarismasi",
   "klasor_id": "1D70TIuh86J0bW9t7Ayw6UgD33k9G76q9",
   "ad": "Erzincan Hükümet Konağı Mimari Proje Yarışması",
-  "idare": null,
+  "idare": "T.C. Bayındırlık ve İskan Bakanlığı",
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "juri": "1985-09-13/15"
+  },
+  "juri": {
+   "asli": [
+    "Doğan Kuban (Prof., Jüri Başkanı)",
+    "Tanju Kaptanoğlu",
+    "Ragıp Buluç",
+    "Sadık Sümer",
+    "İhsan Onrat"
+   ],
+   "danisman": [
+    "Metin İlyas Aksoy",
+    "Erol Kösebalaban",
+    "Taner Koçyıldırım",
+    "H. Selami Boylu",
+    "Orhan Ersen",
+    "Rahmi Kasapoğlu",
+    "Semra Koyaş"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
+  "katilim": 38,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 36,
+    "rumuz": "54321",
+    "muellifler": [
+     "Orhan Genç",
+     "N. Kurtuluş Konur"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Zekiye Yağcı",
+     "Nurettin Saraç"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 19,
+    "rumuz": "31416",
+    "muellifler": [
+     "Öner Olcay",
+     "Yurdanur Sepkin",
+     "I. Seda Özyılmaz"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Semih Dimicioğlu"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 37,
+    "rumuz": "33007",
+    "muellifler": [
+     "Mustafa Aytöre",
+     "Hayri Anamurluoğlu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 7,
+    "rumuz": "11082",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 17,
+    "rumuz": "42475",
+    "muellifler": [
+     "Çiçek Tuncer",
+     "Ebubekir Özmert"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 20,
+    "rumuz": "27649",
+    "muellifler": [
+     "Şükrü Ünal"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": 38,
+    "rumuz": "71284",
+    "muellifler": [
+     "Yakup Hazan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "İbrahim Şekerci"
+    ]
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": 8,
+    "rumuz": "11133",
+    "muellifler": [
+     "Alpay Aşkun",
+     "P. İlgi Yüce Aşkun"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Güven Yardım"
+    ]
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı OCR; 1. Mansiyon müellifi okunamadı (yalnız mühendis adları seçilebildi).",
+  "kaynak": {
+   "tutanak": "1985013_1_tutanak_ocr.pdf (11fGW2SQp7Pjtm2XlqKhSFfyv73_U6FRE)"
+  },
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
  },
@@ -21857,17 +22070,116 @@
   "kod": "1985011",
   "klasor": "1985011_batikent_genclik_ve_toplum_merkezi_ile_islam_kultur_merkezi_mimari_proje_yarismasi",
   "klasor_id": "1_1SKY9-egqTgf3K6oh3gpCaMIBntq-ZX",
-  "ad": "Batıkent Gençlik ve Toplum Merkezi ile İslam Kültür Merkezi Mimari Proje Yarışması",
-  "idare": null,
+  "ad": "Batıkent Gençlik ve Toplum Merkezi ile İslam Kültür Merkezi Ulusal Mimari Proje Yarışması",
+  "idare": "Kent-Koop (Batıkent Konut Üretim Yapı Kooperatifleri Birliği)",
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "juri": "1985-08-01/02"
+  },
+  "juri": {
+   "asli": [
+    "Nezih Eldem (Prof., Jüri Başkanı)",
+    "Mustafa Aslaner",
+    "Doğan Kuban",
+    "Şevki Vanlı",
+    "Haluk Karamağralı",
+    "Coşkun Erkal",
+    "Emre Madran (yedekten)",
+    "Ersin Arısoy (yedekten)"
+   ],
+   "danisman": [
+    "Mustafa Vuran (katılmadı)",
+    "Murat Karayalçın",
+    "Mehmet Önder",
+    "Ergun Unaran",
+    "Celal Okutan"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
+  "katilim": 14,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 8,
+    "rumuz": "21876",
+    "muellifler": [
+     "Özgür Ecevit"
+    ],
+    "danismanlar": [
+     "Ekrem Gürenli (peyzaj)"
+    ],
+    "yardimcilar": [
+     "Tekin Kesim",
+     "Azize Ecevit",
+     "Hayri Kalıpçıoğlu",
+     "Ruşen Sarıkaya",
+     "Şükrü Atacan"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 10,
+    "rumuz": "60231",
+    "muellifler": [
+     "Baran İdil",
+     "Hasan Özbay",
+     "Tamer Başbuğ"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Aslı İdil",
+     "Figen Özbay",
+     "Mehtap Süsmezer",
+     "Arife Özçelik",
+     "Menşure Işık"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 9,
+    "rumuz": "56379",
+    "muellifler": [
+     "Aynur Gençata",
+     "Cengiz Gençata"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 7,
+    "rumuz": "15703",
+    "muellifler": [
+     "Edip Önder Us",
+     "Nuran Karaaslan",
+     "Merih Karaaslan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "İlker Aksu",
+     "İsmail Erdoğmuş",
+     "Oğuzhan Özturan",
+     "Okan Erdal",
+     "Kutgün Eyüpgiller",
+     "Semanur Koç"
+    ]
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 3,
+    "rumuz": "43970",
+    "muellifler": [
+     "Ergun Aksel (okuma belirsiz)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı (III. tutanak, OCR).",
+  "kaynak": {
+   "tutanak": "1985011_1_tutanak_ocr.pdf (1u_FH4gV9POyTNPChsG1-QV7e7n5ufncH)"
+  },
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
  },
