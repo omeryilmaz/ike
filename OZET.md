@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **61**
+Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **66**
 
 
 ## 2026
@@ -2643,17 +2643,40 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **61**
 ### 1995025 — Konya 250 Yataklı Göğüs Hastalıkları Hastanesi Mimari Proje Yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1995-05-01/04
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Suzan User (Jüri Başkanı), Adnan Taşçıoğlu, İhsan Onrat, Cüneyt Akbulut, Mahmut Küçük
+- **Kazananlar:**
+  - 1. Ödül (00011): Güntekin Aydoğan
+  - 2. Ödül (42001): Mehmet Soylu, Mete Öz
+  - 3. Ödül (12495): Nuran Ünsal
+  - 1. Mansiyon (12791): Kadir Çalbayram, Ünal Kara
+  - 2. Mansiyon (80651): Ercan Çoban, Melih Baturalp
+  - 3. Mansiyon (11096): Hasan Özbay, Tamer Başbuğ, Baran İdil
+  - 4. Mansiyon (70123): Okan Duruzman (okuma belirsiz), Nedim Sülün
+  - 5. Mansiyon (12445): Edip Önder Us
+- _Not: 13 ve 24 sıra no'lu projeler yarışma dışı._
 
 ### 1995023 — İstanbul Gaziosmanpaşa 300 Yataklı Devlet Hastanesi Mimari Proje Yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Takvim:** juri: 1995-09-18/21
+- **Ödüller:** satin_alma: her biri 100.000.000 TL
+- **Asli jüri:** Tanju Kaptanoğlu (Jüri Başkanı), Nursel Onat (Doç. Dr.), M. Doruk Pamir, S. Tülay Özbek, Erol Ergezen
+- **Kazananlar:**
+  - 1. Ödül (60236): 
+  - 2. Ödül (35673): Orhan Özgüner (okuma belirsiz)
+  - 3. Ödül (24102): 
+  - 1. Mansiyon (34001): Mehmet Soylu
+  - 2. Mansiyon (22179): Hüseyin L. Kahvecioğlu, Bünyamin Derman, Dilek T. Derman
+  - 3. Mansiyon (72531): 
+  - 4. Mansiyon (11102): Hasan Özbay, Baran İdil, Tamer Başbuğ
+  - 5. Mansiyon (73215): 
+  - Satın Alma (53369): Erdal Sert (okuma belirsiz)
+  - Satın Alma (25193): Sinan Mert Şener, Elmira Şener
+  - Satın Alma (23553): Haldun Ertekin, Ahmet Melih Uçar
+  - Satın Alma (15377): Osman Ümit Sirel (okuma belirsiz)
+  - Satın Alma (83995): 
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1995022 — İstanbul Dünya Ticaret Merkezi Kentsel Tasarım Davetli Proje Yarışması
@@ -2675,9 +2698,17 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **61**
 ### 1995020 — Ankara 400 Yataklı Trafik Acil Yardım ve Travmatoloji Hastanesi Mimari Proje Yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1995-06-19/21
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Ünal Tümer (Jüri Başkanı), Yıldırım Sağlıkova, Yavuz Önen, Nermin İdikat
+- **Kazananlar:**
+  - 1. Ödül (21148): Ender Ergün
+  - 2. Ödül (23553): Necdet Canpolat, Haldun Ertekin, Ahmet Melih Uçar
+  - 3. Ödül (63205): Cem Açıkkol, Hasan Özbay, Tamer Başbuğ, Baran İdil
+  - 1. Mansiyon (80695): Affan Yatman, Nesrin Yatman
+  - 2. Mansiyon (13579): Orhan Akyürek, Mustafa Aytöre, Faruk Eşim, Hayri Anamurluoğlu
+  - 3. Mansiyon (41360): Okan Durlu (okuma belirsiz), Nedim Sülün
+  - Satın Alma (23807): Yakup Hazan
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1995019 — 500 Yataklı Tip Devlet Hastanesi Mimari Proje Yarışması
@@ -2723,12 +2754,14 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **61**
 - **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
-### 1994008 — Cumhurbaşkanlığı Muhafız Alayı
-- **İdare:** None  
-- **Tür:** None
-- **Takvim:** 
+### 1994008 — Cumhurbaşkanlığı Muhafız Alayı Komutanlığının Yeniden Yapılanması Sınırlı Proje Yarışması
+- **İdare:** T.C. Milli Savunma Bakanlığı  
+- **Tür:** Sınırlı (davetli) proje yarışması
+- **Takvim:** teslim: 1994-04-12; juri: 1994-04-15/16
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Muammer Onat (Prof., Jüri Başkanı), Doğan Kuban (Prof.), Önder Seren, Erkan (soyadı okunamadı), Nilgün Çuha (Dr.), İhsan Seçkin
+- **Kazananlar:**
+  - Birincilik (53701): M. C. Umut İnan
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1994004 — Tariş Genel Müdürlüğü Hizmet Binası Mimari Proje Yarışması
@@ -2761,9 +2794,23 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **61**
 ### 1993024 — GAP Kültür ve Sanat Merkezi Mimari Proje Yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Takvim:** juri: 1993-05-24/27
+- **Ödüller:** 1: 200.000.000 TL; 2: 150.000.000 TL; 3: 100.000.000 TL; mansiyon: 5 × 50.000.000 TL; satin_alma: her biri 10.000.000 TL
+- **Asli jüri:** Yüksel Erdemir (Prof., Jüri Başkanı), Eyüp Ünal, Haldun Sunal, Yıldırım Yavuz (Doç. Dr.), Mahmut Tuna
+- **Kazananlar:**
+  - 1. Ödül (05836): Özkan Sunar, Cem İlhan
+  - 2. Ödül (24637): Selim Velioğlu, Bora Borçin
+  - 3. Ödül (16569): Özgür Ecevit, Azize Ecevit, Kadir Çalbayram
+  - 1. Mansiyon (34581): Yakup Hazan
+  - 2. Mansiyon (31725): Çiçek Özmert, Ebubekir Özmert, Mustafa Ayaş
+  - 3. Mansiyon (42424): Metin Hepgüler
+  - 4. Mansiyon (01341): Cem Açıkkol
+  - 5. Mansiyon (51937): Cengiz Gençata, Aynur Gençata, Levent Gençata
+  - Satın Alma (52583): Yunus Eşkinat
+  - Satın Alma (81972): Ö. Faruk Kurdak, Ö. Lütfi Somer, Sevda Koşlu, Hüsnü Ozan, Muzaffer Mutlu
+  - Satın Alma (11079): Hasan Özbay, Tamer Başbuğ, Baran İdil
+  - Satın Alma (12010): Suzan Kamışlı, Erhan Kamışlı
+  - Satın Alma (13333): Tuncer Çakmaklı
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1993016 — KOSGEB Hizmet Binası Mimari Proje Yarışması

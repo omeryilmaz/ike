@@ -17513,14 +17513,144 @@
   "idare": null,
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "juri": "1995-05-01/04"
+  },
+  "juri": {
+   "asli": [
+    "Suzan User (Jüri Başkanı)",
+    "Adnan Taşçıoğlu",
+    "İhsan Onrat",
+    "Cüneyt Akbulut",
+    "Mahmut Küçük"
+   ],
+   "danisman": [
+    "Abdülgani Sınık",
+    "Alparslan İzer",
+    "Tahsin Ecer",
+    "Perihan Yıldız",
+    "Ayşe Özyıldırım",
+    "Tayfun Özdemirel"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
-  "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
+  "katilim": 30,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 27,
+    "rumuz": "00011",
+    "muellifler": [
+     "Güntekin Aydoğan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 29,
+    "rumuz": "42001",
+    "muellifler": [
+     "Mehmet Soylu",
+     "Mete Öz"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Ümit Öz",
+     "İkram Çetin",
+     "Yusuf Gün"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 6,
+    "rumuz": "12495",
+    "muellifler": [
+     "Nuran Ünsal"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Nihat Özer Ekti (okuma belirsiz)",
+     "Selçuk Ay"
+    ]
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 11,
+    "rumuz": "12791",
+    "muellifler": [
+     "Kadir Çalbayram",
+     "Ünal Kara"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Feyza Gülben",
+     "Berna Araz",
+     "Fethi Aslan",
+     "Önder Çolak",
+     "Zeki Altınel",
+     "Şükrü Kala"
+    ]
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 18,
+    "rumuz": "80651",
+    "muellifler": [
+     "Ercan Çoban",
+     "Melih Baturalp"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Nuran Aygün",
+     "Baturay Demirbaş",
+     "Emre Akyıldız"
+    ]
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 21,
+    "rumuz": "11096",
+    "muellifler": [
+     "Hasan Özbay",
+     "Tamer Başbuğ",
+     "Baran İdil"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Selçuk Özhan",
+     "Arife Özçelik"
+    ]
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": 10,
+    "rumuz": "70123",
+    "muellifler": [
+     "Okan Duruzman (okuma belirsiz)",
+     "Nedim Sülün"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Sinan Yılmaz"
+    ]
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": 5,
+    "rumuz": "12445",
+    "muellifler": [
+     "Edip Önder Us"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı (OCR). 1. Ödül tatbik kabiliyeti oybirliği.",
+  "kaynak": {
+   "tutanak": "1995025_1_tutanak_ocr.pdf (1pi1LHwE_LiuQE7z-7qOxLx1_70t8sWh-)"
+  },
+  "notlar": "13 ve 24 sıra no'lu projeler yarışma dışı.",
   "belgeler": []
  },
  {
@@ -17531,13 +17661,172 @@
   "idare": null,
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
+  "takvim": {
+   "juri": "1995-09-18/21"
+  },
+  "juri": {
+   "asli": [
+    "Tanju Kaptanoğlu (Jüri Başkanı)",
+    "Nursel Onat (Doç. Dr.)",
+    "M. Doruk Pamir",
+    "S. Tülay Özbek",
+    "Erol Ergezen"
+   ],
+   "danisman": [
+    "Behruz Çinici",
+    "Durukal Çulha (katılmadı)",
+    "Ahmet Sönmez",
+    "Uğur Alkım",
+    "Necla Bozkurt",
+    "Canpolat Polat (Dr.)",
+    "Sabri Çabuk"
+   ]
+  },
+  "oduller": {
+   "satin_alma": "her biri 100.000.000 TL"
+  },
+  "katilim": 43,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 8,
+    "rumuz": "60236",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 34,
+    "rumuz": "35673",
+    "muellifler": [
+     "Orhan Özgüner (okuma belirsiz)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 32,
+    "rumuz": "24102",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 25,
+    "rumuz": "34001",
+    "muellifler": [
+     "Mehmet Soylu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "İkram Çetin"
+    ]
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 36,
+    "rumuz": "22179",
+    "muellifler": [
+     "Hüseyin L. Kahvecioğlu",
+     "Bünyamin Derman",
+     "Dilek T. Derman"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 35,
+    "rumuz": "72531",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": 22,
+    "rumuz": "11102",
+    "muellifler": [
+     "Hasan Özbay",
+     "Baran İdil",
+     "Tamer Başbuğ"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Selçuk Özhan"
+    ]
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": 12,
+    "rumuz": "73215",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Çağla Öncüoğlu"
+    ]
+   },
+   {
+    "derece": "Satın Alma",
+    "sira_no": 42,
+    "rumuz": "53369",
+    "muellifler": [
+     "Erdal Sert (okuma belirsiz)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Satın Alma",
+    "sira_no": 37,
+    "rumuz": "25193",
+    "muellifler": [
+     "Sinan Mert Şener",
+     "Elmira Şener"
+    ],
+    "danismanlar": [
+     "Orhan Hacıhasanoğlu (Doç. Dr.)",
+     "Işıl Hacıhasanoğlu (Yrd. Doç. Dr.)"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Satın Alma",
+    "sira_no": 24,
+    "rumuz": "23553",
+    "muellifler": [
+     "Haldun Ertekin",
+     "Ahmet Melih Uçar"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Satın Alma",
+    "sira_no": 20,
+    "rumuz": "15377",
+    "muellifler": [
+     "Osman Ümit Sirel (okuma belirsiz)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Satın Alma",
+    "sira_no": 14,
+    "rumuz": "83995",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı OCR çok bozuk: derece–sıra no–rumuz güvenilir, müellif adlarının çoğu okunamadı/eşleşmesi belirsiz. Belgeden elle teyit gerekli.",
+  "kaynak": {
+   "tutanak": "1995023_1_tutanak_ocr.pdf (1T9_Sqku73XtTMoeEidV8QKwuR6vBP5-c); orijinal tutanak.PDF (1MSfn6h3y_BrCsdIg0PCYj2VudtEWelg6)"
+  },
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
  },
@@ -17585,13 +17874,131 @@
   "idare": null,
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "juri": "1995-06-19/21"
+  },
+  "juri": {
+   "asli": [
+    "Ünal Tümer (Jüri Başkanı)",
+    "Yıldırım Sağlıkova",
+    "Yavuz Önen",
+    "Nermin İdikat"
+   ],
+   "danisman": [
+    "Şahin Gürün",
+    "Ceyhun Ertürk",
+    "Füsun Sayek",
+    "Rıdvan Ege (Prof. Dr.)",
+    "İrfan Sabah (Dr.)",
+    "Bülent Gökçeoğlu"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
+  "katilim": 27,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 24,
+    "rumuz": "21148",
+    "muellifler": [
+     "Ender Ergün"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Cavit Ergün"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 22,
+    "rumuz": "23553",
+    "muellifler": [
+     "Necdet Canpolat",
+     "Haldun Ertekin",
+     "Ahmet Melih Uçar"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 27,
+    "rumuz": "63205",
+    "muellifler": [
+     "Cem Açıkkol",
+     "Hasan Özbay",
+     "Tamer Başbuğ",
+     "Baran İdil"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 19,
+    "rumuz": "80695",
+    "muellifler": [
+     "Affan Yatman",
+     "Nesrin Yatman"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Feyza Gülben",
+     "Mehmet Meriç",
+     "Kenan Yalçın",
+     "Levent Cantürk",
+     "Özlem Erkal",
+     "Nigar Özyürek"
+    ]
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 25,
+    "rumuz": "13579",
+    "muellifler": [
+     "Orhan Akyürek",
+     "Mustafa Aytöre",
+     "Faruk Eşim",
+     "Hayri Anamurluoğlu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Necmettin Kahya",
+     "Şeref Öğdü",
+     "Hakkı Çakır",
+     "Hale Sümbül"
+    ]
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 5,
+    "rumuz": "41360",
+    "muellifler": [
+     "Okan Durlu (okuma belirsiz)",
+     "Nedim Sülün"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Satın Alma",
+    "sira_no": 11,
+    "rumuz": "23807",
+    "muellifler": [
+     "Yakup Hazan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Haydar Yeşil",
+     "Ahmet Çobantaş",
+     "İlknur Uzuner"
+    ]
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı (OCR). 1. Ödül tatbik kabiliyeti oybirliği.",
+  "kaynak": {
+   "tutanak": "1995020_1_tutanak_ocr.pdf (1biyyk32L-6tscGt0ct4Ni2FjRo_ymPMM)"
+  },
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
  },
@@ -17689,17 +18096,51 @@
   "kod": "1994008",
   "klasor": "1994008_cumhurbaskanligi_muhafiz_alayi",
   "klasor_id": "1bt_ziYM3URv9p0F2P6Shc8XGlI_Cl7aX",
-  "ad": "Cumhurbaşkanlığı Muhafız Alayı",
-  "idare": null,
-  "tur": null,
+  "ad": "Cumhurbaşkanlığı Muhafız Alayı Komutanlığının Yeniden Yapılanması Sınırlı Proje Yarışması",
+  "idare": "T.C. Milli Savunma Bakanlığı",
+  "tur": "Sınırlı (davetli) proje yarışması",
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "teslim": "1994-04-12",
+   "juri": "1994-04-15/16"
+  },
+  "juri": {
+   "asli": [
+    "Muammer Onat (Prof., Jüri Başkanı)",
+    "Doğan Kuban (Prof.)",
+    "Önder Seren",
+    "Erkan (soyadı okunamadı)",
+    "Nilgün Çuha (Dr.)",
+    "İhsan Seçkin"
+   ],
+   "danisman": [
+    "Necdet Seçkinöz (Cumhurbaşkanlığı Genel Sekreteri)",
+    "Hasan Muratlı (Korgeneral)",
+    "Haluk Pamir (Prof. Dr.)",
+    "Coşkun Karadeniz",
+    "Halil Sezal (Tümgeneral)",
+    "Yalçın Güneş",
+    "İsmail Özkan (Yzb.)"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
+  "katilim": 8,
+  "kazananlar": [
+   {
+    "derece": "Birincilik",
+    "sira_no": 3,
+    "rumuz": "53701",
+    "muellifler": [
+     "M. C. Umut İnan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Yalnız birincilik seçildi; diğer projeler sıralanmadı. Katılanlar: Tülay–Adnan Taşçıoğlu; Mustafa Aslan Aslaner–Gönül Aslaner; Salih Zeki Salalı–Fatih Açıkalın; Yurdanur Sepkin; Yıldırım Sağlıkova; Baran İdil–Tamer Başbuğ–Hasan Özbay; Ş. Sezen Aygen (eşleşmeler OCR'dan, belirsiz).",
+  "kaynak": {
+   "tutanak": "1994008_1_tutanak_ocr.pdf (1U0CFlaYsbgFmR_2nysYzytm7bWmcK9oW)"
+  },
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
  },
@@ -17765,13 +18206,184 @@
   "idare": null,
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
+  "takvim": {
+   "juri": "1993-05-24/27"
+  },
+  "juri": {
+   "asli": [
+    "Yüksel Erdemir (Prof., Jüri Başkanı)",
+    "Eyüp Ünal",
+    "Haldun Sunal",
+    "Yıldırım Yavuz (Doç. Dr.)",
+    "Mahmut Tuna"
+   ],
+   "danisman": [
+    "Ertan Altaban",
+    "Hüseyin Dönmez",
+    "Güven Bilsel (Doç. Dr.)",
+    "Murat Katoğlu (Dr.)",
+    "Fikret Erkal"
+   ]
+  },
+  "oduller": {
+   "1": "200.000.000 TL",
+   "2": "150.000.000 TL",
+   "3": "100.000.000 TL",
+   "mansiyon": "5 × 50.000.000 TL",
+   "satin_alma": "her biri 10.000.000 TL"
+  },
+  "katilim": 40,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 2,
+    "rumuz": "05836",
+    "muellifler": [
+     "Özkan Sunar",
+     "Cem İlhan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 30,
+    "rumuz": "24637",
+    "muellifler": [
+     "Selim Velioğlu",
+     "Bora Borçin"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 6,
+    "rumuz": "16569",
+    "muellifler": [
+     "Özgür Ecevit",
+     "Azize Ecevit",
+     "Kadir Çalbayram"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 25,
+    "rumuz": "34581",
+    "muellifler": [
+     "Yakup Hazan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 4,
+    "rumuz": "31725",
+    "muellifler": [
+     "Çiçek Özmert",
+     "Ebubekir Özmert",
+     "Mustafa Ayaş"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 23,
+    "rumuz": "42424",
+    "muellifler": [
+     "Metin Hepgüler"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": 21,
+    "rumuz": "01341",
+    "muellifler": [
+     "Cem Açıkkol"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": 1,
+    "rumuz": "51937",
+    "muellifler": [
+     "Cengiz Gençata",
+     "Aynur Gençata",
+     "Levent Gençata"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Satın Alma",
+    "sira_no": 11,
+    "rumuz": "52583",
+    "muellifler": [
+     "Yunus Eşkinat"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Satın Alma",
+    "sira_no": 27,
+    "rumuz": "81972",
+    "muellifler": [
+     "Ö. Faruk Kurdak",
+     "Ö. Lütfi Somer",
+     "Sevda Koşlu",
+     "Hüsnü Ozan",
+     "Muzaffer Mutlu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Satın Alma",
+    "sira_no": 28,
+    "rumuz": "11079",
+    "muellifler": [
+     "Hasan Özbay",
+     "Tamer Başbuğ",
+     "Baran İdil"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Satın Alma",
+    "sira_no": 34,
+    "rumuz": "12010",
+    "muellifler": [
+     "Suzan Kamışlı",
+     "Erhan Kamışlı"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Satın Alma",
+    "sira_no": 37,
+    "rumuz": "13333",
+    "muellifler": [
+     "Tuncer Çakmaklı"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "İsim-adres-ücret tespit tutanağı (OCR); ad sırası rumuz sırasıyla eşleştirildi.",
+  "kaynak": {
+   "tutanak": "1993024_1_tutanak_2_ocr.pdf (1LoPrl66Dyx47MWeKAUD83rWQvc0M041B)"
+  },
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
  },
