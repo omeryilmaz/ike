@@ -24,6 +24,7 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2021: 12 yarışma. Sonuçlu (isimli): 004 Büyükada Fayton Meydanı, 007 Salgınlar ve Sağlık Emekçileri (İBB), 016 Tarsus Şelalesi. Sonuç var ama isimsiz: 003 İBB Sosyal Merkezler (5 alan, 30 derece; yalnız sıra/rumuz). Tam kayıt ama sonuçsuz: 012 Bursa Kent Mobilyaları. Kısa kayıt (yalnız ad + şartname kopyası; takvim/jüri okunmadı): 001 Ankara Sağlık Çalışanlarına Şükran, 005 Gaziantep 100. Yıl Anıtı, 010 Talas Millet Bahçesi, 013 Antakya Köprübaşı, 014 Şanlıurfa Kızılay, 015 Nilüfer Sağlık Çalışanlarına Yapıt, 017 Adana 5 Ocak Parkı. Bu kısa kayıtlarda paylaşım klasöründe yalnız dolu alt klasörler açıldı.
 - 2020: 19 yarışma. Sonuçlu (isimli): 003 İBB Kent Mobilyaları ve Oyun-Rekreasyon (2 kategori, 25 derece), 004 Haliç Kıyıları (7 bölge, 40 derece), 005 İzmit Fethiye Caddesi, 007 Taksim (uluslararası, 3 eşdeğer ödül + 5 eşdeğer mansiyon), 010 Denizli Meserret Sokak (profesyonel + öğrenci), 011 Salacak, 012 Kadıköy Meydanı, 014 Theodosius Limanı, 015 İstanbul'un Mezarları (19 mezar, 58 derece), 019 Üsküdar'da Mimar Sinan'ı Anmak. Sonuç var ama isimsiz: 009 Bakırköy Meydanı (eşdeğer ödüller 9, 12, 23; kimlik tutanağı yok). Yalnız ön seçim: 017 İBB Aydınlatma Ürünleri (8 ekip geçti). Kısa kayıt (ad + şartname kopyası): 001 İZTO Binası, 002 Meles Çayı, 006 İzmir Ana Transfer Merkezi, 008 Uşak Yayalaştırılan Sokaklar, 013 Talas Mevlana Meydanı, 016 Melikgazi Buluşma Noktası, 018 Bursa Hanlar Çarşıbaşı (sonuç 2021'de olabilir).
 - 2009→2000: 35 yarışma (8 sonuçlu). Ayrıntı: "2000–2009 arşivi" bölümü.
+- 1999→1990: 70 yarışma (24 sonuçlu). Ayrıntı: "1990–1999 arşivi".
 
 ## Arşivde tespit edilen sorunlar
 - Kullanıcının yerinde açtığı 1_/3_/4_ klasörlerindeki bazı dosyalar yanlış sınıflanmış (zemin etüdü "rapor", yol kotu tutanağı "tutanak" sayılmış). Paylaşım ağacında içeriğe göre düzeltildi.
@@ -79,3 +80,13 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - Kimliği belirsiz `tutanak.PDF` (1EPco4ic1ot3cp1xlJPf7ieIj8p2cFs6m, klasör 1H7wunYWRmezju9wn2OT4wF3Kf40rufrS) okunmadı.
 - 2001008 Bursa Kültürpark OCR tutanağı (1yi62qaX8rhDmm3Hfkdw05_BIXZojte2H, 5 MB) henüz okunmadı. 2003001'in kendi OCR tutanağı okunmadı (sonuç başka dosyadan).
 - Klasör başına tüm PDF taraması yapılmadı; arama `kimlik/tutanak/sonuc/rapor/odul` başlıklı PDF'lerle sınırlı. Şartnameler okunmadı (idare/takvim/ödül çoğu kayıtta boş).
+
+## 1990–1999 arşivi (Drive __arsiv/1990_1999)
+- 70 yarışma klasörü (1990016 adsız klasör). Tümü kayda girdi; adlar klasör adından.
+- Kazanan listesi olan 24 yarışma (çoğu `*_1_tutanak_ocr.pdf` OCR'ından): 1990007, 1990009, 1990020 (yalnız birincilik), 1991015, 1991019, 1991021, 1992003 (ödüller yalnız sıra no/rumuz), 1992019, 1992022, 1992033, 1993010, 1993016, 1993024, 1994008 (yalnız birincilik), 1995011, 1995020, 1995023 (adların çoğu okunamadı), 1995025, 1996016, 1996017, 1997006, 1997023, 1997024 (idare sonuç yazısından), 1999003.
+- OCR'da tablo/etiket kaymaları: 1990009, 1991019, 1993010, 1993016, 1995023'te müellif–derece eşleşmeleri kısmen tahmini; kayıtlardaki `kazananlar_notu` ayrıntıyı veriyor.
+- **Yanlış dosyalanmış:** `1993030_1_tutanak_ocr.pdf` (Söğüt) aslında 1993024 GAP tutanağı. 1993030'un sonucu yok.
+- 1997019 Isparta Çarşamba Pazarı: yalnız şartname öncesi jüri toplantısı (ödül tutarları var), sonuç yok.
+- OCR'ı olmayan `tutanak.pdf`'ler (taranmış; read_file_content metin vermeyebilir) okunmadı: 1990001?/1990002?/… klasör eşleşmesi yapılmadı — ör. 1149qIlF5GEIxemkDtlbWoGrhPsoYCFaA, 1F43NMxiVGMvuYD7Q5AIskhwLQZsWUhnk, 1mmJq8gTR-eip_eTeQGURt3xoC5MVhP8V, 1JU-x1iXKDPrdwEvm0ZsaKR-tN8pfRIGJ, 1FgRIdwbjsv6oAWWs7F0yUYDdKdi44ywf, 1JUS7xRble3kDVsT2qtpj_yZUaCdpJeO-, 1F71XjafcQRLspbuLHQBbss2tmFlR1C7a, 1x_pdDrCB0NiyHLfjeDEEXJO4AJiLd4PL, 1C-IxjggFPeHLm_hZIQcHBeCQzKBAS8Jv, 16a7YTC6xflcd_Tq9BcoyDJNI7PGZ20R5, 1U7azYFExT0A1O7osP3AV2O9TAecg64XP (parentId'ler). Bunlar sonuçsuz görünen yarışmalara ait olabilir.
+- Paylaşım klasörü ve kopyalar 1990'lar için **açılmadı** (bütçe); yapılacaklar listesinde.
+- Şartnameler okunmadı.

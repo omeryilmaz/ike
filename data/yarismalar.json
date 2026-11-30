@@ -18714,14 +18714,157 @@
   "idare": null,
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "juri": "1995-05-16/18"
+  },
+  "juri": {
+   "asli": [
+    "Tülay Taşçıoğlu (Jüri Başkanı)",
+    "İ. Yalçın İleri",
+    "Ziya Tanalı",
+    "Bilal Yakut",
+    "Müslim Karakayalı"
+   ],
+   "danisman": [
+    "İrfan Gündoğdu",
+    "Tümay Sözen",
+    "Necla Bozkurt",
+    "Kadir Sönmez",
+    "Ahmet Ünlü",
+    "Ahmet Kalıpçı",
+    "Yalçın Aral",
+    "Nilgün Coşkunoğlu"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
-  "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
+  "katilim": 23,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 11,
+    "rumuz": "06124",
+    "muellifler": [
+     "Kenan Güvenç",
+     "Gülnur Özdağlar Güvenç"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Rasim Özveren"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 2,
+    "rumuz": "02042",
+    "muellifler": [
+     "Özcan Uygur",
+     "Semra Uygur"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Esra Gömceli",
+     "Deniz Karabacak",
+     "Tomris Çetinel",
+     "Necati Seren",
+     "Osman İlhan (maket)"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 19,
+    "rumuz": "77777",
+    "muellifler": [
+     "Orhan Genç",
+     "Nilüfer Yaşacan",
+     "Aytek İtez",
+     "Neşe İtez"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Hatice Okan"
+    ]
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 17,
+    "rumuz": "22480",
+    "muellifler": [
+     "Hasan Öncüoğlu",
+     "Enis Öncüoğlu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "D. Şeker",
+     "Ş. Öncüoğlu",
+     "F. Karaca",
+     "Ç. Öncüoğlu",
+     "H. Yanlar"
+    ]
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 13,
+    "rumuz": "23148",
+    "muellifler": [
+     "Berkay Kılıççioğlu",
+     "Kaan Özer",
+     "Bahar Bilecen",
+     "Hülya Üsküdar"
+    ],
+    "danismanlar": [
+     "İ. Tahsin Karanis",
+     "Sadi Taner",
+     "Vedat Abca"
+    ],
+    "yardimcilar": [
+     "Selim Cedimoğlu",
+     "Osman Yıldız"
+    ]
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 16,
+    "rumuz": "22895",
+    "muellifler": [
+     "Nuran Ünsal"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Nihal Özer Ekti",
+     "Selçuk Ay",
+     "Yaşar Bolat"
+    ]
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": 3,
+    "rumuz": "95529",
+    "muellifler": [
+     "Tümay Korucuoğlu",
+     "Bilge Korucuoğlu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": 6,
+    "rumuz": "74909",
+    "muellifler": [
+     "N. Cüneyt Akbulut",
+     "Z. Simin Akbulut"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Nagihan Akpınar"
+    ]
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı (OCR). 1. Ödül tatbik kabiliyeti oybirliği.",
+  "kaynak": {
+   "tutanak": "1995011_1_tutanak_ocr.pdf (1CBYpZJ_t6WcsdaxQlBnRfecoyadf_YOf)"
+  },
+  "notlar": "Yarışmacılara 'Genel Müdür Hakkı Ustaömer' imzalı sonuç yazısı gönderilmiş (TH ve İdil Mimarlık nüshası).",
   "belgeler": []
  },
  {

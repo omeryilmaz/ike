@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **70**
+Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **71**
 
 
 ## 2026
@@ -2779,10 +2779,19 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **70**
 ### 1995011 — Kastamonu 100 Yataklı Guatr Merkezi Mimari Proje Yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1995-05-16/18
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Tülay Taşçıoğlu (Jüri Başkanı), İ. Yalçın İleri, Ziya Tanalı, Bilal Yakut, Müslim Karakayalı
+- **Kazananlar:**
+  - 1. Ödül (06124): Kenan Güvenç, Gülnur Özdağlar Güvenç
+  - 2. Ödül (02042): Özcan Uygur, Semra Uygur
+  - 3. Ödül (77777): Orhan Genç, Nilüfer Yaşacan, Aytek İtez, Neşe İtez
+  - 1. Mansiyon (22480): Hasan Öncüoğlu, Enis Öncüoğlu
+  - 2. Mansiyon (23148): Berkay Kılıççioğlu, Kaan Özer, Bahar Bilecen, Hülya Üsküdar
+  - 3. Mansiyon (22895): Nuran Ünsal
+  - 4. Mansiyon (95529): Tümay Korucuoğlu, Bilge Korucuoğlu
+  - 5. Mansiyon (74909): N. Cüneyt Akbulut, Z. Simin Akbulut
+- _Not: Yarışmacılara 'Genel Müdür Hakkı Ustaömer' imzalı sonuç yazısı gönderilmiş (TH ve İdil Mimarlık nüshası)._
 
 ### 1995006 — Çankaya Belediyesi Hizmet Binası ve Çevre Düzenlemesi Ulusal Mimari Proje Yarışması
 - **İdare:** None  
