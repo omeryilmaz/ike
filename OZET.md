@@ -2053,6 +2053,7 @@ Toplam işlenen yarışma: **207** · Sonucu arşivde olan: **47**
   - 3. Mansiyon (53184): Burçin Cem Arabacıoğlu, Feride Pınar Arabacıoğlu
   - 4. Mansiyon (73171): Hatice Üsküdar Özer
   - 5. Mansiyon (30218): Servet Gümüş
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1KcWihIjvp0171ezVxIIkiRIk41xcfVIM
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 2008005 — Fethiye Belediyesi Alışveriş ve Yaşam Merkezi Mimari Proje Yarışması
@@ -2146,6 +2147,7 @@ Toplam işlenen yarışma: **207** · Sonucu arşivde olan: **47**
   - Satın Alma (25397): Kerim Yaman
   - Satın Alma (69735): Hasan Şener, Cafer Bozkurt, İlhami Kurt, Adnan Titiz, Hasan Yirmibeşoğlu
   - Satın Alma (93029): Cem Açıkkol, Kaan Özer, Hatice Üsküdar Özer
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/18RAQifhdozjhG0BeG6ACNM5I9QK-oE1H
 - _Not: 43 proje teslim; 4'ü geç teslim nedeniyle değerlendirme dışı._
 
 ### 2005011 — Karabük Belediyesi Hizmet Binası Ulusal Mimari Proje Yarışması
@@ -2208,6 +2210,7 @@ Toplam işlenen yarışma: **207** · Sonucu arşivde olan: **47**
   - Satın Alma (00350): Ercüment Eren, Tuba Çakıroğlu
   - Satın Alma (02513): Hamdi Dostoğlu, Aslıhan Özaslan, Serhat Yavuz
   - Satın Alma (01907): Sinan Mert Şener, Elmira Ayşe Şener
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1zHRSkACiz43sqdOAx6nN_eaudI6VoYtS
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 2004003 — Anayasa Mahkemesi Binası Mimari Proje Yarışması
@@ -2225,6 +2228,7 @@ Toplam işlenen yarışma: **207** · Sonucu arşivde olan: **47**
   - 3. Mansiyon (15050): Selim Velioğlu, Sunay Yusuf, Erce Funda
   - 4. Mansiyon (50204): Funda Öztürk Kerestecioğlu
   - 5. Mansiyon (65081): İsmail Tan
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1ya3hAGN1yenk5TRoBuvUCZnTbz-wPtdS
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 
@@ -2274,6 +2278,7 @@ Toplam işlenen yarışma: **207** · Sonucu arşivde olan: **47**
   - Satın Alma (None): Yavuz Selim Sepin
   - Satın Alma (None): S. Gökhan Büyükkılıç, A. Aybars Acarsoy, Gökhan Aksoy, M. Tamer Özdemir
   - Satın Alma (None): Engin Yıldız
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/172dx9AQ6ANveS2gcXLxUwXXFXnuX77eI
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 
@@ -2318,6 +2323,7 @@ Toplam işlenen yarışma: **207** · Sonucu arşivde olan: **47**
   - 3. Mansiyon (14591): Bünyamin Derman, Yılmaz Erdoğan, Güner Kaan Yarkan
   - 4. Mansiyon (97325): Tülin Hadi İlhan, Cem İlhan
   - 5. Mansiyon (02051): Semra Uygur, Özcan Uygur
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1b4lf3VInuGdHb3B_bjgtZLH_6Egb4b8u
 - _Not: 4 proje geç kargo nedeniyle yarışma dışı. 1. Ödül (A93) tatbik kabiliyeti oybirliği._
 
 ### 2002005 — Ankara 50. Yıl Parkı ve Şehitler Anıtı Kompleksi Yarışması
@@ -2402,6 +2408,7 @@ Toplam işlenen yarışma: **207** · Sonucu arşivde olan: **47**
   - Satın Alma (19995): Semih Eryıldız, Demet İrkil Eryıldız
   - Satın Alma (26497): Hüseyin L. Kahvecioğlu
   - Satın Alma (13311): Kadir Çalbayram
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1cCn4ZbqMkv-UvnkOwYJio6TF0YLQ4QVS
 - _Not: 1. Ödül (67) tutanakta 'tatbik kabiliyeti var' kararı._
 
 ### 2000001 — Ankara Büyükşehir Belediye Sarayı ile Sosyal-Ticari Tesisleri Mimarlık, Mühendislik ve Kentsel Tasarım Yarışması
@@ -2427,4 +2434,5 @@ Toplam işlenen yarışma: **207** · Sonucu arşivde olan: **47**
   - Satın Alma (None): 
   - Satın Alma (None): 
   - Satın Alma (None): 
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1NDqQ23J9Hg6ubNw-Jb4zJUf1X5gMd64r
 - _Not: Jüri adlarının bir kısmı tutanakta baş harfle; danışman jüri üyeleri (Gökçek, Altınsoy, Koç) 1. ödüle muhalefet şerhi yazdı._

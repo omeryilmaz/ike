@@ -8,7 +8,7 @@
 
 ## Henüz yapılmayanlar
 - **2019 → 2010** arası işlendi (Drive __arsiv/2010_2019): **112 yarışma** kaydı, **11'ünde** kazanan listesi var; geri kalanı kısa kayıt (çoğunun adı klasör adından). Ayrıntı: NOTLAR.md '2010–2019 arşivi'.
-- **2009 → 2000** işlendi (Drive __arsiv/2000_2009): **35 yarışma**, **8'inde** kazanan listesi (2000001 yalnız sıra no). Paylaşım klasörleri henüz açılmadı. Ayrıntı: NOTLAR.md '2000–2009 arşivi'.
+- **2009 → 2000** işlendi (Drive __arsiv/2000_2009): **35 yarışma**, **8'inde** kazanan listesi (2000001 yalnız sıra no). Paylaşım klasörü + tutanak kopyası yalnız bu 8'i için açıldı. Ayrıntı: NOTLAR.md '2000–2009 arşivi'.
 - 1990'lar, 1980'ler, 1970'ler işlenmedi.
 - 2020'den 7 yarışma kısa kayıt: 001, 002, 006, 008, 013, 016, 018; 017 Aydınlatma'nın yalnız ön seçimi var.
 - 2021'den 7 yarışma **kısa kayıt** (ad + şartname kopyası; takvim/jüri/ödül okunmadı): 001, 005, 010, 013, 014, 015, 017.
