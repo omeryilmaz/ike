@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **172** · Sonucu arşivde olan: **39**
+Toplam işlenen yarışma: **207** · Sonucu arşivde olan: **47**
 
 
 ## 2026
@@ -2005,6 +2005,7 @@ Toplam işlenen yarışma: **172** · Sonucu arşivde olan: **39**
 - **Asli jüri:** Umut İnan, Cem Açıkkol, F. Onur Bezirci, Bülend Ceylan, Haldun Erdoğan, Abdi Güzer, Atila Erenler
 - **Kazananlar:**
   - 1. Ödül (42348): Süleyman Bayrak, Ahmet Yertutan
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1DqZZQoIK3rklM7TFF0nPLG51hgNlZPnT
 - _Not: Jüri başkanı Umut İnan. Tutanaklar Temmuz 2011 tarihli tarama jpg._
 
 ### 2010002 — Murat Gündüz 2 Temmuz Canlar Anıtpark Ulusal Mimari Proje Yarışması
@@ -2014,3 +2015,416 @@ Toplam işlenen yarışma: **172** · Sonucu arşivde olan: **39**
 - **Ödüller:** 
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Ad v3 sitesinden._
+
+
+## 2009
+
+### 2009004 — Denizli Hükümet Konağı Mimari Projesi ve Yakın Çevresi Kentsel Tasarım Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2009002 — TOKİ İstanbul Kayabaşı Bölgesi için Konut Tasarımı Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 2008
+
+### 2008010 — Bitlis Merkez Hükümet Konağı Mimari Proje Yarışması
+- **İdare:** Bitlis Valiliği (yürüten: Bayındırlık ve İskan Bakanlığı)  
+- **Tür:** Ulusal mimari proje yarışması
+- **Takvim:** teslim: 2008-10 (geç teslimler 22.10.2008); juri: 2008-11-03/07
+- **Ödüller:** 
+- **Asli jüri:** Mustafa Aytöre (Jüri Başkanı), Faruk Eşim, Mete Öz, Bilge Küçük, Ayşe Müge Gümüş
+- **Kazananlar:**
+  - 1. Ödül (80154): Abdullah Erdoğan, Evrim İşlek, Halil İbrahim Çelik
+  - 2. Ödül (41004): Eren Başak, Meral Özdengiz Başak
+  - 3. Ödül (57063): Fatih Erduman
+  - 1. Mansiyon (49293): Kaan Özer, Ümit Anamurluoğlu
+  - 2. Mansiyon (17352): Coşkun Üreyen, Gülcan Kaya, Mevlüde Gervan
+  - 3. Mansiyon (53184): Burçin Cem Arabacıoğlu, Feride Pınar Arabacıoğlu
+  - 4. Mansiyon (73171): Hatice Üsküdar Özer
+  - 5. Mansiyon (30218): Servet Gümüş
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2008005 — Fethiye Belediyesi Alışveriş ve Yaşam Merkezi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2008004 — Danıştay Başkanlığı Hizmet Binası Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2008002 — İBB Şehir Tiyatroları Beyoğlu Sahnesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2008001 — Kayseri İç Kalesi'nin Korunarak Kültür ve Sanat Ortamına Dönüştürülmesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 2007
+
+### 2007006 — Adana Büyükşehir Belediyesi Ziyapaşa Mahallesi Mimar Sinan Parkı Kesimi Kentsel Tasarım Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 2006
+
+### 2006009 — T.C. MSB Savunma Sanayii Müsteşarlığı Yeni Hizmet Binası Mimari Proje Yarışması
+- **İdare:** T.C. Milli Savunma Bakanlığı Savunma Sanayii Müsteşarlığı  
+- **Tür:** Ön seçimli (davetli 8 mimar) mimari proje yarışması
+- **Takvim:** on_secim: 2006-06-21
+- **Ödüller:** 
+- **Kazananlar:** — Klasördeki tutanak OCR dosyasında yalnız ön seçim tutanağı (22.06.2006: 18 katılım belgesi, 16 başvuru, 8 mimar davet edilecek) var; devamı başka (TBMM) bir yarışmaya ait. Sonuç bulunamadı.
+- _Not: Kısa kayıt. Tutanak dosyasındaki TBMM yarışması sonuçları NOTLAR.md'de._
+
+
+## 2005
+
+### 2005015 — Manisa Belediye Hizmet Binası, Ticaret Merkezi ve Kentsel Mekan Düzenlemesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2005014 — Beylikdüzü Cumhuriyet Caddesi ve Yakın Çevresi Kentsel Tasarım Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2005012 — Bursa Santral Garaj Kent Meydanı Mimari ve Kentsel Tasarım Proje Yarışması
+- **İdare:** Bursa Büyükşehir Belediyesi  
+- **Tür:** None
+- **Takvim:** juri: 2005-12-16/17
+- **Ödüller:** satin_alma: 15.000 YTL (5 × 3.000 YTL)
+- **Asli jüri:** Cengiz Giritlioğlu (Jüri Başkanı), Altan Akı, Zekai Görgülü, Zekai Celep, Yakup Hazar, Nilüfer Akıncıtürk, Mehmet Ocakçı
+- **Kazananlar:**
+  - 1. Ödül (12860): Seçkin Kutucu, Ebru Yılmaz, Tomurcuk Yonca Kutucu, Uğur Bozkurt
+  - 2. Ödül (12149): C. Baran İdil, Hasan Özbay, A. Tamer Başbuğ, Aslı Özbay
+  - 3. Ödül (13294): Özgür Ediz, Yavuz Taneli
+  - 1. Mansiyon (62539): Elif Çelik, Aslı Çalıkoğlu, İpek Yürekli, Arda İnceoğlu, Deniz Arslan
+  - 2. Mansiyon (31416): Selami Demiralp, Burak Özdöver
+  - 3. Mansiyon (63970): Pınar Hansoy
+  - Satın Alma (11011): Güven Şener
+  - Satın Alma (43572): Sunay Erdem, Günay Erdem
+  - Satın Alma (25397): Kerim Yaman
+  - Satın Alma (69735): Hasan Şener, Cafer Bozkurt, İlhami Kurt, Adnan Titiz, Hasan Yirmibeşoğlu
+  - Satın Alma (93029): Cem Açıkkol, Kaan Özer, Hatice Üsküdar Özer
+- _Not: 43 proje teslim; 4'ü geç teslim nedeniyle değerlendirme dışı._
+
+### 2005011 — Karabük Belediyesi Hizmet Binası Ulusal Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2005008 — İstanbul Deniz Müzesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2005006 — Bursa Yıldırım Belediyesi Kaplıkaya Rekreasyon Vadisi Kentsel Tasarım ve Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2005004 — Antalya Kent Merkezi Doğu Garajı ve Halk Pazarı Alanı Düzenlenmesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 2004
+
+### 2004004 — Gaziosmanpaşa Belediye Hizmet Alanı Mimari-Kentsel Tasarım Proje Yarışması
+- **İdare:** Gaziosmanpaşa Belediyesi  
+- **Tür:** None
+- **Takvim:** teslim: 2004-10-27; juri: 2004-11-04/06
+- **Ödüller:** 
+- **Asli jüri:** Hasan Şener (Jüri Başkanı), M. Zafer Akdemir, Yaşar Akyüz, Haydar Karabey, Ahmet Özgüner, Bülent Tarım, Selim Velioğlu
+- **Kazananlar:**
+  - 1. Derece (71975): Dilek Topuz Derman, Fırat Gülmez
+  - 2. Derece (10143): Sunay Erdem, Günay Erdem
+  - 3. Derece (11413): Hasan Okan Çetin, Ömer Emre Şavural, Fatih Yavuz
+  - 1. Mansiyon (19112): Deniz Aslan, Elif Çelik, Ceren Hancıoğlu, Volkan Lokumcuoğlu
+  - 2. Mansiyon (37301): Haşim Ertuğ Uçar, Mehmet Vehip Kütükçüoğlu, Mehmet Mert Ayanoğlu
+  - 3. Mansiyon (18300): Feride Önal, Togay Özkaraduman
+  - 4. Mansiyon (68861): Murat Güneş, Kemal Erçoban, Mustafa Öğdür
+  - 5. Mansiyon (520404): Yavuz Selim Sepin
+  - Satın Alma (22615): Yusuf Kenan Güvenç, Kaan Özer, Nazmiye Öztürk, Kemal Çayırlı, Yuvacan Atmaca
+  - Satın Alma (39750): Zeki Şerifoğlu
+  - Satın Alma (90521): Cem İlhan, Tülin İlhan
+  - Satın Alma (12144): Baran İdil, Hasan Özbay, Tamer Başbuğ
+  - Satın Alma (33582): Suat Apak, Hande Özcandan
+  - Satın Alma (19278): Süleyman Akkaş, Ahmet Çorapçıoğlu, Ömer Selçuk
+  - Satın Alma (37615): Volkan Taşkın, Evren Öztürk
+  - Satın Alma (00350): Ercüment Eren, Tuba Çakıroğlu
+  - Satın Alma (02513): Hamdi Dostoğlu, Aslıhan Özaslan, Serhat Yavuz
+  - Satın Alma (01907): Sinan Mert Şener, Elmira Ayşe Şener
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2004003 — Anayasa Mahkemesi Binası Mimari Proje Yarışması
+- **İdare:** T.C. Anayasa Mahkemesi (yürüten: Bayındırlık ve İskan Bakanlığı)  
+- **Tür:** Ulusal mimari proje yarışması
+- **Takvim:** teslim: 2004-10-04; juri: 2004-10-14/20
+- **Ödüller:** 
+- **Asli jüri:** Coşkun Erkal (Jüri Başkanı), İ. Yalçın İleri, Harun Önalan, Ziya Tanalı, Turan Tombak
+- **Kazananlar:**
+  - 1. Ödül (42642): Ali Aybars Acarsoy, Gökhan Aksoy, Salih Gökhan Büyükkılıç
+  - 2. Ödül (45451): Affan Yatman, Nesrin Yatman
+  - 3. Ödül (13420): Gülay Keleş Usta, Ayhan Usta, Ali Kemal Şeremet
+  - 1. Mansiyon (24499): Haldun Ertekin, Oya İnci Ertekin
+  - 2. Mansiyon (61007): Faruk Eşim, Mustafa Aytöre
+  - 3. Mansiyon (15050): Selim Velioğlu, Sunay Yusuf, Erce Funda
+  - 4. Mansiyon (50204): Funda Öztürk Kerestecioğlu
+  - 5. Mansiyon (65081): İsmail Tan
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 2003
+
+### 2003018 — Denizli Belediyesi Yeni Terminal Binası Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2003017 — Eskişehir Fabrikalar Bölgesi Kentsel Tasarım Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2003004 — ODTÜ Kuzey Kıbrıs Kampüsü Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2003001 — Türkiye Noterler Birliği Merkez Binası ve Kültürel-Sosyal Tesisleri Mimari Proje Yarışması
+- **İdare:** Türkiye Noterler Birliği  
+- **Tür:** None
+- **Takvim:** sonuc: 2003-07-09
+- **Ödüller:** 
+- **Asli jüri:** M. Artu, C. Bektaş (Cengiz Bektaş)
+- **Kazananlar:**
+  - 1. Ödül (None): Selim Velioğlu, Umut İyigün, Orkun Özüer, Murat Aksu
+  - 2. Ödül (None): B. Gönül Tavman, K. Dilek Berberoğlu
+  - 3. Ödül (None): Ayhan Usta, Gülay Usta
+  - 1. Mansiyon (None): Dilek Topuz Derman, Bünyamin Derman, Muna Güvenç, Süleyman Akkaş, Fırat Gülmez
+  - 2. Mansiyon (None): Yakup Hazan
+  - 3. Mansiyon (None): Hasan Özbay
+  - 4. Mansiyon (None): Yasemin Say Özer
+  - 5. Mansiyon (None): Tevfik Tozkoparan, Emre Ulaş
+  - Satın Alma (None): Hatice Üsküdar Özer, Kaan Özer, Murat Karakaşlı
+  - Satın Alma (None): Haldun Aşçıkoca, Recep Üstün
+  - Satın Alma (None): Yavuz Selim Sepin
+  - Satın Alma (None): S. Gökhan Büyükkılıç, A. Aybars Acarsoy, Gökhan Aksoy, M. Tamer Özdemir
+  - Satın Alma (None): Engin Yıldız
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 2002
+
+### 2002024 — International Concept Competition for the Northern Osaka Station Area
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2002018 — Depreme Uyarlı Yerleşmeler Fikir Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2002007 — Antalya Tarihsel Karaalioğlu Parkı, Belediye Binası ve Çevresi Kentsel Tasarım ve Koruma Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2002006 — Antalya Altın Portakal Film Müzesi Mimari Proje Yarışması
+- **İdare:** Antalya Büyükşehir Belediyesi (okuma: tutanakta idare adı yok)  
+- **Tür:** None
+- **Takvim:** teslim: 2002-09-09; juri: 2002-09-18/21
+- **Ödüller:** 
+- **Asli jüri:** Affan Yatman (Jüri Başkanı), Ayşen Savaş (Doç. Dr.), Mücella Uyar, Erdem Armen, Han Tümertekin
+- **Kazananlar:**
+  - 1. Ödül (91519): Alişan Çırakoğlu
+  - 2. Ödül (28501): İpek Yürekli, Arda İnceoğlu, Suna Birsen
+  - 3. Ödül (43390): Yasemin Balkan, Fırat Aykaç
+  - 1. Mansiyon (91966): Murat Arif Suyabatmaz
+  - 2. Mansiyon (93002): Nimet Aydın
+  - 3. Mansiyon (14591): Bünyamin Derman, Yılmaz Erdoğan, Güner Kaan Yarkan
+  - 4. Mansiyon (97325): Tülin Hadi İlhan, Cem İlhan
+  - 5. Mansiyon (02051): Semra Uygur, Özcan Uygur
+- _Not: 4 proje geç kargo nedeniyle yarışma dışı. 1. Ödül (A93) tatbik kabiliyeti oybirliği._
+
+### 2002005 — Ankara 50. Yıl Parkı ve Şehitler Anıtı Kompleksi Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2002003 — Doğukent Kentsel Mekanlar ve Cepheler Tasarım Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2002001 — Ankara Kuğulu Park ve Yakın Çevresi Kentsel Tasarım Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 2001
+
+### 2001008 — Bursa Kültürpark ve Çevresinin Planlama ve Tasarımı Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2001002 — İstanbul Büyükşehir Belediyesi Hizmet Binası Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 2000
+
+### 2000005 — Kadıköy Meydanı, Haydarpaşa-Harem Yakın Çevresi Kentsel Tasarım Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2000003 — Kütahya Adliyesi Ek Bina Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 2000002 — Çevre Bakanlığı Hizmet Binası Mimari Proje Yarışması
+- **İdare:** T.C. Çevre Bakanlığı (yarışmayı yürüten: Bayındırlık ve İskan Bakanlığı)  
+- **Tür:** Ulusal mimari proje yarışması
+- **Takvim:** juri: 2001-02-27/03-...
+- **Ödüller:** 
+- **Asli jüri:** Orhan Dinç (Jüri Başkanı, okuma belirsiz), Orhan Şahinler, Ünal Tümer, Taylan Karabey, Onur Bezirci
+- **Kazananlar:**
+  - 1. Ödül (73460): Ayhan Usta, Gülay Keleş, Oktay Keleş, Özge Cordan
+  - 2. Ödül (82035): Kemal Nalbant
+  - 3. Ödül (61348): Yakup Hazan
+  - 1. Mansiyon (85921): Hüseyin Bütüner, Hilmi Güner
+  - 2. Mansiyon (44451): Mehmet Soylu, Mete Öz
+  - 3. Mansiyon (93373): Selim Yavuz Öztaş
+  - 4. Mansiyon (85260): Mustafa Kemal Altan
+  - 5. Mansiyon (16040): Semih Göksel Yıldırım
+  - Satın Alma (32123): Şükrü Ünal
+  - Satın Alma (42642): Ali Aybars Acarsoy
+  - Satın Alma (19995): Semih Eryıldız, Demet İrkil Eryıldız
+  - Satın Alma (26497): Hüseyin L. Kahvecioğlu
+  - Satın Alma (13311): Kadir Çalbayram
+- _Not: 1. Ödül (67) tutanakta 'tatbik kabiliyeti var' kararı._
+
+### 2000001 — Ankara Büyükşehir Belediye Sarayı ile Sosyal-Ticari Tesisleri Mimarlık, Mühendislik ve Kentsel Tasarım Yarışması
+- **İdare:** Ankara Büyükşehir Belediyesi  
+- **Tür:** None
+- **Takvim:** juri: 2000-12-17/20
+- **Ödüller:** satin_alma: 16.000.000.000 TL (toplam, 8 projeye eşit)
+- **Asli jüri:** Şevki Vanlı (Jüri Başkanı), M. Aslaner, R. Buluç, Ü. Gökçen, İ. Kural, M. Hacıballoğlu, A. Uzel
+- **Kazananlar:**
+  - 1. Ödül (None): 
+  - 2. Ödül (None): 
+  - 3. Ödül (None): 
+  - 1. Mansiyon (None): 
+  - 2. Mansiyon (None): 
+  - 3. Mansiyon (None): 
+  - 4. Mansiyon (None): 
+  - 5. Mansiyon (None): 
+  - Satın Alma (None): 
+  - Satın Alma (None): 
+  - Satın Alma (None): 
+  - Satın Alma (None): 
+  - Satın Alma (None): 
+  - Satın Alma (None): 
+  - Satın Alma (None): 
+  - Satın Alma (None): 
+- _Not: Jüri adlarının bir kısmı tutanakta baş harfle; danışman jüri üyeleri (Gökçek, Altınsoy, Koç) 1. ödüle muhalefet şerhi yazdı._
