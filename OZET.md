@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **60** · Sonucu arşivde olan: **28**
+Toplam işlenen yarışma: **66** · Sonucu arşivde olan: **30**
 
 
 ## 2026
@@ -951,3 +951,78 @@ Toplam işlenen yarışma: **60** · Sonucu arşivde olan: **28**
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1i0cdFWkRnEqHHmxvuUS9tB0Bu7k788h-
 - _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı yok; jüri ve takvim için şartname tam okunmadı. Şartname Ocak 2020 tarihli._
+
+
+## 2019
+
+### 2019006 — Torbalı Belediyesi Belediye Hizmet Binası, Pazaryeri ve Otopark ile Yakın Çevresi Ulusal Mimari Proje Yarışması
+- **İdare:** Torbalı Belediyesi, İmar ve Şehircilik Müdürlüğü  
+- **Tür:** Serbest, ulusal, tek kademeli mimari proje yarışması
+- **Takvim:** ilan: 2019-12-13; soru_son: 2020-01-13; cevap_ilan: 2020-01-20; teslim: 2020-03-17; kargo_son: 2020-03-20
+- **Ödüller:** 1: 100.000 TL; 2: 75.000 TL; 3: 50.000 TL; mansiyon: 3 x 25.000 TL
+- **Asli jüri:** Cem Sorguç (Mimar), Deniz Alkan (İnşaat Mühendisi), Ayşegül Altınörs Çırak (Şehir Plancısı), Kemal Can Çinici (Mimar), Pınar Gökbayrak (Mimar), Can Kaya (Mimar), Erhan Vecdi Küçükerbaş (Peyzaj Mimarı)
+- **Kazananlar:**
+  - 1. Ödül (46052): Caner Bilgin (Y. Mimar, Ekip Temsilcisi), Hasan Bulut Cebeci (Y. Mimar), İdil Erkol Bingöl (Y. Mimar)
+  - 2. Ödül (17963): Sıddık Güvendi (Mimar, Ekip Temsilcisi), Cihan Sevindik (Mimar), Barış Ekmekçi (Peyzaj Mimarı), Özge Müberra Akyüz (Şehir Plancısı), Mehmet Ali Yılmaz (İnşaat Müh.), Mehmet Kaya (Makine Müh.), Cihan Onmuş (Elektrik Müh.)
+  - 3. Ödül (97713): Selim Atak (Mimar, Ekip Temsilcisi), Eda Nur Abanozoğlu (Mimar), Gürkan Güney (Peyzaj Mimarı), Yusuf Çetin (İnşaat Müh.)
+  - 1. Mansiyon (16029): Bahadır Kantarcı (Mimar, Ekip Temsilcisi)
+  - 2. Mansiyon (21589): Orhan Ersan (Y. Mimar, Ekip Temsilcisi), Deniz Dokgöz (Mimar), Ferhat Hacıalibeyoğlu (Mimar)
+  - 3. Mansiyon (85637): Süleyman Akkaş (Mimar, Ekip Temsilcisi), Nihal Şenkaya Akkaş (Mimar), Uğur Kanat (Mimar)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1HbgiQS4kj_iMVK9Cy0laMp7CdudCQusW
+
+### 2019005 — Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi Bizimköy Mimari Proje Yarışması
+- **İdare:** T.C. Sağlık Bakanlığı, Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi  
+- **Tür:** Serbest, ulusal mimarlık yarışması
+- **Takvim:** ilan: 2019-12-03; soru_son: 2019-12-25; cevap_ilan: 2020-01-02; yer_gorme_son: 2020-02-01; teslim: 2020-03-03; kargo_son: 2020-03-05; juri: 2020-03-07; kolokyum_odul: 2020-03-14
+- **Ödüller:** 1: 120.000 TL; 2: 80.000 TL; 3: 60.000 TL; mansiyon: 5 x 30.000 TL; satin_alma: Toplam 30.000 TL
+- **Asli jüri:** Özgür Bingöl (Mimar), Nilüfer Kozikoğlu (Mimar), Mustafa Ahmet Özgüner (Mimar), Arzu Kutkam Nuhoğlu (Peyzaj Mimarı), Oğuz Cem Çelik (İnşaat Mühendisi)
+- **Kazananlar:**
+  - 1. Ödül (58036): Lebriz Atan Karaatlı (Mimar, Ekip Başı), Sacit Arda Karaatlı (Mimar), Süveyda Bayraktar Atagür (Peyzaj Mimarı), Mustafa Yavuz Bilgiç (İnşaat Müh.)
+  - 2. Ödül (74130): Erol Kalmaz (Mimar), Kemal Bal (Mimar), Nil Bıçak (Y. Mimar), Kerem Bostan (Mimar), Kemal Doruk Kaplan (İnşaat Müh.), Arzu Güler (Peyzaj Mimarı)
+  - 3. Ödül (34062): Kerem Piker (Mimar, Ekip Başı), Nursen Gümüşsoy Kısar (Peyzaj Mimarı), Mustafa İspir Gürbüz (İnşaat Müh.)
+  - 1. Mansiyon (81630): Cihan Sevindik (Mimar, Ekip Başı), Sıddık Güvendi (Mimar), Gökşen Ezgi Boz (Peyzaj Mimarı), Can Sırlıbaş (İnşaat Y. Müh.)
+  - 2. Mansiyon (73941): Alişan Çırakoğlu (Y. Mimar, Ekip Başı), Ilgın Avcı (Mimar), Eda Ekim Yılmaz (Peyzaj Mimarı), Efkan Solmaz (İnşaat Müh.)
+  - 3. Mansiyon (83791): Ömer Selçuk Baz (Mimar, Ekip Başı), Burçin Akcan Ünal (Mimar), Ece Özdür (Mimar), Seda Kurt Şengün (Peyzaj Mimarı), Ahmet Topbaş (İnşaat Müh.)
+  - 4. Mansiyon (84153): Eşref Gökalp (Mimar, Ekip Başı), Barancan Şahin (Mimar), Burcu Akgün (Mimar), Ayça Özlem Ilgın (Mimar), Özge Türkoğlu (Peyzaj Mimarı), Hüseyin Saç (Y. İnşaat Müh.)
+  - 5. Mansiyon (24375): Savaş Ekinci (Mimar, Ekip Başı), Arbil Ötkünç (Mimar), Ayşegül Özdek (Mimar), Uğurcan Torun (Mimar), Atilla Kadıoğlu (Mimar), Mehmet Selim Ökten (Y. İnşaat Müh.), Server Hazal Bozkurt (Peyzaj Mimarı)
+  - Satın Alma (52073): Aslıhan Şenel (Y. Mimar), Bihter Almaç (Y. Mimar), Buse Özçelik (Y. Mimar), Ekin Eryılmaz (Mimar), Gamze Kaya (Mimar), Ece Duran (Mimar), Umut Almaç (Y. İnşaat Müh.), Semiha Altıntaş Öztürk (Peyzaj Mimarı)
+  - Satın Alma (73541): Kerim Miskavi (Mimar), Şadiye Betül Ay (Y. İç Mimar), Derya Tezel (Mimar), Selin Etkinöz Tuncer (Peyzaj Mimarı), Onur Güleç (Y. İnşaat Müh.)
+  - Satın Alma (71843): Serkan Ateş (Mimar), Fatih Korkmaz (Mimar), Tevfik Saygın Özcan (Mimar), Nizam Onur Sönmez (Mimar), Derya Uzal (Mimar), Eda Yeyman (Mimar), Esra Melis Yüksel (Peyzaj Mimarı), Hakan Çatalkaya (İnşaat Müh.)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/13Qf49eMcajx1ETWwM65mFGCy-2s0YeOe
+
+### 2019004 — Emek, Barış ve Demokrasi Anıt Meydanı ve Anma Yeri Uluslararası Fikir ve Tasarım Projesi Yarışması
+- **İdare:** DİSK, KESK, TMMOB ve TTB (10 Ekim anma)  
+- **Tür:** Uluslararası fikir ve tasarım projesi yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1h9BiRRq2UQiE3diHJB7PcoS5lkITUIbG
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Sitede (v3) 2020022 '10 Ekim Anıtı ve Anma Yeri Proje Yarışması' ayrı kayıt olarak var; ilişki kontrol edilmeli._
+
+### 2019003 — OliVelo – İzmir Kent Çeperinde Ekolojik Ortak Yaşam Alanı Fikir Projesi Yarışması
+- **İdare:** İzmir Büyükşehir Belediyesi, Etüd ve Projeler Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal, tek kademeli fikir projesi yarışması
+- **Takvim:** ilan: 2019-11-22; yer_gorme_1: 2019-12-11; soru_son: 2019-12-18; cevap_ilan: 2019-12-23; yer_gorme_2: 2020-01-08; teslim: 2020-02-12; kargo_son: 2020-02-14; juri: 2020-02-22; sonuc_ilan: 2020-03-06; kolokyum: 2020-03-21
+- **Ödüller:** 1: 100.000 TL; 2: 70.000 TL; 3: 50.000 TL; mansiyon: 5 x 30.000 TL; satin_alma: Toplam 30.000 TL
+- **Asli jüri:** Koray Velibeyoğlu (Şehir Plancısı, Jüri Başkanı), Ferdi Akarsu (Biyolog/Ekolog), Aslıhan Demirtaş (Mimar), Enise Burcu Derinboğaz (Peyzaj Mimarı), Meltem Erdem Kaya (Peyzaj Mimarı), Can Kubin (Şehir Plancısı), Han Tümertekin (Mimar)
+- **Kazananlar:** — Arşivde sonuç/kimlik tutanağı bulunamadı.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1DfnqdjxYr5JDmgs89xumhkA-XY9EyqEB
+
+### 2019002 — İTÜ İşletme Fakültesi Mimari Proje Yarışması
+- **İdare:** İstanbul Teknik Üniversitesi  
+- **Tür:** Serbest, ulusal mimarlık yarışması
+- **Takvim:** ilan: 2019-07-01; soru_son: 2019-07-31; cevap_ilan: 2019-08-05; teslim: 2019-10-08; kargo_son: 2019-10-10; juri: 2019-10-17; kolokyum_odul: 2019-10-26
+- **Ödüller:** 1: 100.000 TL; 2: 75.000 TL; 3: 50.000 TL; mansiyon: 5 x 30.000 TL
+- **Asli jüri:** Melike Altınışık (Mimar), Özcan Uygur (Mimar), Yasin Çağatay Seçkin (Mimar), Günkut Barka (İnşaat Mühendisi)
+- **Kazananlar:** — Arşivde sonuç/kimlik tutanağı bulunamadı.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/173Nzg1RrGkXtIg8EUWqlNAUQihy6gYKK
+- _Not: İlan metni taslak (23.05.2019): Mimarlar Odası kontenjanındaki asli/yedek jüri adları boş; kesin jüri arşivde yok. 20190806 tarihli güncel ilan docx da var (1JopoeE1PFhoW9fI504JbNxunX0DiBUB4), okunmadı._
+
+### 2019001 — İztuzu Kumsalı Deniz Kaplumbağaları Bakım İstasyonu ve Günübirlik Alan Ekolojik Tasarımı Fikir Yarışması
+- **İdare:** Muğla (DEKAMER yerleşkesi) — idare şartnameden teyit edilmeli  
+- **Tür:** Fikir yarışması (ekip başı mimar)
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1BokGriu8HqDm8G2drJ63E7jPYYqY25_K
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._

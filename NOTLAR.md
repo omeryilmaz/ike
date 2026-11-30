@@ -38,6 +38,11 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2020006 İzmir otogar: sonuç belgesi yok, yalnız yarışma kitabı (kitap.pdf, 119MB) var — sonuçlar orada olabilir.
 - 2020010 Merkezefendi ödül listeleri el yazısı/tarama; OCR isimleri kontrol edilmeli, iki teşvik ödülünün sıra no'su okunamadı.
 
+## 2010–2019 arşivi (Drive __arsiv/2010_2019)
+- 2019: 6 yarışma. Sonuçlu: 005 Erenköy (11 kazanan), 006 Torbalı (6). Sonuçsuz/kısa: 001 İztuzu, 002 İTÜ İşletme (yalnız taslak ilan okundu; yeni docx 1JopoeE1PFhoW9fI504JbNxunX0DiBUB4 okunmadı), 003 OliVelo, 004 10 Ekim.
+- 2019004 10 Ekim (Emek, Barış, Demokrasi Anıt Meydanı) ile sitedeki 2020022 '10 Ekim Anıtı ve Anma Yeri' aynı yarışma olabilir — kontrol edilmeli.
+- 2019 paylaşım klasörü: 19-0ePJjwdBrZCer2q5IKiuX79AvoVtz4 (yalnız şartname/ilan ve sonuç belgeleri kopyalandı).
+
 ## Yöntem notları
 - Klasör başına: 1_/2_/3_/4_ alt klasörlerinin doğrudan çocukları + kök listelenir (sartname_ekleri ve 5_projeler atlanır).
 - Okuma önceliği: ilan_metni (kısa) → sonuç/kimlik tutanağı → şartname (uzunsa dosyadan bölüm çekilir).
