@@ -50,6 +50,7 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2015: 23 yarışma. Sonuçlu: 021 İpekyolu Belediye Merkezi (9 kazanan, Şubat 2016). 005 Gaziemir: 2. aşama jüri raporunda yalnız sıra no'lar. Okunmamış, sonuç içerebilecek tutanaklar: 003 Büyükada, 006 Lüleburgaz Kadın Akademisi, 016 TESKİ, 020 Pamukkale; 017 Lüleburgaz Sanat Akademisi tutanağı OCR'ı bozuk. 21 yarışmanın adı klasör adından — şartnameden teyit edilmeli (şartname dosyaları bu yıl listelenmedi).
 - 2014: 15 klasör (002, 006, 008, 012, 013 yok). Sonuçlu: 015 Düzce Üniversitesi Konuralp Yerleşkesi (8 kazanan, sonuç Şubat 2015). Diğer 14'ü kısa kayıt; yarışma adları klasör adından. Klasörlerde başvuru 'kimlik dosyaları' var (ön seçimli yarışmalar olabilir — örn. GTMP/Gelibolu, Gökçeada).
 - 2013: 15 klasör. Sonuçlu: 003 Avanos köprü (5 ödül + 5 teşvik, yalnız ad listesi xls). 009 Kurbağalıdere: ödül grubu sıra no 30/33/34/41/48, kimlik tutanağı yok. Okunmamış: avanos_odul_grubu_raporlari.doc, 2013 klasörlerindeki 'tutanak.doc', '20130910tutanak.doc', '20130320_sogutlucesme_tutanak.doc' (hangi yarışmaya ait olduğu belirlenmedi).
+- 2012: yalnız 4 klasör (003 Uşak İsmetpaşa, 008 İstanbul cami, 015 Adana BTÜ, 016 Rauf Denktaş — sitede 2012011). Hiçbirinde sonuç belgesi bulunamadı; paylaşım klasörü açılmadı.
 - 2015–2010 arasında 'kimlik' başlıklı dosyalar başlık aramasıyla bulundu; bu yöntemle taranmış (jpg) veya farklı adlı sonuç belgeleri kaçmış olabilir.
 
 ## Yöntem notları

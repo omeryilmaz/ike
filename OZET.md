@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **160** · Sonucu arşivde olan: **38**
+Toplam işlenen yarışma: **164** · Sonucu arşivde olan: **38**
 
 
 ## 2026
@@ -1907,3 +1907,38 @@ Toplam işlenen yarışma: **160** · Sonucu arşivde olan: **38**
 - **Ödüller:** 
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+
+## 2012
+
+### 2012016 — Rauf Denktaş Anıt Mezarı ve Müzesi Uluslararası Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Ad v3 sitesinden; sitede kod 2012011. Klasörde KimlikZarfiBilgesi.rar (kimlik zarfı şablonu olabilir) var._
+
+### 2012015 — Adana Bilim ve Teknoloji Üniversitesi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2012008 — İstanbul cami yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Çamlıca Camii yarışması olabilir — kontrol edilmeli._
+
+### 2012003 — Uşak İsmetpaşa yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
