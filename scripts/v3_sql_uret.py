@@ -10,6 +10,8 @@ import json, re, os, collections
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 veri = json.load(open(os.path.join(KOK, 'data/yarismalar.json'), encoding='utf-8'))
 os.makedirs(os.path.join(KOK, 'sql'), exist_ok=True)
+import csv
+ESLESME = {r['kod']: int(r['site_id']) for r in csv.DictReader(open(os.path.join(KOK, 'data/v3_eslesme.csv'), encoding='utf-8'))}
 
 MESLEK = re.compile(r'mimar|plancı|mühendis|müh\.|heykel|sanat|tasarım|restorat|arkeolog|tarihç|sosyolog|psikolog|biyolog|ekolog|ressam|grafik|yazar|küratör|öğrenci|uzman|danışman|akademisyen|ekonomist|hukukçu|avukat|fotoğraf', re.I)
 UNVAN = re.compile(r'^((Prof\.|Doç\.|Dr\.|Yrd\.|Öğr\.|Gör\.|Av\.|Arş\.)\s*)+')
@@ -77,7 +79,7 @@ def hazirla(r):
                       'url': b['goruntule'], 'sira': i})
     teslim = ilk(t, 'teslim', 'teslim_2')
     return {
-        'kod': r['kod'], 'yil': int(r['kod'][:4]), 'ad': r['ad'], 'yer': r.get('yer'),
+        'kod': r['kod'], 'site_id': ESLESME[r['kod']], 'yil': int(r['kod'][:4]), 'ad': r['ad'], 'yer': r.get('yer'),
         'idare': r.get('idare'), 'idare_tur': idare_turu(r.get('idare') or ''),
         'durum': 'sonuclandi' if r.get('kazananlar') else ('ilan' if teslim and teslim > '2026-11-30' else 'sonuclandi'),
         'takvim': {'ilan': ilk(t, 'ilan', 'ilan_resmi_gazete'), 'soru': ilk(t, 'soru_son', 'soru_son_1'),
@@ -113,9 +115,9 @@ create temp table if not exists aktar_sonuc(kod text, durum text, ayrinti text);
 create or replace function pg_temp.aktar(j jsonb) returns void language plpgsql as $$
 declare yid int; iid int; ekid int; jv int; ov int; x jsonb; u jsonb; yeni bool := false; n int; nb int := 0; atl text := '';
 begin
-  select id into yid from yarismalar where arsiv_no=j->>'kod';
-  if yid is null then select id into yid from yarismalar where lower(ad)=lower(j->>'ad') and (yil=(j->>'yil')::int or yil is null) limit 1; end if;
-  if j->>'idare' is not null then
+  select id into yid from yarismalar where id=(j->>'site_id')::int;
+  if yid is null then raise exception 'site kaydı % bulunamadı', j->>'site_id'; end if;
+  if j->>'idare' is not null and (select idare_id from yarismalar where id=yid) is null then
     select id into iid from idareler where lower(ad)=lower(j->>'idare') limit 1;
     if iid is null then insert into idareler(ad,slug,tur,updated_at)
       values(j->>'idare', pg_temp.tekil('idareler', pg_temp.slug(j->>'idare')), (j->>'idare_tur')::idare_turu, now()) returning id into iid; end if;
@@ -125,7 +127,7 @@ begin
     values(j->>'kod', j->>'ad', pg_temp.tekil('yarismalar', pg_temp.slug(j->>'ad')), iid, (j->>'yil')::int, j->>'yer',
            (j->>'durum')::yarisma_durumu, j->'ek', now()) returning id into yid; yeni := true;
   else
-    update yarismalar set arsiv_no=coalesce(arsiv_no,j->>'kod'), idare_id=coalesce(idare_id,iid), yil=coalesce(yil,(j->>'yil')::int),
+    update yarismalar set idare_id=coalesce(idare_id,iid), yil=coalesce(yil,(j->>'yil')::int),
       aciklama=coalesce(aciklama,j->>'yer'), ek_bilgi=coalesce(ek_bilgi,'{}'::jsonb)||(j->'ek'), updated_at=now() where id=yid;
   end if;
   x := j->'takvim';
@@ -183,7 +185,9 @@ order by a.kod;
 """)
 
 yillar = collections.defaultdict(list)
-for r in veri: yillar[r['kod'][:4]].append(r)
+for r in veri: yillar['2020' if r['kod'][:4] == '2020' else '2021_2026'].append(r)
+for f in os.listdir(os.path.join(KOK, 'sql')):
+    if f.startswith('aktar_'): os.remove(os.path.join(KOK, 'sql', f))
 for yil, rs in sorted(yillar.items()):
     cagri = '\n'.join(f"select pg_temp.aktar({lit(json.dumps(hazirla(r), ensure_ascii=False))}::jsonb);" for r in rs)
     open(os.path.join(KOK, f'sql/aktar_{yil}.sql'), 'w', encoding='utf-8').write(
