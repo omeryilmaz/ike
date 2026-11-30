@@ -41,3 +41,9 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 ## Yöntem notları
 - Klasör başına: 1_/2_/3_/4_ alt klasörlerinin doğrudan çocukları + kök listelenir (sartname_ekleri ve 5_projeler atlanır).
 - Okuma önceliği: ilan_metni (kısa) → sonuç/kimlik tutanağı → şartname (uzunsa dosyadan bölüm çekilir).
+
+## v3.yarismaylayap.com güncellemesi (30.11.2026)
+- Site verisi Supabase PostgreSQL'de (Cloudflare Worker `yarismaylayap-v3`, Hyperdrive). Güncelleme Supabase SQL Editor'den `sql/` dosyalarıyla yapıldı.
+- Eşleme: `data/v3_eslesme.csv` (arşiv kodu → sitedeki yarisma id). Dört kod sitede farklı numarada: 2022002→2022012, 2022005→2022014, 2022015→2022020, 2024003→2024006.
+- Çalıştırılanlar: `aktar_2020.sql` (11 yarışmaya 26 belge; jüri/ödül sitede vardı), `aktar_2021_2026.sql`, `odul_tutarlari.sql` (boş ödül tutarları; satın almalar hariç).
+- Kurallar: sitede dolu olan alana dokunulmaz; belge/jüri/ödül yalnız sitede hiç yoksa eklenir; arşiv notları `yarismalar.ek_bilgi.arsiv` altında.
