@@ -44,6 +44,8 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2019 paylaşım klasörü: 19-0ePJjwdBrZCer2q5IKiuX79AvoVtz4 (yalnız şartname/ilan ve sonuç belgeleri kopyalandı).
 - 2018: 8 yarışma. Sonuçlu yalnız 008 Cami Tasarımı (Çevre ve Şehircilik Bak., iki kategori, 16 ödül; kimlik tutanağı taranmış jpg'den okundu). Diğer 7'si kısa kayıt (yalnız şartname). 007 Akhisar/3_rapor'da 50MB'lık şartname ekleri; 005 Lüleburgaz'da ombudsman raporu ve katılım tutanağı (okunmadı).
 - 2018'den itibaren paylaşım klasöründe alt klasör (1_sartname/4_tutanak) açılmadı; kopyalar doğrudan yarışma klasöründe, kategori dosyalar.csv'de.
+- 2017'den itibaren yarışma klasörü de açılmadı: kopyalar yıl klasörüne `<kod>_<ad>_<tür>` adıyla konuyor; drive_klasorleri.csv'de her kod yıl klasörünü gösteriyor.
+- 2017: 15 klasör (011 yok — sitede 2017011 'Aksanat'; ayrıca kodsuz 'sehitlikler' klasörü). Sonuçlu: 001 Samsun 19 Mayıs İzleği (8 kazanan, kimlik tutanağı). 009 Süleymanpaşa: jüri tutanağında yalnız sıra no'ları (42/14/13, mansiyon 33/68/70/3/39), kimlik tutanağı yok. 002, 003, 005, 006, 007, 008, 010, 014 adları klasör adından — şartnameden teyit edilmeli.
 
 ## Yöntem notları
 - Klasör başına: 1_/2_/3_/4_ alt klasörlerinin doğrudan çocukları + kök listelenir (sartname_ekleri ve 5_projeler atlanır).

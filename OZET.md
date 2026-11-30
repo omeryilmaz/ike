@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **74** · Sonucu arşivde olan: **31**
+Toplam işlenen yarışma: **89** · Sonucu arşivde olan: **32**
 
 
 ## 2026
@@ -1118,3 +1118,151 @@ Toplam işlenen yarışma: **74** · Sonucu arşivde olan: **31**
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1zbniQjOpPc4Y0nKtNGKjZBWrnOk96p6Z
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._
+
+
+## 2017
+
+### 2017016 — Uzundere Cemevi ve Kültür Merkezi Ulusal Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** Ulusal mimari proje yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı._
+
+### 2017015 — Lüleburgaz Tosbağa Dere Rekreasyon Alanı Fikir Yarışması
+- **İdare:** Lüleburgaz Belediyesi  
+- **Tür:** Fikir yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. 4_tutanak'ta yalnız katılım tutanağı._
+
+### 2017014 — Merzifon yarışması
+- **İdare:** Merzifon Belediyesi (teyit edilmeli)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. 1_sartname'de yalnız sartname_ekleri klasörü. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
+
+### 2017013 — Gelibolu Yarımadası Tarihi Milli Parkı Yeni Şehitlik Tasarımları Fikir Projesi Yarışması
+- **İdare:** Gelibolu Yarımadası Tarihi Milli Parkı / Tarihi Alan Başkanlığı (teyit edilmeli)  
+- **Tür:** Fikir projesi yarışması (ön seçimli)
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Yıl klasöründe ayrıca 'sehitlikler' adlı ikinci klasör var (0B3fZgOL--WoEZ1NFXy1OYnFBVjg). 2014 tarihli ön seçim şartnameleri de bu klasörde. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
+
+### 2017012 — 7 İklim 7 Bölge Mahalle Yarışması
+- **İdare:** TOKİ  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Klasörde yalnız katılım tutanağı var._
+
+### 2017010 — Nemrut Kalderası yarışması
+- **İdare:** Tatvan/Bitlis — idare teyit edilmeli  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. 1_sartname ve 4_tutanak klasörlerinde dosya listelenemedi. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
+
+### 2017009 — Süleymanpaşa Belediyesi Hizmet Binası Ulusal Mimari Proje Yarışması
+- **İdare:** Süleymanpaşa Belediyesi (Tekirdağ)  
+- **Tür:** Ulusal mimari proje yarışması
+- **Takvim:** juri: 2017-09-14/18
+- **Ödüller:** 
+- **Asli jüri:** Feride Önal, Güven Şener, Zeki Şerifoğlu, Erce Funda, Osman Taşseten
+- **Kazananlar:** — Jüri tutanağına göre (sıra no): 1. Ödül 42, 2. Ödül 14, 3. Ödül 13; 1. Mansiyon 33, 2. Mansiyon 68, 3. Mansiyon 70, 4. Mansiyon 3, 5. Mansiyon 39. Kimlik tespit tutanağı arşivde yok — müellif adları eksik.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: 84 proje teslim edildi. Yedek jüri Esra Akbalık 16.09.2017'de sağlık nedeniyle ayrıldı. Jüri başkanı Feride Önal._
+
+### 2017008 — Ahlat Gençlik Merkezi yarışması
+- **İdare:** Ahlat (Bitlis) — idare teyit edilmeli  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. 1_sartname ve 4_tutanak klasörlerinde dosya listelenemedi. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
+
+### 2017007 — Karabağlar yarışması (İzmir)
+- **İdare:** Karabağlar Belediyesi (teyit edilmeli)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
+
+### 2017006 — Elazığ meydan yarışması
+- **İdare:** Elazığ — idare teyit edilmeli  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Klasörde şartname bulunamadı. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
+
+### 2017005 — Çevre ve Şehircilik Bakanlığı mahalle yarışması
+- **İdare:** T.C. Çevre ve Şehircilik Bakanlığı  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
+
+### 2017004 — Şehit Polis Fethi Sekin Ulusal Anıt Heykel Yarışması
+- **İdare:** None  
+- **Tür:** Ulusal anıt heykel yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Klasörde 1_sartname/4_tutanak alt klasörü bulunamadı. Ad v3 sitesindeki kayıttan._
+
+### 2017003 — Bandırma Onyedi Eylül Üniversitesi yarışması
+- **İdare:** Bandırma Onyedi Eylül Üniversitesi (teyit edilmeli)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. 4_tutanak klasörü boş/okunmadı. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
+
+### 2017002 — Çekirge yarışması (Bursa)
+- **İdare:** Bursa — idare teyit edilmeli  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Şartname 31.01.2017. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
+
+### 2017001 — 19 Mayıs İzleği Kentsel Tasarım Yarışması
+- **İdare:** Samsun Büyükşehir Belediyesi  
+- **Tür:** Kentsel tasarım yarışması
+- **Takvim:** juri_kimlik_tespit: 2017-05-28
+- **Ödüller:** 
+- **Asli jüri:** Deniz Aslan, Alişan Çırakoğlu, Sertaç Erten, Aygen Kancı Kemaloğlu, Nevzat Oğuz Özer
+- **Kazananlar:**
+  - 1. Ödül (53740): Oktan Nalbantoğlu, Gamze Çelik, Mehmet Cemil Aktaş, Ferdi İnanlı, Pınar Kesim Aktaş, Süleyman Can Cinkılıç, Cemil Hamdi Okumuş, Başak İncekara
+  - 2. Ödül (39267): Burak Ünder, Regaip Adem, Gülru Koca, Arzu Kutkam, Çağlar Fırat Öztürk
+  - 3. Ödül (04875): Derya Ekim Öztepe, Ozan Öztepe, Ömür Sözer Şenol, Mehmet Keser
+  - 1. Mansiyon (04781): Ervin Garip, Banu Garip, Kamer Özaydan, A. Sinan Özel
+  - 2. Mansiyon (56125): Rahmi Uysalkan, Murat Çetin, Balin Özcan Koyunoğlu, Nilay Özger
+  - 3. Mansiyon (70746): Cenk Aykut, Ceyhan Gönen, Serkan Yetgin, Aktuğ Anıl Aydın, Nur Soybelli Sezgin
+  - 4. Mansiyon (05417): Selahattin Tüysüz, Sezer Bahtiyar, Aytaç Ülkebaş, Şenay Şaşko
+  - 5. Mansiyon (35247): Zeynep Canan Sevindik, Cihan Sevindik, Münire Sağat, Barış Ekmekçi, Özge Müberra Akyüz
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
+- _Not: Ödül tutarları şartnameden okunmadı. 1_sartname klasöründe 5 şartname sürümü (20161116–20170123)._
