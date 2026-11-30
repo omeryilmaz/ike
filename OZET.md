@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **22** · Sonucu arşivde olan: **9**
+Toplam işlenen yarışma: **25** · Sonucu arşivde olan: **10**
 
 
 ## 2026
@@ -305,6 +305,40 @@ Toplam işlenen yarışma: **22** · Sonucu arşivde olan: **9**
 - **Asli jüri:** Cafer Bozkurt (Y. Müh.-Mimar), Han Tümertekin (Y. Mimar), Nevzat Sayın (Mimar), Dr. Öğr. Üyesi S. Armağan Güleç Korumaz (MO Konya Şube Başkanı), Dr. Öğr. Üyesi Ömer Dabanlı (Y. Müh.-Mimar), Prof. Dr. Nevzat Çevik (Arkeolog), Doç. Dr. Muharrem Çeken (Sanat Tarihçi)
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1E71bBvdYrAlNqlQFhKj9KmgzJHwgKZsC
+
+### 2022008 — Küçükçekmece Lagünü Havzası Fikir Projesi Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Park Bahçe ve Yeşil Alanlar Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal fikir yarışması (dijital teslim)
+- **Takvim:** ilan: 2022-07-27; soru_son: 2022-08-18 23:59; cevap_ilan: 2022-08-22; teslim: 2022-10-17 23:59; juri: 2022-10-22/24; kolokyum_odul: 2022-11-05
+- **Ödüller:** esdeger_odul: 3 x 120.000 TL; esdeger_mansiyon: 3 x 60.000 TL
+- **Asli jüri:** Meltem Erdem Kaya (Peyzaj Mimarı, Jüri Başkanı), Ömer Selçuk Baz (Mimar), Süreyya İsfendiyaroğlu (Doğa Bilimci), Nüket Sivri (Deniz Bilimci), Azime Tezer (Şehir Plancısı)
+- **Kazananlar:**
+  - Eşdeğer Ödül (216473): Zuhal Kol (Mimar, Kentsel Tasarımcı, Ekip Temsilcisi), Ozan Önder Özener (Mimar), Berna Yaylalı (Peyzaj Mimarı)
+  - Eşdeğer Ödül (384196): Zeynep Altınbaşlı (Mimar, Ekip Temsilcisi), Tuna Han Koç (Mimar)
+  - Eşdeğer Ödül (817403): İsmail Kocataş (Mimar, Ekip Temsilcisi), Songül Sancak (Mimar), Nergiz Han (Mimarlık Öğrencisi)
+  - Eşdeğer Mansiyon (246813): Tayfun Salihoğlu (Şehir ve Bölge Plancısı, Ekip Temsilcisi), M. Batu Kepekcioğlu (Mimar), N. Tuğçe Onuk Mandanoğlu (Peyzaj Mimarı), F. Nihan Balkan (ŞBP), Neslişah Kesici Söylemez (ŞBP), Emre Söylemez (ŞBP), D. Dinemis Aman (Peyzaj Mimarı), Erkan Akan (Mimar), Güliz Salihoğlu (ŞBP), N. İpek Çetin (ŞBP), Nur Kardelen Öztürk (ŞBP), Yeşim Bahadır (ŞBP, Mimar), İlayda Cömert (Mimar), Muhammed Eker (Mimar), Kübra Bekar (Peyzaj Mimarı), Murat Demirer (CG Sanatçısı)
+  - Eşdeğer Mansiyon (325160): Emre Demirtaş (Mimar, Ekip Temsilcisi), Gülşah Güneş (Mimar), Mehmet Erdönmez (Mimar), Gizem Korukçu (Mimar), Rümeysa Öztürk (Mimar), Huriye Simten Sütünç (Peyzaj Mimarı)
+  - Eşdeğer Mansiyon (349401): Deniz Aslan (Mimar, Peyzaj Tasarımcısı, Ekip Temsilcisi), Burak Can (Mimar), Furkan Özşafak (Şehir Plancısı)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/10ALK2OkLH0vszOZA4jLcjcuyyIY91ZQE
+- _Not: Danışman jüri Meriç Albay ve asli jüri Nüket Sivri'nin bazı ödüllere karşı oy gerekçeleri tutanakta. 3_rapor içindeki dosya alan özet raporu (şartname eki)._
+
+### 2022007 — İstanbul Atatürk Kültür Merkezi Heykel Yarışması
+- **İdare:** Kültür ve Turizm Bakanlığı, İstanbul AKM Döner Sermaye İşletme Müdürlüğü  
+- **Tür:** Serbest, ulusal, tek kademeli güzel sanat eseri yarışması
+- **Takvim:** basvuru_baslangic: 2022-04-25; soru_son: 2022-05-25; cevap_ilan: 2022-05-29; teslim: 2022-07-25 17:00; juri: 2022-07-28; kolokyum_odul: 2022-08-15
+- **Ödüller:** 1: 150.000 TL; 2: 100.000 TL; 3: 50.000 TL; mansiyon: 3 x 20.000 TL; satin_alma: Toplam 120.000 TL
+- **Asli jüri:** Hüsamettin Koçan (Sanatçı-Akademisyen, Jüri Başkanı), Celaleddin Çelik (Mimar-Sanatçı), Günseli Kato (Sanatçı), Murat Tabanlıoğlu (Mimar), Osman Dinç (Heykeltıraş), Seçkin Pirim (Heykeltıraş), Şakir Gökçebağ (Sanatçı)
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1rFp5wgpXFreKYxWBz3wgIRquEPBoPYh4
+
+### 2022006 — 25 Kasım 1922-2022 Edirne'nin Kurtuluşunun 100. Yılı Anıtı Fikir Projesi Yarışması
+- **İdare:** Edirne Belediye Başkanlığı (İmar ve Şehircilik Müdürlüğü)  
+- **Tür:** Serbest, ulusal, tek kademeli fikir yarışması (ekipte heykeltıraş, mimar, peyzaj mimarı, şehir plancısı zorunlu)
+- **Takvim:** ilan: 2022-04-15; soru_son: 2022-05-06 17:00; cevap_ilan: 2022-05-20; ilk_teslim: 2022-05-23; teslim: 2022-06-17 17:00; kargo_son: 2022-06-20 17:00; juri: 2022-06-22/24; kolokyum_odul: 2022-06-27 (iptal edildi)
+- **Ödüller:** 1: 60.000 TL; 2: 40.000 TL; 3: 20.000 TL; mansiyon: 3 x 10.000 TL; satin_alma: Toplam 50.000 TL
+- **Asli jüri:** Prof. Dr. Osman İnci (Tıp, Trakya Üni. Eski Rektörü, Jüri Başkanı), Yrd. Doç. Dr. Aydın Aşkan (Heykeltıraş), Prof. Dr. Emre Aysu (Şehir ve Bölge Planlama), Doç. Dr. Rukiye Duygu Çay (Peyzaj Mimarı), Doç. Dr. Hatice Kıran Çakır (Mimar), Prof. Dr. Ahmet Yaraş (Arkeolog), Prof. Dr. Gülgün Yılmaz (Sanat Tarihçi)
+- **Kazananlar:** — Ödül verilmedi: jüri 6 rumuzlu projeye birincilik, 2 rumuzlu projeye mansiyon kararı verdi; ancak kimlik zarfları şartname 5(h) koşulunu sağlamadığından ödüller verilemedi, tören iptal edildi (sonuç ilanı).
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Ook9lr2y2iGfTYlixpehxILiZERb11MY
 
 ### 2022005 — İstanbul Senin, Yeşil Alanlarda Sanat Yapıtları Yarışması
 - **İdare:** İstanbul Büyükşehir Belediyesi, Park Bahçe ve Yeşil Alanlar Dairesi Başkanlığı  

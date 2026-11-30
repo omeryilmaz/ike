@@ -3309,6 +3309,387 @@
   ]
  },
  {
+  "kod": "2022008",
+  "klasor": "2022008_kucukcekmece_lagunu",
+  "klasor_id": "1eEYCYP6J1Cf7VqrpPwnZbi5RNcIcJf2I",
+  "ad": "Küçükçekmece Lagünü Havzası Fikir Projesi Yarışması",
+  "idare": "İstanbul Büyükşehir Belediyesi, Park Bahçe ve Yeşil Alanlar Dairesi Başkanlığı",
+  "tur": "Serbest, ulusal fikir yarışması (dijital teslim)",
+  "yer": "İstanbul; Avcılar, Küçükçekmece, Esenyurt, Başakşehir, Arnavutköy — Küçükçekmece lagünü havzası",
+  "takvim": {
+   "ilan": "2022-07-27",
+   "soru_son": "2022-08-18 23:59",
+   "cevap_ilan": "2022-08-22",
+   "teslim": "2022-10-17 23:59",
+   "juri": "2022-10-22/24",
+   "kolokyum_odul": "2022-11-05"
+  },
+  "juri": {
+   "danisman": [
+    "Arif Gürkan Alpay (İBB Genel Sekreter Yrd.)",
+    "Yasin Çağatay Seçkin (İBB Park Bahçe ve Yeşil Alanlar Daire Başkanı)",
+    "Meriç Albay (İÜ Su Bilimleri Fakültesi)",
+    "Şengül Aydıngün (Bathonea Kazı Başkanı)",
+    "Doğanay Tolunay (Orman Mühendisi)"
+   ],
+   "asli": [
+    "Meltem Erdem Kaya (Peyzaj Mimarı, Jüri Başkanı)",
+    "Ömer Selçuk Baz (Mimar)",
+    "Süreyya İsfendiyaroğlu (Doğa Bilimci)",
+    "Nüket Sivri (Deniz Bilimci)",
+    "Azime Tezer (Şehir Plancısı)"
+   ],
+   "yedek": [
+    "Elif Çelik Tangör (Mimar)",
+    "Eda Ekim Yılmaz (Peyzaj Mimarı)",
+    "Emrah Çoraman (Doğa Bilimci)"
+   ],
+   "raportor": [
+    "Mutlu Başver (Peyzaj Mimarı)",
+    "Başak Çelik (Mimar)",
+    "Hadiye Nur Erk (Çevre Müh.)"
+   ],
+   "raportor_yardimcisi": [
+    "Zühal Atalay (Çevre Müh.)",
+    "Halenur Hande Babacan (Orman Müh.)",
+    "Salime Benan Kaya (Şehir Plancısı)"
+   ]
+  },
+  "oduller": {
+   "esdeger_odul": "3 x 120.000 TL",
+   "esdeger_mansiyon": "3 x 60.000 TL"
+  },
+  "katilim": "43 proje teslim edildi; 3'ü geç teslim nedeniyle yarışma dışı.",
+  "kazananlar": [
+   {
+    "derece": "Eşdeğer Ödül",
+    "sira_no": 9,
+    "rumuz": "216473",
+    "muellifler": [
+     "Zuhal Kol (Mimar, Kentsel Tasarımcı, Ekip Temsilcisi)",
+     "Ozan Önder Özener (Mimar)",
+     "Berna Yaylalı (Peyzaj Mimarı)"
+    ],
+    "danismanlar": [
+     "Carlos Zarco Sanz (Mimar, Şehir Plancısı)"
+    ],
+    "yardimcilar": [
+     "Ada Karadoğan",
+     "Tuğçe Dilan Özdemir",
+     "Yasir Mahdi",
+     "Gülçiçek Karaman"
+    ]
+   },
+   {
+    "derece": "Eşdeğer Ödül",
+    "sira_no": 20,
+    "rumuz": "384196",
+    "muellifler": [
+     "Zeynep Altınbaşlı (Mimar, Ekip Temsilcisi)",
+     "Tuna Han Koç (Mimar)"
+    ],
+    "danismanlar": [
+     "Barış Ekmekçi (Peyzaj Mimarı)"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Eşdeğer Ödül",
+    "sira_no": 36,
+    "rumuz": "817403",
+    "muellifler": [
+     "İsmail Kocataş (Mimar, Ekip Temsilcisi)",
+     "Songül Sancak (Mimar)",
+     "Nergiz Han (Mimarlık Öğrencisi)"
+    ],
+    "danismanlar": [
+     "Özlem Kevseroğlu (Peyzaj Mimarı)"
+    ],
+    "yardimcilar": [
+     "Dilara Gülen",
+     "Ahmet Berat Köksal",
+     "Mevlüt Bingöl"
+    ]
+   },
+   {
+    "derece": "Eşdeğer Mansiyon",
+    "sira_no": 12,
+    "rumuz": "246813",
+    "muellifler": [
+     "Tayfun Salihoğlu (Şehir ve Bölge Plancısı, Ekip Temsilcisi)",
+     "M. Batu Kepekcioğlu (Mimar)",
+     "N. Tuğçe Onuk Mandanoğlu (Peyzaj Mimarı)",
+     "F. Nihan Balkan (ŞBP)",
+     "Neslişah Kesici Söylemez (ŞBP)",
+     "Emre Söylemez (ŞBP)",
+     "D. Dinemis Aman (Peyzaj Mimarı)",
+     "Erkan Akan (Mimar)",
+     "Güliz Salihoğlu (ŞBP)",
+     "N. İpek Çetin (ŞBP)",
+     "Nur Kardelen Öztürk (ŞBP)",
+     "Yeşim Bahadır (ŞBP, Mimar)",
+     "İlayda Cömert (Mimar)",
+     "Muhammed Eker (Mimar)",
+     "Kübra Bekar (Peyzaj Mimarı)",
+     "Murat Demirer (CG Sanatçısı)"
+    ],
+    "danismanlar": [
+     "Kerem Ali Boyla (Ekolog)",
+     "İclal Dinçer (ŞBP)",
+     "M. Sedat Kabdaşlı (İnşaat Müh.)",
+     "M. Ekrem Karpuzcu (Çevre Müh.)",
+     "Figen Öztürk (Mimar)",
+     "Can Hançer (Çevre Müh.)",
+     "Betül Uygur Erdoğan (Orman Müh.)"
+    ],
+    "yardimcilar": [
+     "Şimal Gülmez",
+     "Büşra Hazan",
+     "Güney Günce",
+     "Aybüke Tüyloğlu",
+     "Hilal Utku",
+     "Deniz Şahin",
+     "Furkan Akalın",
+     "Serter Salman",
+     "Arman Han"
+    ]
+   },
+   {
+    "derece": "Eşdeğer Mansiyon",
+    "sira_no": 16,
+    "rumuz": "325160",
+    "muellifler": [
+     "Emre Demirtaş (Mimar, Ekip Temsilcisi)",
+     "Gülşah Güneş (Mimar)",
+     "Mehmet Erdönmez (Mimar)",
+     "Gizem Korukçu (Mimar)",
+     "Rümeysa Öztürk (Mimar)",
+     "Huriye Simten Sütünç (Peyzaj Mimarı)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Eşdeğer Mansiyon",
+    "sira_no": 17,
+    "rumuz": "349401",
+    "muellifler": [
+     "Deniz Aslan (Mimar, Peyzaj Tasarımcısı, Ekip Temsilcisi)",
+     "Burak Can (Mimar)",
+     "Furkan Özşafak (Şehir Plancısı)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Şeyma Sevde Selçuk"
+    ]
+   }
+  ],
+  "kaynak": {
+   "ilan_metni": "1eFF3lzeqze_T91bV5OHf4F4mANGjuQVX",
+   "sartname": "1eJHtD7AVL4jYKylWG1OYyYhR5J_RYGvQ",
+   "tutanak": "1H3O_tIPr77Ohu8sbFhi7ygpu78cwfP_N"
+  },
+  "notlar": "Danışman jüri Meriç Albay ve asli jüri Nüket Sivri'nin bazı ödüllere karşı oy gerekçeleri tutanakta. 3_rapor içindeki dosya alan özet raporu (şartname eki).",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/10ALK2OkLH0vszOZA4jLcjcuyyIY91ZQE",
+   "sartname": "https://drive.google.com/drive/folders/1El_SwPU76J4VflsOnawbavXV861Ak1gK",
+   "soru_yanit": "https://drive.google.com/drive/folders/1XzpKXCD4CBA7dvqPWIyKFlXlKlvvCrtG",
+   "rapor": "https://drive.google.com/drive/folders/1u_qSsVT742bOvyU1ll7ie-bXIcJwvN7s",
+   "tutanak": "https://drive.google.com/drive/folders/1H17WTdXAHkJ5osTcdAMWpFQPh0ASq0ev"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "kucukcekmece_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1WZM71A4e0Paf3SCSHG996KG-QIP4JM9J/view",
+    "gomme": "https://drive.google.com/file/d/1WZM71A4e0Paf3SCSHG996KG-QIP4JM9J/preview"
+   },
+   {
+    "kategori": "1_sartname",
+    "ad": "ilan_metni.pdf",
+    "goruntule": "https://drive.google.com/file/d/1uf4UofIaa_sbevTmi4Ay6zSycdgiqn7O/view",
+    "gomme": "https://drive.google.com/file/d/1uf4UofIaa_sbevTmi4Ay6zSycdgiqn7O/preview"
+   },
+   {
+    "kategori": "1_sartname",
+    "ad": "2_1_4_yarisma_alanina_iliskin_ozet_rapor.pdf",
+    "goruntule": "https://drive.google.com/file/d/1Jgh1jQ5dyNUMJNUint_kVu-0odEOondn/view",
+    "gomme": "https://drive.google.com/file/d/1Jgh1jQ5dyNUMJNUint_kVu-0odEOondn/preview"
+   },
+   {
+    "kategori": "2_soru_yanit",
+    "ad": "kucukcekmece_soru_yanit-1.pdf",
+    "goruntule": "https://drive.google.com/file/d/1VmmZnJ7eM_8ZTc0QNTcWWaft6M8OTBjy/view",
+    "gomme": "https://drive.google.com/file/d/1VmmZnJ7eM_8ZTc0QNTcWWaft6M8OTBjy/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "kucukcekmece_tum_tutanaklar.pdf",
+    "goruntule": "https://drive.google.com/file/d/1TIheHd6FUZoferHJncxKyfJgen5PTYZf/view",
+    "gomme": "https://drive.google.com/file/d/1TIheHd6FUZoferHJncxKyfJgen5PTYZf/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2022007",
+  "klasor": "2022007_akm_heykel",
+  "klasor_id": "1h3fJRDNQn6BlqfQOMCgZ0SGIgwcl11Oi",
+  "ad": "İstanbul Atatürk Kültür Merkezi Heykel Yarışması",
+  "idare": "Kültür ve Turizm Bakanlığı, İstanbul AKM Döner Sermaye İşletme Müdürlüğü",
+  "tur": "Serbest, ulusal, tek kademeli güzel sanat eseri yarışması",
+  "yer": "İstanbul, AKM ile Mete Caddesi kesişimi (Taksim)",
+  "takvim": {
+   "basvuru_baslangic": "2022-04-25",
+   "soru_son": "2022-05-25",
+   "cevap_ilan": "2022-05-29",
+   "teslim": "2022-07-25 17:00",
+   "juri": "2022-07-28",
+   "kolokyum_odul": "2022-08-15"
+  },
+  "juri": {
+   "danisman": [
+    "Alper Özkan (Güzel Sanatlar Genel Müdür Yrd.)",
+    "Süleyman Saim Tekcan (Sanatçı)"
+   ],
+   "asli": [
+    "Hüsamettin Koçan (Sanatçı-Akademisyen, Jüri Başkanı)",
+    "Celaleddin Çelik (Mimar-Sanatçı)",
+    "Günseli Kato (Sanatçı)",
+    "Murat Tabanlıoğlu (Mimar)",
+    "Osman Dinç (Heykeltıraş)",
+    "Seçkin Pirim (Heykeltıraş)",
+    "Şakir Gökçebağ (Sanatçı)"
+   ],
+   "yedek": [
+    "İsmail Eğler (Sanatçı)",
+    "Mehmet Ali Uysal (Sanatçı)",
+    "Rıfat Şahiner (Sanatçı-Akademisyen)",
+    "Tansel Türkdoğan (Sanatçı-Akademisyen)"
+   ],
+   "raportor": [
+    "Başar Çavuşoğlu (Kültür ve Turizm Uzmanı)",
+    "Elanur Evci Ercan (Arkeolog)",
+    "Elif Bozkurt (Tasarım ve Sanat Danışmanı)"
+   ],
+   "raportor_yardimcisi": []
+  },
+  "oduller": {
+   "1": "150.000 TL",
+   "2": "100.000 TL",
+   "3": "50.000 TL",
+   "mansiyon": "3 x 20.000 TL",
+   "satin_alma": "Toplam 120.000 TL"
+  },
+  "katilim": "Şartname bedeli 100 TL; 18 yaş üstü TC vatandaşları",
+  "kazananlar": null,
+  "kazananlar_notu": "Arşivde sonuç belgesi yok — eklenmesi gerekiyor.",
+  "kaynak": {
+   "resmi_gazete_ilani": "1h4A4IzdBUDTiLRlI153C31H31KLKe6xe",
+   "basvuru_sartname": "1h8UwHOSLV5iCmiSorRkCI9FjpxqeDF-A"
+  },
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1rFp5wgpXFreKYxWBz3wgIRquEPBoPYh4",
+   "sartname": "https://drive.google.com/drive/folders/15iUIgMkVjcZfB2ynjGZXbnzfX6DFqzlr",
+   "soru_yanit": "https://drive.google.com/drive/folders/1ci-LAYKGB8vqDc7yxwoE0fgXw06PTeNZ",
+   "rapor": "https://drive.google.com/drive/folders/1xm0f4NCWhGlMQQVy9cJRYPOXML75BJVQ",
+   "tutanak": "https://drive.google.com/drive/folders/12paA891LQKcgNLXnuhZQlkO8G4k6XSxy"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "resmi_gazete.pdf",
+    "goruntule": "https://drive.google.com/file/d/1619Jiwd-hDFb4EV81n7ljYJftVYfB9gD/view",
+    "gomme": "https://drive.google.com/file/d/1619Jiwd-hDFb4EV81n7ljYJftVYfB9gD/preview"
+   },
+   {
+    "kategori": "1_sartname",
+    "ad": "heykel-yarismasi-basvuru.pdf",
+    "goruntule": "https://drive.google.com/file/d/1LGlaJpwvmLtaEdDUpyiH6dwiISnphx3T/view",
+    "gomme": "https://drive.google.com/file/d/1LGlaJpwvmLtaEdDUpyiH6dwiISnphx3T/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2022006",
+  "klasor": "2022006_edirne_100",
+  "klasor_id": "1eVjdkhIfIf0S_CoD6cr7Bu_nHMDjBkZP",
+  "ad": "25 Kasım 1922-2022 Edirne'nin Kurtuluşunun 100. Yılı Anıtı Fikir Projesi Yarışması",
+  "idare": "Edirne Belediye Başkanlığı (İmar ve Şehircilik Müdürlüğü)",
+  "tur": "Serbest, ulusal, tek kademeli fikir yarışması (ekipte heykeltıraş, mimar, peyzaj mimarı, şehir plancısı zorunlu)",
+  "yer": "Edirne",
+  "takvim": {
+   "ilan": "2022-04-15",
+   "soru_son": "2022-05-06 17:00",
+   "cevap_ilan": "2022-05-20",
+   "ilk_teslim": "2022-05-23",
+   "teslim": "2022-06-17 17:00",
+   "kargo_son": "2022-06-20 17:00",
+   "juri": "2022-06-22/24",
+   "kolokyum_odul": "2022-06-27 (iptal edildi)"
+  },
+  "juri": {
+   "danisman": [
+    "İbrahim Ay (Edirne Eski Belediye Başkanı)",
+    "Ender Bilar (Yazar)",
+    "Yrd. Doç. Dr. Mehtap Cömert (Ressam, Edirnekâri Sanatçısı)",
+    "Selçuk Çakır (Belediye Başkan Yrd.)",
+    "Attila Ergin (Mimar, MO Edirne)",
+    "Güngör Mazlum (Yazar, Edirne Eski Belediye Başkanı)",
+    "Serap Yüksel (Mimar)"
+   ],
+   "asli": [
+    "Prof. Dr. Osman İnci (Tıp, Trakya Üni. Eski Rektörü, Jüri Başkanı)",
+    "Yrd. Doç. Dr. Aydın Aşkan (Heykeltıraş)",
+    "Prof. Dr. Emre Aysu (Şehir ve Bölge Planlama)",
+    "Doç. Dr. Rukiye Duygu Çay (Peyzaj Mimarı)",
+    "Doç. Dr. Hatice Kıran Çakır (Mimar)",
+    "Prof. Dr. Ahmet Yaraş (Arkeolog)",
+    "Prof. Dr. Gülgün Yılmaz (Sanat Tarihçi)"
+   ],
+   "yedek": [
+    "Dinçer Asar (Şehir Plancısı)",
+    "Cenk Ergüden (Mimar, MO Edirne Temsilciliği Başkanı)",
+    "Dr. Öğr. Üyesi Can Özal (Heykeltıraş)"
+   ],
+   "raportor": [],
+   "raportor_yardimcisi": []
+  },
+  "oduller": {
+   "1": "60.000 TL",
+   "2": "40.000 TL",
+   "3": "20.000 TL",
+   "mansiyon": "3 x 10.000 TL",
+   "satin_alma": "Toplam 50.000 TL"
+  },
+  "kazananlar": [],
+  "kazananlar_notu": "Ödül verilmedi: jüri 6 rumuzlu projeye birincilik, 2 rumuzlu projeye mansiyon kararı verdi; ancak kimlik zarfları şartname 5(h) koşulunu sağlamadığından ödüller verilemedi, tören iptal edildi (sonuç ilanı).",
+  "kaynak": {
+   "sartname": "1ecEs07B8WlxVWiLI63jwkGM0d9exJIG4",
+   "sonuc_ilani": "1wuNLjOxEajdkYfTlIS8RGk2v1oElUxtC"
+  },
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1Ook9lr2y2iGfTYlixpehxILiZERb11MY",
+   "sartname": "https://drive.google.com/drive/folders/1WIV100WuoLfYFcN8cbDGPWkLNeFb6jav",
+   "soru_yanit": "https://drive.google.com/drive/folders/1diVzO5MVGYv5yAbooEEZcDidU_L3cXUV",
+   "rapor": "https://drive.google.com/drive/folders/1LhnfDeuKAlyCa104abCFc1uoC7Bf9Snm",
+   "tutanak": "https://drive.google.com/drive/folders/1r22YwjT09SozBCmQBP6XiYkBTHa8ezaN"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1PuotuoSQ7qQGbFUhIC5krEhM4SARvhIO/view",
+    "gomme": "https://drive.google.com/file/d/1PuotuoSQ7qQGbFUhIC5krEhM4SARvhIO/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "sonuc_ilani.pdf",
+    "goruntule": "https://drive.google.com/file/d/1ls9lSG8ybuyWsl3eAMqEI_YFcAdUFwCC/view",
+    "gomme": "https://drive.google.com/file/d/1ls9lSG8ybuyWsl3eAMqEI_YFcAdUFwCC/preview"
+   }
+  ]
+ },
+ {
   "kod": "2022005",
   "klasor": "2022005_yesil_alanlarda_sanat_yapitlari",
   "klasor_id": "1Zg4FlGpkt6KTpbFttAk0lEgQE74JpJvV",
