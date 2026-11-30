@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **108** · Sonucu arşivde olan: **35**
+Toplam işlenen yarışma: **131** · Sonucu arşivde olan: **36**
 
 
 ## 2026
@@ -1448,3 +1448,202 @@ Toplam işlenen yarışma: **108** · Sonucu arşivde olan: **35**
 - **Ödüller:** 
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+
+## 2015
+
+### 2015023 — Alman Lisesi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015022 — Börklüce yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015021 — İpekyolu Belediye Merkezi Mimari Proje Yarışması
+- **İdare:** İpekyolu Belediyesi (Van)  
+- **Tür:** Mimari proje yarışması
+- **Takvim:** kimlik_tespit: 2016-02-08
+- **Ödüller:** 
+- **Asli jüri:** Özcan Uygur, Devrim Çimen, Derya Ekim Öztepe, Yeşim Hatırlı, Erdal Balsak
+- **Kazananlar:**
+  - 1. Ödül (28046): Cenk Çeşmeli, Tolga Çeşmeli, Yıldıray Özmen, Naz Damaklı, Gizem Güner
+  - 2. Ödül (79757): Can Tamirci, Hüseyin Komşuoğlu, Sezin Taner, Melih Vahidymarian, Kadir Uyanık
+  - 3. Ödül (58417): Barış Demir, Sıddık Güvendi, Burak Pelenk, Eda Ekim, Murat Akyüz, Mehmet Alp Olcaytu, Burhanettin Kerem Olcaytu
+  - 1. Mansiyon (13675): Eren Başak, Meral Özdengiz Başak, Deniz Dilan Kara, Tamer Fenercioğlu, Hakan Yazman, Kemal Ovacık, Deniz Çelikli
+  - 2. Mansiyon (92375): Gürkan Okta, Birge Yıldırım Okta, Zeynep Ataş, Osman Sümer, Hakan Çatalkaya, Meltem Erdem Kaya, Volkan Okta, Altuğ Tosun
+  - 3. Mansiyon (83415): Oknur Çalışkan, Eşref Akbal, Hakan Yücel, Hayri Aydın, Mehmet Zeyat Hattapoğlu
+  - 4. Mansiyon (30197): Kerem Çınar, G. Rabia Evkaya, Güven Özer, Ahmet Akçakaya, Ramazan Zeytün, Evrim Karaman
+  - 5. Mansiyon (93508): Ali Şimşek, Aytaç Dönmez, Engin Aktaş, Cevdet Doğan, Erkan Tetikoğulları, Mustafa Aydın
+  - Satın Alma (35891): Didem Yavuz Velipaşaoğlu, Mert Velipaşaoğlu, Tuberk Altundaş, Emel Şanoğlu, Özgür Tuncer, Taylan Akın, Recep Paşa
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Ue-ITeLQF6VBoa8Dum1nXwf8TuGEB2k3
+- _Not: Yarışma 2015'te açıldı, sonuç Şubat 2016. Şartname bu yarışma klasöründe aranmadı; ödül tutarları okunmadı._
+
+### 2015020 — Pamukkale Üniversitesi Mimarlık Fakültesi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli. Tutanak (1.7MB) okunmadı — sonuç içerebilir._
+
+### 2015019 — Muratpaşa Opera yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015018 — Sahra okulları yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015017 — Lüleburgaz Belediyesi Lüleburgaz Yıldızları Sanat Akademisi Mimari Proje Yarışması
+- **İdare:** Lüleburgaz Belediyesi  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli. Ad v3 sitesinden. Tutanak 2 (15.12.2015) OCR'ı bozuk; ödül/mansiyon/satın alma sıra no'ları (6, 11, 13 vb.) okunamadı._
+
+### 2015016 — TESKİ yarışması
+- **İdare:** TESKİ (Tekirdağ Su ve Kanalizasyon İdaresi)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli. Tutanak/rapor okunmadı._
+
+### 2015015 — Bodrum TO (Ticaret Odası?) yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli. 4_tutanak'ta yalnız subasman kotu tutanağı._
+
+### 2015014 — Elazığ yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015013 — Küçükarmutlu yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015012 — Beylikdüzü Cemevi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli. 4_tutanak'ta yalnız katılım tutanakları._
+
+### 2015011 — Beylikdüzü köprü yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015010 — Kepez odak yapı yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015009 — Bornova Belediye Hizmet Binası yarışması
+- **İdare:** Bornova Belediyesi  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015008 — Gülsuyu Cemevi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015007 — İzmir Konak yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015006 — Lüleburgaz Kadın Akademisi yarışması
+- **İdare:** Lüleburgaz Belediyesi  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli. 4_tutanak'ta tutanak (629KB) okunmadı._
+
+### 2015005 — Gaziemir, Aktepe ve Emrez Mahalleleri Kentsel Dönüşüm Alanı Kentsel Tasarım ve Mimari Fikir Projesi Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — 2. aşama jüri raporuna göre ödül grubu: 24, 12, 30, 4, 5; mansiyon grubu: 27, 15, 20, 29, 21 (sıra no). Kimlik tutanağı yok — müellifler ve kesin dereceler eksik.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Ue-ITeLQF6VBoa8Dum1nXwf8TuGEB2k3
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli. İki aşamalı; 2. aşamaya 10 proje kaldı (22.08.2015)._
+
+### 2015004 — Söke kentsel tasarım yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2015003 — Büyükada Çarşı Camii yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli. 4_tutanak'ta tutanak (276KB) okunmadı — sonuç içerebilir._
+
+### 2015002 — ÇSAM yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli. 'csam' kısaltması çözülmeli (Çağdaş Sanatlar Merkezi?)._
+
+### 2015001 — Tekirdağ yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı/okunmadı; ad klasör adından, şartnameden teyit edilmeli._
