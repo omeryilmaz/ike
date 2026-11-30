@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **164** · Sonucu arşivde olan: **38**
+Toplam işlenen yarışma: **172** · Sonucu arşivde olan: **39**
 
 
 ## 2026
@@ -1935,6 +1935,14 @@ Toplam işlenen yarışma: **164** · Sonucu arşivde olan: **38**
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Çamlıca Camii yarışması olabilir — kontrol edilmeli._
 
+### 2012006 — Halide Edip Külliyesi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Klasör 2011 yıl klasöründe ama kodu 2012006; 2011014 ile aynı yarışma olabilir._
+
 ### 2012003 — Uşak İsmetpaşa yarışması
 - **İdare:** None  
 - **Tür:** None
@@ -1942,3 +1950,67 @@ Toplam işlenen yarışma: **164** · Sonucu arşivde olan: **38**
 - **Ödüller:** 
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+
+## 2011
+
+### 2011022 — Abdullah Gül Üniversitesi kampüs yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2011014 — Halide Edip Kültür Merkezi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2011009 — Antalya Kepez yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2011002 — Manisa Belediyesi hizmet binası yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. 2018 klasöründe '1- MANISA RAPOR 08_07_2015.doc' (81MB) var; ilişkisi kontrol edilmeli._
+
+### 2011001 — Troya yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+
+## 2010
+
+### 2010010 — Dışişleri Bakanlığı Yerleşkesi Mimari Proje Yarışması
+- **İdare:** T.C. Dışişleri Bakanlığı  
+- **Tür:** Mimari proje yarışması (iki kademeli)
+- **Takvim:** juri_tutanaklari: 2011-07
+- **Ödüller:** 
+- **Asli jüri:** Umut İnan, Cem Açıkkol, F. Onur Bezirci, Bülend Ceylan, Haldun Erdoğan, Abdi Güzer, Atila Erenler
+- **Kazananlar:**
+  - 1. Ödül (42348): Süleyman Bayrak, Ahmet Yertutan
+- _Not: Jüri başkanı Umut İnan. Tutanaklar Temmuz 2011 tarihli tarama jpg._
+
+### 2010002 — Murat Gündüz 2 Temmuz Canlar Anıtpark Ulusal Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Ad v3 sitesinden._

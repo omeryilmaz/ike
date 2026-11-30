@@ -14605,6 +14605,24 @@
   "belgeler": []
  },
  {
+  "kod": "2012006",
+  "klasor": "2012006_halide_edip_kulliyesi",
+  "klasor_id": "0B3fZgOL--WoEc09peEhvcTdudDQ",
+  "ad": "Halide Edip Külliyesi yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": null,
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Klasör 2011 yıl klasöründe ama kodu 2012006; 2011014 ile aynı yarışma olabilir.",
+  "belgeler": []
+ },
+ {
   "kod": "2012003",
   "klasor": "2012003_usak_ismetpasa",
   "klasor_id": "0B3fZgOL--WoEV04tM2x5WVQxdW8",
@@ -14620,6 +14638,178 @@
   "kazananlar_notu": null,
   "kaynak": {},
   "notlar": "Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2011022",
+  "klasor": "2011022_agu_abdullah_gul_kampus",
+  "klasor_id": "0B3fZgOL--WoEVDBEbUNERjQtZkE",
+  "ad": "Abdullah Gül Üniversitesi kampüs yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Kayseri",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2011014",
+  "klasor": "2011014_halide_edip_kultur_merkezi",
+  "klasor_id": "0B3fZgOL--WoERVgwT2F6UmIzeTQ",
+  "ad": "Halide Edip Kültür Merkezi yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": null,
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2011009",
+  "klasor": "2011009_antalya_kepez",
+  "klasor_id": "0B3fZgOL--WoEZ1ZmT2gwMjdMVUU",
+  "ad": "Antalya Kepez yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Antalya, Kepez",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2011002",
+  "klasor": "2011002_manisa_belediye_hizmet",
+  "klasor_id": "0B3fZgOL--WoETnB5VlRPWFdZRzQ",
+  "ad": "Manisa Belediyesi hizmet binası yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Manisa",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. 2018 klasöründe '1- MANISA RAPOR 08_07_2015.doc' (81MB) var; ilişkisi kontrol edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2011001",
+  "klasor": "2011001_troya",
+  "klasor_id": "1uWnF8oLhT3LAErDofgCjOyDVJoWyfZ_V",
+  "ad": "Troya yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Çanakkale, Troya",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
+  "belgeler": []
+ },
+ {
+  "kod": "2010010",
+  "klasor": "2010010_disisleri_yerleskesi",
+  "klasor_id": "0B3fZgOL--WoEcno0cmdRUm9DWEE",
+  "ad": "Dışişleri Bakanlığı Yerleşkesi Mimari Proje Yarışması",
+  "idare": "T.C. Dışişleri Bakanlığı",
+  "tur": "Mimari proje yarışması (iki kademeli)",
+  "yer": "Ankara",
+  "takvim": {
+   "juri_tutanaklari": "2011-07"
+  },
+  "juri": {
+   "danisman": [
+    "A. Naci Koru",
+    "İsmail Hakkı Musa",
+    "Burçak Gürsoy",
+    "Şibe Ertürk",
+    "Mücahit Demirtaş",
+    "Hüseyin Çelik",
+    "Dağıstan Seçen",
+    "N. Kemal Gürsoy"
+   ],
+   "asli": [
+    "Umut İnan",
+    "Cem Açıkkol",
+    "F. Onur Bezirci",
+    "Bülend Ceylan",
+    "Haldun Erdoğan",
+    "Abdi Güzer",
+    "Atila Erenler"
+   ],
+   "yedek": [
+    "Ayşe Aktürk Basık",
+    "Kemal Çayırlı",
+    "Serpil Muallaoğlu",
+    "Perin Özen Öztürker"
+   ],
+   "raportor": [],
+   "raportor_yardimcisi": []
+  },
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": "6",
+    "rumuz": "42348",
+    "muellifler": [
+     "Süleyman Bayrak",
+     "Ahmet Yertutan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Yalnız 1. Ödül Tutanak V'ten (iş deneyimi belgeleri yeterli görüldü). Diğer ödül/mansiyonlar Tutanak III sayfalarında (03, 03a–03d jpg) olabilir — okunmadı. Tutanak IV: birinci kademe 'açılabilir' kimlik zarfları (7, 9, 16, 18, 19, 29, 32, 33 …).",
+  "kaynak": {
+   "tutanak_5_jpg": "0B3fZgOL--WoEX29SUk5OalFqUVU",
+   "tutanak_4_jpg": "0B3fZgOL--WoEMHNvREY4SHZyTzg",
+   "tutanak_3_jpg": "0B3fZgOL--WoEdVA0REZwajU4YXc"
+  },
+  "notlar": "Jüri başkanı Umut İnan. Tutanaklar Temmuz 2011 tarihli tarama jpg.",
+  "belgeler": []
+ },
+ {
+  "kod": "2010002",
+  "klasor": "2010002_murat_gunduz_anitpark",
+  "klasor_id": "0B3fZgOL--WoEbXRUcXo5MUFaaVU",
+  "ad": "Murat Gündüz 2 Temmuz Canlar Anıtpark Ulusal Mimari Proje Yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": null,
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": null,
+  "kaynak": {},
+  "notlar": "Kısa kayıt: arşivde kimlik/sonuç tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Ad v3 sitesinden.",
   "belgeler": []
  }
 ]

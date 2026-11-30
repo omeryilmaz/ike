@@ -51,6 +51,8 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2014: 15 klasör (002, 006, 008, 012, 013 yok). Sonuçlu: 015 Düzce Üniversitesi Konuralp Yerleşkesi (8 kazanan, sonuç Şubat 2015). Diğer 14'ü kısa kayıt; yarışma adları klasör adından. Klasörlerde başvuru 'kimlik dosyaları' var (ön seçimli yarışmalar olabilir — örn. GTMP/Gelibolu, Gökçeada).
 - 2013: 15 klasör. Sonuçlu: 003 Avanos köprü (5 ödül + 5 teşvik, yalnız ad listesi xls). 009 Kurbağalıdere: ödül grubu sıra no 30/33/34/41/48, kimlik tutanağı yok. Okunmamış: avanos_odul_grubu_raporlari.doc, 2013 klasörlerindeki 'tutanak.doc', '20130910tutanak.doc', '20130320_sogutlucesme_tutanak.doc' (hangi yarışmaya ait olduğu belirlenmedi).
 - 2012: yalnız 4 klasör (003 Uşak İsmetpaşa, 008 İstanbul cami, 015 Adana BTÜ, 016 Rauf Denktaş — sitede 2012011). Hiçbirinde sonuç belgesi bulunamadı; paylaşım klasörü açılmadı.
+- 2011: 6 klasör (001 Troya, 002 Manisa Belediye, 009 Antalya Kepez, 014 Halide Edip Kültür Merkezi, 022 AGÜ, ayrıca kodu 2012006 olan Halide Edip Külliyesi). Sonuç belgesi yok.
+- 2010: 2 klasör. 010 Dışişleri Bakanlığı Yerleşkesi: yalnız 1. Ödül (6 / 42348, Süleyman Bayrak – Ahmet Yertutan) Tutanak V'ten; diğer dereceler taranmış Tutanak III jpg'lerinde (okunmadı). 002 Murat Gündüz Anıtpark kısa kayıt.
 - 2015–2010 arasında 'kimlik' başlıklı dosyalar başlık aramasıyla bulundu; bu yöntemle taranmış (jpg) veya farklı adlı sonuç belgeleri kaçmış olabilir.
 
 ## Yöntem notları

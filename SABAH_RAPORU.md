@@ -7,7 +7,8 @@
 - Site için dışa aktarma: `data/yarismalar.json` (görüntüleme + gömme linkleri), `data/kazananlar.csv`, `data/juri.csv`, `OZET.md`. Yeniden üretmek: `python3 scripts/export.py`.
 
 ## Henüz yapılmayanlar
-- **2019 ve öncesi** (2010–2019, 2000–2009, 1990'lar, 1980'ler, 1970'ler) işlenmedi.
+- **2019 → 2010** arası işlendi (Drive __arsiv/2010_2019): **112 yarışma** kaydı, **11'ünde** kazanan listesi var; geri kalanı kısa kayıt (çoğunun adı klasör adından). Ayrıntı: NOTLAR.md '2010–2019 arşivi'.
+- **2009 ve öncesi** (2000–2009, 1990'lar, 1980'ler, 1970'ler) işlenmedi.
 - 2020'den 7 yarışma kısa kayıt: 001, 002, 006, 008, 013, 016, 018; 017 Aydınlatma'nın yalnız ön seçimi var.
 - 2021'den 7 yarışma **kısa kayıt** (ad + şartname kopyası; takvim/jüri/ödül okunmadı): 001, 005, 010, 013, 014, 015, 017.
 - 2022003 İzmir Ekonomi şartnamesi görüntü tabanlı → OCR gerekli.
