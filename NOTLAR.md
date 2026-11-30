@@ -26,6 +26,7 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2009→2000: 35 yarışma (8 sonuçlu). Ayrıntı: "2000–2009 arşivi" bölümü.
 - 1999→1990: 70 yarışma (24 sonuçlu). Ayrıntı: "1990–1999 arşivi".
 - 1989→1980: 68 yarışma (23 sonuçlu; 21'inde ad var). Ayrıntı: "1980–1989 arşivi".
+- 1979→1970: 6 yarışma (4 sonuçlu). Ayrıntı: "1970–1979 arşivi".
 
 ## Arşivde tespit edilen sorunlar
 - Kullanıcının yerinde açtığı 1_/3_/4_ klasörlerindeki bazı dosyalar yanlış sınıflanmış (zemin etüdü "rapor", yol kotu tutanağı "tutanak" sayılmış). Paylaşım ağacında içeriğe göre düzeltildi.
@@ -100,3 +101,9 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 1986008'in 1. Mansiyon adları (M. Mürşit Günday, M. Fatih Özgöz) 1987004 tutanağındaki aynı ekipten düzeltildi.
 - Okunmayan jüri raporları (ad içermiyor olabilir): 1984002 (okundu, sonuç yok), 1984009, 1985014, 1985022, 1985024, 1987003, 1987004 raporu.
 - Paylaşım klasörleri 1980'ler için açılmadı; şartnameler okunmadı.
+
+## 1970–1979 arşivi (Drive __arsiv/1970_1979)
+- Yalnız 5 yıl klasörü (1973, 1976, 1977, 1978, 1979) ve 6 yarışma: 1973008 Gaziantep Kent Bütünü İmar Planı, 1976001 TBMM Anıtlar Dizisi, 1977002 İzmit Kıyı Kesimi, 1978003 Bayındırlık Bakanlığı Genel Müdürlükleri, 1978007 TBMM Atatürk Anıtı, 1979004 Cumhuriyet Senatosu Binası.
+- Sonuçlu: 1973008 (5 ödül + 3 mansiyon + 6 satın alma, adlar tam — jüri raporu metin katmanlı), 1977002 (derece–sıra–rumuz kesin; 1.-3. Ödül adları OCR'da yok), 1978003 (yalnız derece–sıra no), 1978007 (yalnız 1. aşama: 10 eşdeğer yapıt; ad–sıra eşlemesi tahmini; 2. aşama sonucu yok).
+- 1976001: `Bildiriler_ve_tutanaklar.pdf` yalnız görüntü → OCR gerekli. 1979004: sonuç belgesi yok (şartname, ihtiyaç programı, soru-cevap var).
+- Klasörlerde çok sayıda taranmış JPG sayfa var (şartname/jüri raporu sayfaları); okunmadı.

@@ -25392,17 +25392,133 @@
   "kod": "1977002",
   "klasor": "1977002_izmit_kiyi_kesimi_kultur_fuar_rekreasyon",
   "klasor_id": "1PysaZuF2PdsjU8iB1PVpK_WhQb4AElFZ",
-  "ad": "İzmit Kıyı Kesimi Kültür, Fuar ve Rekreasyon Alanı Yarışması",
-  "idare": null,
+  "ad": "İzmit Kıyı Kesimi Planlama Yarışması",
+  "idare": "İzmit Belediyesi",
   "tur": null,
   "yer": "İzmit",
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "juri": "1977-06-21/27"
+  },
+  "juri": {
+   "baskan": "Ahmet Uzel",
+   "asli": [
+    "Orol Ataman",
+    "Mehmet Çubuk",
+    "İlhan Gülgeç",
+    "Baran İdil"
+   ],
+   "danisman": [
+    "Erol Köse (Belediye Başkanı)",
+    "Prof. Dr. Günel Akdoğan"
+   ],
+   "raportor": [
+    "Güner Gezim",
+    "Güntürkün Bükülmez"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
+  "katilim": 25,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 21,
+    "rumuz": "33233",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 7,
+    "rumuz": "31490",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 8,
+    "rumuz": "64247",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "4. Ödül",
+    "sira_no": 6,
+    "rumuz": "52759",
+    "muellifler": [
+     "Yıldırım Parlar",
+     "Orhan Ungalp (?)",
+     "Ergun Subaşı"
+    ],
+    "danismanlar": [
+     "Ayşen Moden (?)"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "5. Ödül",
+    "sira_no": 20,
+    "rumuz": "11456",
+    "muellifler": [
+     "Bilen Tokman (?)",
+     "Yıldız Arıbaş",
+     "Fehmi Bilge (?)",
+     "Melek Saraçer",
+     "Mustafa Saraçer"
+    ],
+    "danismanlar": [
+     "Seda Savcı",
+     "Belma Bilge"
+    ],
+    "yardimcilar": [
+     "Mustafa İyidoğan",
+     "Serap Orgun",
+     "Aysun Arıbaş",
+     "Semra Ünal"
+    ]
+   },
+   {
+    "derece": "Mansiyon",
+    "sira_no": 14,
+    "rumuz": "20178",
+    "muellifler": [
+     "Cafer Bozkurt",
+     "H. Haydar Karabey (?)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Mansiyon",
+    "sira_no": 3,
+    "rumuz": "17069",
+    "muellifler": [
+     "M. Aslan Karaali",
+     "İhsan Yurdaöver",
+     "Necmettin Kasımoğlu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Mansiyon",
+    "sira_no": 1,
+    "rumuz": "11111",
+    "muellifler": [
+     "İrem Acaroğlu",
+     "Suavi Akansel",
+     "Ercan Acaroğlu (?)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Jüri raporu + Tutanak I-II (OCR, juri_degerlendirme_raporu.pdf). Derece–sıra–rumuz kesin. 1.-3. Ödül kimlik sayfaları OCR metninde yok; 4.-5. Ödül ve mansiyon adları bozuk OCR'dan (sütun kayması), kısmen tahmini. Mansiyonlar sırasız. Satın alma: 2 (56977), 4 (00041: Ziyaeddin Bilgin? / Orcan Gündüz? ), 22 (13677: Harun Özer, Özdemir Erverdi, Enise Özdönmez vd.).",
+  "kaynak": {
+   "juri_raporu": "juri_degerlendirme_raporu.pdf (1Exexohs-Dl9eKCagffDz0V79bRx8hF2J)"
+  },
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
  },
@@ -25419,7 +25535,7 @@
   "oduller": {},
   "katilim": null,
   "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
+  "kazananlar_notu": "Bildiriler_ve_tutanaklar.pdf (1GVDmvc7PigCk17WuevlCm6Lyr99TdM8a, 79 sayfa) yalnız görüntü; metin yok — OCR gerekli. Sonuç bu dosyada olabilir.",
   "kaynak": {},
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []

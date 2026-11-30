@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **94**
+Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 
 
 ## 2026
@@ -4027,3 +4027,103 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **94**
 - **Ödüller:** 
 - **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1979
+
+### 1979004 — TBMM Binalarına Ek Cumhuriyet Senatosu Binası Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1978
+
+### 1978007 — Türkiye Büyük Millet Meclisi Atatürk Anıtı Yarışması
+- **İdare:** None  
+- **Tür:** İki aşamalı
+- **Takvim:** juri_1_asama: 1979-03-08/09; kolokyum: 1979-03-21; sonuc_2_asama: 1979-06 (öngörülen)
+- **Ödüller:** 
+- **Asli jüri:** Turan Erol (ressam), Muzaffer Ertoran (heykelci; yedekten), İsmail Tunalı (sanat eleştirmeni), Zühtü Müridoğlu (heykelci), Süha Özkan (mimar; yedekten, Vedat Dalokay yerine)
+- **Kazananlar:**
+  - 2. aşamaya kalan (13920): Hüseyin Gezer (heykeltıraş), İmran Gezer (mimar)
+  - 2. aşamaya kalan (12312): Orhan Aydınoğlu, Murat Eriç, Ümit Sirel, Saim Bugay (heykeltıraş)
+  - 2. aşamaya kalan (91151): İmran Gezer, Hüseyin Gezer
+  - 2. aşamaya kalan (31416): Hüseyin Anka Özkan (heykeltıraş), Aydın Burçecene (dekoratör), Ömer Derin (mimar)
+  - 2. aşamaya kalan (25128): Mine Sunar (heykelci), Naim Bekitoğlu
+  - 2. aşamaya kalan (53941): Haluk Tezonar (heykeltıraş), Necdet Ertuğan
+  - 2. aşamaya kalan (61217): M. Şadi Çalık (heykeltıraş)
+  - 2. aşamaya kalan (13349): Mehmet Aksoy (heykeltıraş), Canan Erselçuk
+  - 2. aşamaya kalan (53820): Ali Teoman Germaner (heykeltıraş), Yalçın Gültekin
+  - 2. aşamaya kalan (81822): Tamer Başoğlu (heykeltıraş)
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1978003 — Bayındırlık Bakanlığı Genel Müdürlükleri Binaları Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:**
+  - 1. Ödül (None): 
+  - 2. Ödül (None): 
+  - 3. Ödül (None): 
+  - 1. Mansiyon (None): 
+  - 2. Mansiyon (None): 
+  - 3. Mansiyon (None): 
+  - 4. Mansiyon (None): 
+  - 5. Mansiyon (None): 
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1977
+
+### 1977002 — İzmit Kıyı Kesimi Planlama Yarışması
+- **İdare:** İzmit Belediyesi  
+- **Tür:** None
+- **Takvim:** juri: 1977-06-21/27
+- **Ödüller:** 
+- **Asli jüri:** Orol Ataman, Mehmet Çubuk, İlhan Gülgeç, Baran İdil
+- **Kazananlar:**
+  - 1. Ödül (33233): 
+  - 2. Ödül (31490): 
+  - 3. Ödül (64247): 
+  - 4. Ödül (52759): Yıldırım Parlar, Orhan Ungalp (?), Ergun Subaşı
+  - 5. Ödül (11456): Bilen Tokman (?), Yıldız Arıbaş, Fehmi Bilge (?), Melek Saraçer, Mustafa Saraçer
+  - Mansiyon (20178): Cafer Bozkurt, H. Haydar Karabey (?)
+  - Mansiyon (17069): M. Aslan Karaali, İhsan Yurdaöver, Necmettin Kasımoğlu
+  - Mansiyon (11111): İrem Acaroğlu, Suavi Akansel, Ercan Acaroğlu (?)
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1976
+
+### 1976001 — TBMM Anıtlar Dizisi Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Bildiriler_ve_tutanaklar.pdf (1GVDmvc7PigCk17WuevlCm6Lyr99TdM8a, 79 sayfa) yalnız görüntü; metin yok — OCR gerekli. Sonuç bu dosyada olabilir.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1973
+
+### 1973008 — Gaziantep Kent Bütünü İmar Planı Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** juri: 1973-06-04/11
+- **Ödüller:** 
+- **Asli jüri:** Dr. İrem Acaroğlu (?), Polat Sökmen (yedekten; Güven Bilsel yerine)
+- **Kazananlar:**
+  - 1. Ödül (51272): Zühtü Can, Yalçın Alaybeyoğlu, Abdallah Dellaloğlu, Müzeyyen Can, Haluk Anıl
+  - 2. Ödül (11571): Kamutay Türkoğlu, Turan Barlas, Ahmet Uzel
+  - 3. Ödül (75194): İbrahim Şanlı, Saim Beygo, Tuncay Saydam, R. Cihangir Tutluoğlu
+  - 4. Ödül (19046): Öztürk Başarır, Gülümser Kocabıyıkoğlu, Lütfi Öncel, Özcan Altaban, Teoman Öztürk, Cemal Arkon, Yaşar Ergin
+  - 5. Ödül (34567): Baykan Günay, Doğan Özüt (?), Özer Örüklü, Tuba Günay, Rüştü Meriçelli (?)
+  - 1. Mansiyon (27173): Faruk Akça, M. Cemal Bolgil
+  - 2. Mansiyon (12124): İsmet Elker, Cüneyt Elker
+  - 3. Mansiyon (17131): Somer Ural, Yusuf Özkarakoç, S. Mete Ünügür
+- _Not: 3, 10, 11, 12 no'lu projeler eksikler nedeniyle yarışma dışı._

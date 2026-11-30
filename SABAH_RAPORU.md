@@ -11,7 +11,8 @@
 - **2009 → 2000** işlendi (Drive __arsiv/2000_2009): **35 yarışma**, **8'inde** kazanan listesi (2000001 yalnız sıra no). Paylaşım klasörü + tutanak kopyası yalnız bu 8'i için açıldı. Ayrıntı: NOTLAR.md '2000–2009 arşivi'.
 - **1999 → 1990** işlendi: **70 yarışma**, **24'ünde** kazanan listesi (birkaçı kısmi). Paylaşım klasörleri henüz açılmadı. Ayrıntı: NOTLAR.md '1990–1999 arşivi'.
 - **1989 → 1980** işlendi: **68 yarışma**, **23'ünde** kazanan listesi (21'inde adlar, 2'sinde yalnız derece–sıra no). OCR kalitesi düşük; birçok eşleme tahmini. Paylaşım klasörleri açılmadı. Ayrıntı: NOTLAR.md '1980–1989 arşivi'.
-- 1970'ler işlenmedi.
+- **1979 → 1970** işlendi: arşivde yalnız **6 yarışma**; **4'ünde** sonuç (1973008 Gaziantep tam isimli). 1976001'in tutanakları yalnız görüntü (OCR gerekli). Ayrıntı: NOTLAR.md '1970–1979 arşivi'.
+- **Açık:** 1990'lar, 1980'ler, 1970'ler için paylaşım klasörleri açılmadı; __arsiv/Sartnameler ile eşleştirme yapılmadı.
 - 2020'den 7 yarışma kısa kayıt: 001, 002, 006, 008, 013, 016, 018; 017 Aydınlatma'nın yalnız ön seçimi var.
 - 2021'den 7 yarışma **kısa kayıt** (ad + şartname kopyası; takvim/jüri/ödül okunmadı): 001, 005, 010, 013, 014, 015, 017.
 - 2022003 İzmir Ekonomi şartnamesi görüntü tabanlı → OCR gerekli.
