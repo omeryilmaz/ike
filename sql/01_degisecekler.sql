@@ -74,7 +74,7 @@ select kod,
     case when id is not null and s_juri>0 and a_juri>0 and s_juri<>a_juri then 'jüri farklı: sitede '||s_juri||', arşivde '||a_juri||' (dokunulmaz)' end,
     case when id is not null and s_odul=0 and a_odul>0 then 'ödül eklenecek ('||a_odul||')' end,
     case when id is not null and s_odul>0 and a_odul>0 and s_odul<>a_odul then 'ödül farklı: sitede '||s_odul||', arşivde '||a_odul||' (dokunulmaz)' end,
-    case when a_belge>s_belge then 'belge: sitede '||s_belge||', arşivde '||a_belge end) as ne_olacak,
+    case when s_belge=0 and a_belge>0 then 'belge eklenecek ('||a_belge||')' end) as ne_olacak,
   site_ad
 from e
 order by (id is null) desc, kod;

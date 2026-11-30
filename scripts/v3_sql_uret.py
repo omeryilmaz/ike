@@ -151,15 +151,17 @@ begin
       insert into oduller(yarisma_id,ekip_id,derece,sira) values(yid,ekid,(x->>'derece')::odul_derecesi,(x->>'sira')::int);
     else atl := atl || ' [' || (x->>'derece_metin') || ']'; end if;
   end loop; end if;
-  for x in select * from jsonb_array_elements(j->'belgeler') loop
+  select count(*) into n from yarisma_belgeleri where yarisma_id=yid;
+  if n=0 then for x in select * from jsonb_array_elements(j->'belgeler') loop
     insert into yarisma_belgeleri(yarisma_id,tur,baslik,drive_id,url,sira)
     values(yid,(x->>'tur')::belge_turu,x->>'baslik',x->>'drive_id',x->>'url',(x->>'sira')::int) on conflict(yarisma_id,url) do nothing;
     get diagnostics n = row_count; nb := nb+n;
-  end loop;
+  end loop; else nb := -n; end if;
   insert into aktar_sonuc values(j->>'kod', case when yeni then 'YENİ EKLENDİ' else 'GÜNCELLENDİ' end,
-    format('id %s; jüri %s; ödül %s; yeni belge %s%s', yid,
+    format('id %s; jüri %s; ödül %s; belge %s%s', yid,
       case when jv>0 then 'sitede vardı, dokunulmadı' else jsonb_array_length(j->'juri')||' eklendi' end,
-      case when ov>0 then 'sitede vardı, dokunulmadı' else jsonb_array_length(j->'kazananlar')||' eklendi' end, nb,
+      case when ov>0 then 'sitede vardı, dokunulmadı' else jsonb_array_length(j->'kazananlar')||' eklendi' end,
+      case when nb<0 then 'sitede vardı ('||(-nb)||'), dokunulmadı' else nb||' eklendi' end,
       case when atl<>'' then '; ödül satırı eklenmeyen dereceler:'||atl else '' end));
 exception when others then
   insert into aktar_sonuc values(j->>'kod','HATA — geri alındı', sqlerrm);
