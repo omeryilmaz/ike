@@ -4509,5 +4509,1001 @@
     "gomme": "https://drive.google.com/file/d/1_CqIcQ5_KDhROTWHotUibSgCkilUiTHh/preview"
    }
   ]
+ },
+ {
+  "kod": "2021016",
+  "klasor": "2021016_tarsus_selalesi",
+  "klasor_id": "1Kf9eq8p_oM-ld5TfMCezH1qkHqrLnvfj",
+  "ad": "Tarsus Şelalesi Turizm Tesisleri Mimari Proje Yarışması",
+  "idare": "Mersin Büyükşehir Belediyesi, Etüt ve Projeler Dairesi Başkanlığı",
+  "tur": "Serbest, ulusal, tek kademeli mimari proje yarışması",
+  "yer": "Mersin, Tarsus, Kemalpaşa Mah. 435 ada 17 parsel (Tarsus Şelalesi)",
+  "takvim": {
+   "ilan": "2021-11-15",
+   "soru_son": "2021-11-30 17:00",
+   "cevap_ilan": "2021-12-15",
+   "teslim": "2022-02-15 17:00",
+   "kargo_son": "2022-02-18 17:00",
+   "sonuc_ilan": "2022-03-07"
+  },
+  "juri": {
+   "danisman": [
+    "Vahap Seçer (Mersin BB Başkanı)",
+    "Kutlu Sezen (Mimar)"
+   ],
+   "asli": [
+    "Ahmet Tercan (Mimar, Jüri Başkanı)",
+    "Can Çinici (Mimar)",
+    "Cem Sorguç (Mimar)",
+    "Elif Kendir Beraha (Mimar)",
+    "Hakan Dalaman (Mimar)",
+    "Işıkhan Güler (İnşaat Müh.)",
+    "Mine Liman (Mimar)"
+   ],
+   "yedek": [
+    "Burak Pelenk (Mimar)",
+    "Doğan Türkkan (Mimar)",
+    "Havva Çakmak (Mimar)",
+    "Nazire Göksu Soydan Oksa (İnşaat Müh.)"
+   ],
+   "raportor": [
+    "Aysel Selcan Küçükalıç Erturhan (Mimar)",
+    "Derya Çağ (Mimar)",
+    "Şeyda Kaymaz (Mimar)"
+   ],
+   "raportor_yardimcisi": [
+    "Mehmet Topkara",
+    "Yücel Kurt"
+   ]
+  },
+  "oduller": {
+   "1": "100.000 TL",
+   "2": "80.000 TL",
+   "3": "60.000 TL",
+   "esdeger_mansiyon": "3 x 30.000 TL"
+  },
+  "katilim": "Şartname bedeli 100 TL",
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 31,
+    "rumuz": "52713",
+    "muellifler": [
+     "Nil Bıçak (Mimar, Ekip Temsilcisi)",
+     "Erol Kalmaz (Mimar)",
+     "Kemal Bal (Mimar)",
+     "Arzu Güler (Peyzaj Mimarı)"
+    ],
+    "danismanlar": [
+     "Doruk Kemal Kaplan (İnşaat Müh.)",
+     "İdil Bayar (Mimar)"
+    ],
+    "yardimcilar": [
+     "Pervin Güzel"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 33,
+    "rumuz": "27513",
+    "muellifler": [
+     "İbrahim Eyüp (Mimar, Ekip Temsilcisi)",
+     "Hakan Deniz Özdemir (Mimar)",
+     "Olcay Ovalı Eyüp (Mimar)",
+     "Buğra Bozkır (Peyzaj Mimarı)"
+    ],
+    "danismanlar": [
+     "Hakan Çatalkaya (İnşaat Müh.)"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 7,
+    "rumuz": "38413",
+    "muellifler": [
+     "Selim Atak (Mimar, Ekip Temsilcisi)",
+     "Talip Doğu Ayan (Peyzaj Mimarı)"
+    ],
+    "danismanlar": [
+     "Rahmi Hızarcıoğlu (İç Mimar)",
+     "Yusuf Çetin (İnşaat Müh.)"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Eşdeğer Mansiyon",
+    "sira_no": 65,
+    "rumuz": "21347",
+    "muellifler": [
+     "Fatih Yavaşi (Mimar, Ekip Temsilcisi)",
+     "Azize Yavaşi (Mimar)",
+     "Hazal Nur Taşçı (Peyzaj Mimarı)"
+    ],
+    "danismanlar": [
+     "Kübranur Kılınçarslan (İnşaat Müh.)"
+    ],
+    "yardimcilar": [
+     "Harun Urtekin",
+     "Dilan Gündüz",
+     "Beyza Cinkiş"
+    ]
+   },
+   {
+    "derece": "Eşdeğer Mansiyon",
+    "sira_no": 36,
+    "rumuz": "17532",
+    "muellifler": [
+     "C. Kumru Alpaydın Altınkök (Mimar, Ekip Temsilcisi)",
+     "Türker Kesiktaş (Mimar)",
+     "U. Baran Gökgöz (Mimar)",
+     "Gülay Erdivan (Peyzaj Mimarı)"
+    ],
+    "danismanlar": [
+     "Özgür Elveren (İnşaat Müh.)"
+    ],
+    "yardimcilar": [
+     "Pelin Armağan",
+     "Alemşah Çakmaklıoğlu",
+     "Fatmanur Karali",
+     "Deniz Durmuşoğlu",
+     "Sevdil Aydoğan",
+     "K. Gürkan Yüksel",
+     "Özge Çuhadar",
+     "Zeynep Çelik",
+     "Didar Akın"
+    ]
+   },
+   {
+    "derece": "Eşdeğer Mansiyon",
+    "sira_no": 25,
+    "rumuz": "87290",
+    "muellifler": [
+     "Neslinaz Aksu (Mimar-Peyzaj Mimarı, Ekip Temsilcisi)",
+     "Ezgi Başar (Mimar)",
+     "Zehra Aksu (Mimar)"
+    ],
+    "danismanlar": [
+     "Adnan Aksu (Mimar)",
+     "Gürkan Erduman (İnşaat Müh.)"
+    ],
+    "yardimcilar": [
+     "Atan Gün Aksu",
+     "Kadriye Selin Bağcı",
+     "Münir Yiğit Altıparmak",
+     "Serpil Karaca"
+    ]
+   }
+  ],
+  "kaynak": {
+   "sartname": "1KfQzXuBu4OuCPG8MU72cTbPTY_L-ERBZ",
+   "zeyilname": "1VCNFoM1EKlbcg6pUppk7PkR5h81ufYkC",
+   "soru_yanit": "1PyH4s-OHAp_PBzRpsL0xwUI5kIII8F5Y",
+   "sonuc_ilani": "1PxZcwDVEqIm1m5TnaezPGx8-98dzbVMp",
+   "tutanaklar": "1PufimUveGcNASWgLKmolos034ebcHWcp"
+  },
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1Rdx7TEtGlHy-UtXgICOEG2DV2prXwG8e",
+   "sartname": "https://drive.google.com/drive/folders/19mp_X81vierNshHH9AraW6K6qNPBuBes",
+   "soru_yanit": "https://drive.google.com/drive/folders/1Wo2ErUywLhDxPRv-QbpTudXHbUMU38Dd",
+   "rapor": "https://drive.google.com/drive/folders/14IqCg_5C-LyNjkpEr8pc6ZpVptAaYlNE",
+   "tutanak": "https://drive.google.com/drive/folders/10Pi2g_77rr64xzKRhP4jCI7xQgfPSNgs"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/1vEO-EV41LkJ4BS4-zf-DP6G3li7aEfto/view",
+    "gomme": "https://drive.google.com/file/d/1vEO-EV41LkJ4BS4-zf-DP6G3li7aEfto/preview"
+   },
+   {
+    "kategori": "1_sartname",
+    "ad": "IMZALI-ZEYILNAME.pdf",
+    "goruntule": "https://drive.google.com/file/d/1pBvOlGKrL6E98EiEC57k41WGxFtc5pDh/view",
+    "gomme": "https://drive.google.com/file/d/1pBvOlGKrL6E98EiEC57k41WGxFtc5pDh/preview"
+   },
+   {
+    "kategori": "2_soru_yanit",
+    "ad": "SORU_CEVAP.pdf",
+    "goruntule": "https://drive.google.com/file/d/1fvw78mX7flVtBy0T91W7QGB76r-Z-5qD/view",
+    "gomme": "https://drive.google.com/file/d/1fvw78mX7flVtBy0T91W7QGB76r-Z-5qD/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "TUTANAKLAR-TARSUS ŞELALESİ.pdf",
+    "goruntule": "https://drive.google.com/file/d/1GDdJ89J7F7QHiDJfyj4v-_cGgTpoPGTT/view",
+    "gomme": "https://drive.google.com/file/d/1GDdJ89J7F7QHiDJfyj4v-_cGgTpoPGTT/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "YARIŞMA SONUC İLAN.pdf",
+    "goruntule": "https://drive.google.com/file/d/1GHTVdwYvvmkNaajgz4u-6C15_D4YLQWY/view",
+    "gomme": "https://drive.google.com/file/d/1GHTVdwYvvmkNaajgz4u-6C15_D4YLQWY/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2021007",
+  "klasor": "2021007_saglik_emekcileri",
+  "klasor_id": "1DIfEoDvgpvqBNoiNPVRUimZn3zKbSfie",
+  "ad": "Salgınlar ve Sağlık Emekçilerini Anma Mekânı Tasarım Yarışması",
+  "idare": "İstanbul Büyükşehir Belediyesi, Park, Bahçe ve Yeşil Alanlar Dairesi Başkanlığı",
+  "tur": "Ön seçimli, ulusal, ortakçıl yarışma",
+  "yer": "İstanbul, Şişli — Cumhuriyet Parkı",
+  "takvim": {
+   "on_secim_sonuc_ve_ilan": "2021-04-12",
+   "soru_son": "2021-05-04",
+   "cevap_ilan": "2021-05-10",
+   "teslim": "2021-06-29 17:00",
+   "kargo_son": "2021-07-01",
+   "juri": "2021-07-10",
+   "kolokyum_odul": "2021-07-31"
+  },
+  "juri": {
+   "danisman": [
+    "Ekrem İmamoğlu (İBB Başkanı)",
+    "Yasin Çağatay Seçkin (İBB Park Bahçe ve Yeşil Alanlar Daire Başkanı)",
+    "Önder Yüksel Eryiğit (İBB Sağlık Daire Başkanı)",
+    "Pınar Saip (İstanbul Tabip Odası Başkanı)",
+    "Nuran Yıldırım (Tıp Tarihçisi)",
+    "Sunay Akın (Yazar)",
+    "Ömer Yılmaz (İPA Yarışmalar Koordinatörü)"
+   ],
+   "asli": [
+    "Meriç Hızal (Heykeltıraş, Jüri Başkanı)",
+    "Rahmi Aksungur (Heykeltıraş)",
+    "Fatih Artvinli (Tıp Tarihçisi)",
+    "Devrim Çimen (Mimar)",
+    "Belemir Dalokay (Peyzaj Mimarı)",
+    "Ebru Erbaş Gürler (Peyzaj Mimarı)",
+    "Metin Kılıç (Mimar)"
+   ],
+   "yedek": [
+    "Ayça Yeşim Çağlayan (Peyzaj Mimarı)",
+    "Oral Göktaş (Mimar)",
+    "Tuğrul Selçuk (Heykeltıraş)",
+    "Erhan Vural (Mimar)"
+   ],
+   "raportor": [
+    "Başak Çelik (Mimar)",
+    "Kübra Elif Durğun (Mimar)",
+    "Şule Sarıkaya (Peyzaj Mimarı)"
+   ],
+   "raportor_yardimcisi": [
+    "Salime Benan Kaya (Şehir Plancısı)",
+    "Elif Ergin (Şehir Plancısı)"
+   ]
+  },
+  "oduller": {
+   "1": "120.000 TL",
+   "2": "90.000 TL",
+   "3": "60.000 TL",
+   "mansiyon": "40.000 / 35.000 / 30.000 / 25.000 / 20.000 TL"
+  },
+  "katilim": "Ön seçimi geçen ekipler; 7 proje teslim edildi.",
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 2,
+    "rumuz": "91731",
+    "muellifler": [
+     "Gürkan Okta (Mimar, Ekip Temsilcisi)",
+     "Birge Yıldırım Okta (Mimar)",
+     "Burak Arifoğlu (Mimar)"
+    ],
+    "danismanlar": [
+     "Nilüfer Demirsoy (Tıp Tarihi ve Etiği)",
+     "Hülya Öztürk (Tıp Tarihi)",
+     "Banu Ekiz (Çevre Müh.)",
+     "Batuhan Engin (Heykeltıraş)",
+     "Zeynep Şahin Ercan (Peyzaj Mimarı/Mimar)",
+     "Selahattin Erhan (Ortopedi Uzmanı)",
+     "Aslı Omağ (Opera Sanatçısı)"
+    ],
+    "yardimcilar": [
+     "Mehmet Gören",
+     "Nasibe Nur Dündar",
+     "Mehmet Yalçın Demircan",
+     "Akın Ertürk",
+     "Begüm Yoldaş",
+     "Nijat Mahamaliyev",
+     "Cansu Erdem",
+     "Muhammed Aydem Ziya Özen",
+     "Buse Şahin",
+     "Eren Kırıştıoğlu"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 6,
+    "rumuz": "20584",
+    "muellifler": [
+     "Alper Derinboğaz (Mimar, Ekip Temsilcisi)",
+     "Enise Burcu Derinboğaz (Peyzaj Mimarı)"
+    ],
+    "danismanlar": [
+     "Eray Çaylı (Araştırmacı)"
+    ],
+    "yardimcilar": [
+     "Asena Sonbay",
+     "Eylül İçgören",
+     "Hümeyra Çam",
+     "Nida Dilara Karışık",
+     "Oğuz Kağan Erge",
+     "Pınar Kömürcü",
+     "Yağmur Şafak"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 4,
+    "rumuz": "26851",
+    "muellifler": [
+     "Münire Sağat (Peyzaj Mimarı, Ekip Temsilcisi)",
+     "Seden Cinasal Avcı (Mimar)",
+     "Barış Ekmekçi (Peyzaj Mimarı)",
+     "Ramazan Avcı (Mimar)",
+     "İrem Malgaş (Mimar)",
+     "Bengüsu Yeşiloğlu (Mimar)",
+     "Özge Süvari (Mimar)",
+     "Halil Baha Akyar (Mimar)",
+     "Ayşe Nihan Dağoğlu (Mimar)"
+    ],
+    "danismanlar": [
+     "Bahadır Çolak (Heykeltıraş)",
+     "Zeynep Kutlu (Mimar)",
+     "Ömer Lütfü Tapısız (Tıp Doktoru)"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 7,
+    "rumuz": "47239",
+    "muellifler": [
+     "Burak Pekoğlu (Mimar, Ekip Temsilcisi)",
+     "Mert Ege Köse (Heykeltıraş)",
+     "Petek Kızılelma (Grafik Tasarımcı)"
+    ],
+    "danismanlar": [
+     "Ahmet Eren Patatoğlu (Peyzaj Mimarı)",
+     "Besim Can Zırh (Sosyolog)",
+     "Veysel Umman (Tıp Doktoru)"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 5,
+    "rumuz": "10855",
+    "muellifler": [
+     "Evren Başbuğ (Mimar, Ekip Temsilcisi)",
+     "Oğuz Bodur (Mimar)",
+     "Nilay Altınay (İç Mimar)",
+     "Cansu Çelikyürek (Mimar)"
+    ],
+    "danismanlar": [
+     "Günnur Özsoy (Heykel Sanatçısı)",
+     "Alev Erkmen Özhekim (Mimar)",
+     "Nurcan Mercan Altun (Peyzaj Mimarı)",
+     "Ahmet Tamer Başbuğ (Mimar)",
+     "Oğuzhan Zeytinoğlu (Mimar)"
+    ],
+    "yardimcilar": [
+     "Görkem Çekirge",
+     "Furkan Çetin",
+     "Leman Özgür"
+    ]
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 3,
+    "rumuz": "27149",
+    "muellifler": [
+     "Hakan Tüzün Şengün (Mimar, Ekip Temsilcisi)",
+     "Seda Kurt Şengün (Peyzaj Mimarı)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Tarık Keskin",
+     "Ahmet Ruşen Uçar"
+    ]
+   }
+  ],
+  "kaynak": {
+   "sartname": "1GRyG-ufL6klY1uXAXKcxSXc4UefzEXeK",
+   "on_secim_sartnamesi": "1ynNw0Fe2U3D-eo-jMosqNQrL0hkZvodr",
+   "soru_yanit": "16AEWwX_VuCmK25yVwbkKt1ewnNbEebIx",
+   "tutanaklar": "1vh0_zWg-IlheL7jbXmuY3HgVeofFx15U"
+  },
+  "notlar": "3. Ödül yardımcı listesi (20+ kişi) tutanakta; kısalık için kayda alınmadı. 1 sıra no'lu proje kimlik belirten ifade nedeniyle yarışma dışı.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1Ef8Vq6BifBeiQGRnbeBNlhUQ0tBqF3G7",
+   "sartname": "https://drive.google.com/drive/folders/1Kl44W7fZcrRa-G4NtaYaF-myfQGxZURl",
+   "soru_yanit": "https://drive.google.com/drive/folders/1_6AhwjoHE9IzJvpWV9rvjrvLtSLuSKSQ",
+   "rapor": "https://drive.google.com/drive/folders/1S9E_G3KH1Un0fboeBK-3Q6KCIAijdP9d",
+   "tutanak": "https://drive.google.com/drive/folders/1D6mwkCMvekDtl5e-ajpu6w4aohaHV-5J"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "saglik_sartname.pdf",
+    "goruntule": "https://drive.google.com/file/d/16x6-3YQUzk9ToIJt7CT3ejwrBpxlpOiM/view",
+    "gomme": "https://drive.google.com/file/d/16x6-3YQUzk9ToIJt7CT3ejwrBpxlpOiM/preview"
+   },
+   {
+    "kategori": "1_sartname",
+    "ad": "sartname_saglik_onsecim-1.pdf",
+    "goruntule": "https://drive.google.com/file/d/1oh05su-4GQH2ILVOfBE_TH1TSy52O5Hh/view",
+    "gomme": "https://drive.google.com/file/d/1oh05su-4GQH2ILVOfBE_TH1TSy52O5Hh/preview"
+   },
+   {
+    "kategori": "2_soru_yanit",
+    "ad": "saglik_soruyanit-1.pdf",
+    "goruntule": "https://drive.google.com/file/d/1XRO8O3JiJ6tSuKn9KCjX2DYVY1RE0pjE/view",
+    "gomme": "https://drive.google.com/file/d/1XRO8O3JiJ6tSuKn9KCjX2DYVY1RE0pjE/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "saglik_tutanaklar.pdf",
+    "goruntule": "https://drive.google.com/file/d/1FWA6cBtBgRfYq0IqOOlW27J7vSPoqPBy/view",
+    "gomme": "https://drive.google.com/file/d/1FWA6cBtBgRfYq0IqOOlW27J7vSPoqPBy/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2021004",
+  "klasor": "2021004_fayton_meydani",
+  "klasor_id": "1-ZhKwDtV0M109CfDU7JFQQCTdWqPX7kV",
+  "ad": "Büyükada Fayton Meydanı Kentsel Tasarım Yarışması",
+  "idare": "İstanbul Büyükşehir Belediyesi, Etüd ve Projeler Daire Başkanlığı",
+  "tur": "Ulusal, iki kademeli kentsel tasarım yarışması",
+  "yer": "İstanbul, Adalar, Büyükada — Nizam ve Maden mahalleleri, Fayton Meydanı",
+  "takvim": {
+   "ilan": "2021-03-01",
+   "k1_soru_son": "2021-03-13",
+   "k1_cevap": "2021-03-16",
+   "k1_teslim": "2021-04-19 17:00",
+   "k1_kargo_son": "2021-04-22",
+   "k1_juri": "2021-04-24",
+   "k2_bildirim": "2021-04-28",
+   "k2_teslim": "2021-06-22 17:00",
+   "k2_kargo_son": "2021-06-25",
+   "k2_juri": "2021-06-26/28",
+   "kolokyum": "2021-07-03"
+  },
+  "juri": {
+   "danisman": [
+    "Mahir Polat (İBB Genel Sekreter Yrd.)",
+    "Serap Öbekci (İBB Etüd ve Projeler Daire Başkanı)",
+    "Erdem Gül (Adalar Belediye Başkanı)",
+    "İskender Özturanlı (Adalar Kent Konseyi Başkanı)",
+    "Ömer Yılmaz (İPA Yarışmalar Koordinatörü)"
+   ],
+   "asli": [
+    "İnci Olgun (Mimar, Jüri Başkanı)",
+    "Mehmet Zafer Akay (Mimar)",
+    "Hasan Çalışlar (Mimar)",
+    "Ahmet Kıvanç Kutluca (Şehir Plancısı)",
+    "Tarık Yaşar (Peyzaj Mimarı)"
+   ],
+   "yedek": [
+    "Meliz Akyol Alay (Peyzaj Mimarı)",
+    "Hatice Büşra Al Özdilek (Mimar)",
+    "Elif Örnek Özden (Şehir Plancısı)"
+   ],
+   "raportor": [
+    "Tuğba Aral (Mimar)",
+    "Başak Çelik (Mimar)",
+    "Kübra Elif Durğun (Mimar)"
+   ],
+   "raportor_yardimcisi": [
+    "İlknur Güngörmez (Mimar)",
+    "Salime Benan Kaya (Şehir Plancısı)",
+    "Sezer Uşak (İnşaat Müh.)",
+    "Şebnem Uztürk"
+   ]
+  },
+  "oduller": {
+   "1": "60.000 TL",
+   "2": "50.000 TL",
+   "3": "40.000 TL",
+   "mansiyon": "25.000 / 20.000 / 15.000 TL",
+   "ikinci_kademe_odemesi": "10 x 5.000 TL"
+  },
+  "katilim": "Kayıt 80 TL",
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 20,
+    "rumuz": "83624",
+    "muellifler": [
+     "Zuhal Kol (Mimar, Kentsel Tasarımcı, Ekip Temsilcisi)",
+     "Ozan Önder Özener (Mimar)",
+     "Ozan Şen (Mimar)",
+     "Berna Yaylalı (Peyzaj Mimarı)",
+     "Zehra Saday Aygün (Mimar)",
+     "Başak Demireş Özkul (Şehir Plancısı)"
+    ],
+    "danismanlar": [
+     "Carlos Zarco Sanz (Mimar, Şehir Plancısı)",
+     "Zeynep Küheylan (Mimar, İllüstratör)"
+    ],
+    "yardimcilar": [
+     "Berrak Zeynep Yılmaz",
+     "Merve Özyalın",
+     "Ada Karadoğan",
+     "İpek Temizkan"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 15,
+    "rumuz": "73915",
+    "muellifler": [
+     "Rıfat Yılmaz (Mimar, Ekip Temsilcisi)",
+     "Burcu Sevinç Yılmaz (Mimar)",
+     "Süleyman Yıldız (Mimar)",
+     "Yusuf Cem Kuyumcu (Şehir Plancısı)",
+     "Nergis Aşar (Peyzaj Mimarı)"
+    ],
+    "danismanlar": [
+     "Özkan Çalışkan",
+     "Ömer Murat Öztürk",
+     "Yasemin Sevinç",
+     "Cem Kıray",
+     "Esra Özfırat",
+     "Duygu Çakır",
+     "Gürden Gür",
+     "Başak Atalay",
+     "Gamze Yalçın",
+     "Gökçe Tuna Taygun",
+     "Taygun Yüksel",
+     "Berke Debensason"
+    ],
+    "yardimcilar": [
+     "Sude Yılmaz"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 3,
+    "rumuz": "52803",
+    "muellifler": [
+     "Abdülkadir Eren Öztürk (Peyzaj Mimarı, Ekip Temsilcisi)",
+     "Damla Turan Sütcü (Peyzaj Mimarı/Mimar)",
+     "Merve Dokumacı (Mimar)",
+     "Defne Saysel (Mimar)",
+     "Zeynep Gülşah Aygün (Peyzaj Mimarı)",
+     "Elif Tan (Şehir Plancısı/Mimar)"
+    ],
+    "danismanlar": [
+     "Emrah Erdem Özlü",
+     "Zeynep Kaban",
+     "Bilge Kobaş",
+     "Fatih Sütçü",
+     "Ece Işıl Eren"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 19,
+    "rumuz": "48376",
+    "muellifler": [
+     "Ramazan Avcı (Mimar, Ekip Temsilcisi)",
+     "Seden Cinasal (Mimar)",
+     "Ayşe Nihan Dağoğlu (Mimar)",
+     "Halil Baha Akyar (Mimar)",
+     "Özge Süvari (Mimar)",
+     "Emrah Söylemez (Şehir Plancısı)",
+     "Nesli Naz Aksu (Peyzaj Mimarı/Mimar)"
+    ],
+    "danismanlar": [
+     "Gizem Gülen",
+     "Korhan Şişman",
+     "Mehmet Zafer Kınacı",
+     "Alpaslan Sütbaş",
+     "Hüseyin Melih Baktır"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 9,
+    "rumuz": "49283",
+    "muellifler": [
+     "Yılmaz Değer (Mimar, Ekip Temsilcisi)",
+     "Melek Zühre Yıldırım (Mimar)",
+     "Berke Meder (Mimar)",
+     "Deniz Akyürek (Mimar)",
+     "Onursal Engel (Mimar)",
+     "Merve Özgür (Mimar)",
+     "Sera Tolgay (Şehir Plancısı)",
+     "Melih Bozkurt (Peyzaj Mimarı)",
+     "Enis Cem Özhatay (Peyzaj Mimarı)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 14,
+    "rumuz": "27490",
+    "muellifler": [
+     "Gülay Didir (Mimar, Ekip Temsilcisi)",
+     "Betül Mutlu (Mimar)",
+     "Bilge Kobak (Peyzaj Mimarı)",
+     "Sinem Atak (Şehir Plancısı)",
+     "Irmak Çatalcalı (Şehir Plancısı)",
+     "Selin Kaya (Şehir Plancısı)"
+    ],
+    "danismanlar": [
+     "Fahriye Gül Tüzün",
+     "Feride Pınar Arabacıoğlu",
+     "İsmail Sivri",
+     "Mariana Marchioni"
+    ],
+    "yardimcilar": [
+     "Volkan Ağırbaş",
+     "Hidayet Tarhan"
+    ]
+   }
+  ],
+  "kaynak": {
+   "sartname": "1W5_0LJyENJN9orMOjTPfvVvzW7z_MqXe",
+   "soru_yanit": "1DVIoWZ57QxSpF_af42rQZh4JE2VVOrYK",
+   "tutanaklar": "1xm4-DY5QmGauuK98ItiD4U6LI87fi0m_"
+  },
+  "notlar": "Danışman/yardımcı listeleri kısaltıldı; tam liste tutanakta. 2. Mansiyon danışmanları (20+ kişi) kayda alınmadı.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/12hBas6t5ZNQmT3WUuMkFVn8MTPrRlPUJ",
+   "sartname": "https://drive.google.com/drive/folders/1bTgJxEW2nyPw8UzqSkXTZuHNGc-2iEoV",
+   "soru_yanit": "https://drive.google.com/drive/folders/1klfY9uh4nWaqXY119Ukrs9LnxYfjRFbu",
+   "rapor": "https://drive.google.com/drive/folders/1JHyaLQxP37BuZrqenQ4VbeGudG-cfq8Q",
+   "tutanak": "https://drive.google.com/drive/folders/1HvhXqkX-gSa_pcEtPmQImyt2m8Iznehc"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "sartname_fayton.pdf",
+    "goruntule": "https://drive.google.com/file/d/17CvSQwmpLCt2rwYhwl5mGQiwUG5TpcQ_/view",
+    "gomme": "https://drive.google.com/file/d/17CvSQwmpLCt2rwYhwl5mGQiwUG5TpcQ_/preview"
+   },
+   {
+    "kategori": "2_soru_yanit",
+    "ad": "fayton_meydani_soru_yanit.pdf",
+    "goruntule": "https://drive.google.com/file/d/1ZsaHiiqxPy0oaht6wtyXnLE2Oqsm6hr0/view",
+    "gomme": "https://drive.google.com/file/d/1ZsaHiiqxPy0oaht6wtyXnLE2Oqsm6hr0/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "fayton_tutanaklar.pdf",
+    "goruntule": "https://drive.google.com/file/d/1xNsuE2XXwkAUZCkFQn5CdYOabfGPZiYK/view",
+    "gomme": "https://drive.google.com/file/d/1xNsuE2XXwkAUZCkFQn5CdYOabfGPZiYK/preview"
+   }
+  ]
+ },
+ {
+  "kod": "2021003",
+  "klasor": "2021003_sosyal_merkezler",
+  "klasor_id": "1-DsOaSSv7-wFWtrmZHkzKiJ2kuC-z5dj",
+  "ad": "Sosyal Merkezler Mimari Proje Yarışması (Esenler, Eyüpsultan, Kadıköy, Maltepe, Pendik)",
+  "idare": "İstanbul Büyükşehir Belediyesi",
+  "tur": "Ulusal mimari proje yarışması — 5 ayrı alan için ayrı ödül grupları",
+  "yer": "İstanbul: Esenler, Eyüpsultan, Kadıköy, Maltepe, Pendik",
+  "takvim": {
+   "juri": "2021-06-21/25"
+  },
+  "juri": {
+   "danisman": [
+    "Şengül Altan Arslan",
+    "Mahir Polat",
+    "Yavuz Saltık",
+    "Serap Öbekci",
+    "Ömer Yılmaz"
+   ],
+   "asli": [
+    "Sevince Bayrak",
+    "Sıddık Güvendi",
+    "Nurbin Paker Kahvecioğlu",
+    "Pınar Gökbayrak Yavuz",
+    "Niyazi Parlar"
+   ],
+   "yedek": [
+    "Caner Bilgin",
+    "Sait Ali Köknar",
+    "Çetin Bayazit"
+   ],
+   "raportor": [
+    "Başak Çelik",
+    "Kübra Elif Durğun",
+    "Büşra Berişbilal"
+   ],
+   "raportor_yardimcisi": [
+    "Salime Benan Kaya",
+    "Betül Begüm Sayacı",
+    "Cem Şentay",
+    "Melike Üresin Sarıoğlu"
+   ]
+  },
+  "oduller": {},
+  "katilim": "119 proje (Esenler 18, Eyüpsultan 35, Kadıköy 22, Maltepe 24, Pendik 20)",
+  "kazananlar": [
+   {
+    "derece": "Esenler — 1. Ödül",
+    "sira_no": 9,
+    "rumuz": "71630",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Esenler — 2. Ödül",
+    "sira_no": 4,
+    "rumuz": "32807",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Esenler — 3. Ödül",
+    "sira_no": 12,
+    "rumuz": "13257",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Esenler — 1. Mansiyon",
+    "sira_no": 7,
+    "rumuz": "93527",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Esenler — 2. Mansiyon",
+    "sira_no": 5,
+    "rumuz": "92071",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Esenler — 3. Mansiyon",
+    "sira_no": 2,
+    "rumuz": "14283",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Eyüpsultan — 1. Ödül",
+    "sira_no": 39,
+    "rumuz": "73149",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Eyüpsultan — 2. Ödül",
+    "sira_no": 34,
+    "rumuz": "95957",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Eyüpsultan — 3. Ödül",
+    "sira_no": 23,
+    "rumuz": "14753",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Eyüpsultan — 1. Mansiyon",
+    "sira_no": 22,
+    "rumuz": "90582",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Eyüpsultan — 2. Mansiyon",
+    "sira_no": 35,
+    "rumuz": "12401",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Eyüpsultan — 3. Mansiyon",
+    "sira_no": 43,
+    "rumuz": "49275",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Kadıköy — 1. Ödül",
+    "sira_no": 69,
+    "rumuz": "27385",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Kadıköy — 2. Ödül",
+    "sira_no": 61,
+    "rumuz": "72851",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Kadıköy — 3. Ödül",
+    "sira_no": 74,
+    "rumuz": "21065",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Kadıköy — 1. Mansiyon",
+    "sira_no": 64,
+    "rumuz": "73546",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Kadıköy — 2. Mansiyon",
+    "sira_no": 67,
+    "rumuz": "37609",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Kadıköy — 3. Mansiyon",
+    "sira_no": 72,
+    "rumuz": "85920",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Maltepe — 1. Ödül",
+    "sira_no": 95,
+    "rumuz": "17190",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Maltepe — 2. Ödül",
+    "sira_no": 92,
+    "rumuz": "20795",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Maltepe — 3. Ödül",
+    "sira_no": 96,
+    "rumuz": "83912",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Maltepe — 1. Mansiyon",
+    "sira_no": 94,
+    "rumuz": "25809",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Maltepe — 2. Mansiyon",
+    "sira_no": 78,
+    "rumuz": "73425",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Maltepe — 3. Mansiyon",
+    "sira_no": 88,
+    "rumuz": "76102",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Pendik — 1. Ödül",
+    "sira_no": 117,
+    "rumuz": "79101",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Pendik — 2. Ödül",
+    "sira_no": 102,
+    "rumuz": "15263",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Pendik — 3. Ödül",
+    "sira_no": 111,
+    "rumuz": "15206",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Pendik — 1. Mansiyon",
+    "sira_no": 108,
+    "rumuz": "19082",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Pendik — 2. Mansiyon",
+    "sira_no": 113,
+    "rumuz": "24716",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Pendik — 3. Mansiyon",
+    "sira_no": 107,
+    "rumuz": "35207",
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Tutanakta yalnız sıra no ve rumuz var; ödül alanların kimlik tespit tutanağı arşivde yok — eklenmesi gerekiyor. Kadıköy'de 57 no'lu proje (1. Mansiyon) üye belgesi eksikliği nedeniyle çıkarıldı, sıralama kaydırıldı. Takvim ve ödül tutarları için şartname okunmalı (henüz okunmadı).",
+  "kaynak": {
+   "sartname": "1-ijqrmrevzv1YXFfWbuRfBLab7-_Ks9_",
+   "soru_yanit": "1O57LacVYWpA1N3IZb74MOnekcBCDEp7B",
+   "tutanak": "1tL8qS6Oj0iVborY-SVSd4KFlAQ3GZydW"
+  },
+  "notlar": "Jüri üyelerinin unvanları tutanakta yok; şartnameden tamamlanmalı.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1nQDcMXq7blQd_kHK5owHr2rdEHHW-RIH",
+   "sartname": "https://drive.google.com/drive/folders/14Lh5blAk_HOlvy_WzZpEybQZj4FV75Rk",
+   "soru_yanit": "https://drive.google.com/drive/folders/10GbPhZF-rSRj4k7v1OnCjr3D_18xEk03",
+   "rapor": "https://drive.google.com/drive/folders/1VMxL39MJp_q79kpSehEm6pf8sdDnCSi6",
+   "tutanak": "https://drive.google.com/drive/folders/1ThiUOi6QDffHdxk_l1yibh_huBJGEx77"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "sartname_sosyalmerkezler.pdf",
+    "goruntule": "https://drive.google.com/file/d/1WWeji7pX4aoBUWpAeARjhwAEMAAopZlt/view",
+    "gomme": "https://drive.google.com/file/d/1WWeji7pX4aoBUWpAeARjhwAEMAAopZlt/preview"
+   },
+   {
+    "kategori": "2_soru_yanit",
+    "ad": "sosyal_soru_yanit.pdf",
+    "goruntule": "https://drive.google.com/file/d/1G6AjEDWH8qJPqvYgidxb80QteNEPIs0U/view",
+    "gomme": "https://drive.google.com/file/d/1G6AjEDWH8qJPqvYgidxb80QteNEPIs0U/preview"
+   },
+   {
+    "kategori": "4_tutanak",
+    "ad": "sosyalmerkezler_tutanak.pdf",
+    "goruntule": "https://drive.google.com/file/d/1_2jjcyo9p-Fxsaal6HCmRw_ltrbHI1uL/view",
+    "gomme": "https://drive.google.com/file/d/1_2jjcyo9p-Fxsaal6HCmRw_ltrbHI1uL/preview"
+   }
+  ]
  }
 ]

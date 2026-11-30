@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **29** · Sonucu arşivde olan: **13**
+Toplam işlenen yarışma: **33** · Sonucu arşivde olan: **17**
 
 
 ## 2026
@@ -417,3 +417,93 @@ Toplam işlenen yarışma: **29** · Sonucu arşivde olan: **13**
   - Satın Alma (68473): Aynur Uzdu (Mimar, Ekip Temsilcisi), Feyza Çınar (Mimar), Sadiye Gülgün Atalay (Peyzaj Mimarı), Halenur Ballısoy (Şehir Plancısı)
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1dv8NejH90lXbzYXn5SvfRBwCuMS7ckag
 - _Not: Arşiv klasör adı '2022001_fatih' (genel); belgelerden yarışma adı tespit edildi._
+
+
+## 2021
+
+### 2021016 — Tarsus Şelalesi Turizm Tesisleri Mimari Proje Yarışması
+- **İdare:** Mersin Büyükşehir Belediyesi, Etüt ve Projeler Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal, tek kademeli mimari proje yarışması
+- **Takvim:** ilan: 2021-11-15; soru_son: 2021-11-30 17:00; cevap_ilan: 2021-12-15; teslim: 2022-02-15 17:00; kargo_son: 2022-02-18 17:00; sonuc_ilan: 2022-03-07
+- **Ödüller:** 1: 100.000 TL; 2: 80.000 TL; 3: 60.000 TL; esdeger_mansiyon: 3 x 30.000 TL
+- **Asli jüri:** Ahmet Tercan (Mimar, Jüri Başkanı), Can Çinici (Mimar), Cem Sorguç (Mimar), Elif Kendir Beraha (Mimar), Hakan Dalaman (Mimar), Işıkhan Güler (İnşaat Müh.), Mine Liman (Mimar)
+- **Kazananlar:**
+  - 1. Ödül (52713): Nil Bıçak (Mimar, Ekip Temsilcisi), Erol Kalmaz (Mimar), Kemal Bal (Mimar), Arzu Güler (Peyzaj Mimarı)
+  - 2. Ödül (27513): İbrahim Eyüp (Mimar, Ekip Temsilcisi), Hakan Deniz Özdemir (Mimar), Olcay Ovalı Eyüp (Mimar), Buğra Bozkır (Peyzaj Mimarı)
+  - 3. Ödül (38413): Selim Atak (Mimar, Ekip Temsilcisi), Talip Doğu Ayan (Peyzaj Mimarı)
+  - Eşdeğer Mansiyon (21347): Fatih Yavaşi (Mimar, Ekip Temsilcisi), Azize Yavaşi (Mimar), Hazal Nur Taşçı (Peyzaj Mimarı)
+  - Eşdeğer Mansiyon (17532): C. Kumru Alpaydın Altınkök (Mimar, Ekip Temsilcisi), Türker Kesiktaş (Mimar), U. Baran Gökgöz (Mimar), Gülay Erdivan (Peyzaj Mimarı)
+  - Eşdeğer Mansiyon (87290): Neslinaz Aksu (Mimar-Peyzaj Mimarı, Ekip Temsilcisi), Ezgi Başar (Mimar), Zehra Aksu (Mimar)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Rdx7TEtGlHy-UtXgICOEG2DV2prXwG8e
+
+### 2021007 — Salgınlar ve Sağlık Emekçilerini Anma Mekânı Tasarım Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Park, Bahçe ve Yeşil Alanlar Dairesi Başkanlığı  
+- **Tür:** Ön seçimli, ulusal, ortakçıl yarışma
+- **Takvim:** on_secim_sonuc_ve_ilan: 2021-04-12; soru_son: 2021-05-04; cevap_ilan: 2021-05-10; teslim: 2021-06-29 17:00; kargo_son: 2021-07-01; juri: 2021-07-10; kolokyum_odul: 2021-07-31
+- **Ödüller:** 1: 120.000 TL; 2: 90.000 TL; 3: 60.000 TL; mansiyon: 40.000 / 35.000 / 30.000 / 25.000 / 20.000 TL
+- **Asli jüri:** Meriç Hızal (Heykeltıraş, Jüri Başkanı), Rahmi Aksungur (Heykeltıraş), Fatih Artvinli (Tıp Tarihçisi), Devrim Çimen (Mimar), Belemir Dalokay (Peyzaj Mimarı), Ebru Erbaş Gürler (Peyzaj Mimarı), Metin Kılıç (Mimar)
+- **Kazananlar:**
+  - 1. Ödül (91731): Gürkan Okta (Mimar, Ekip Temsilcisi), Birge Yıldırım Okta (Mimar), Burak Arifoğlu (Mimar)
+  - 2. Ödül (20584): Alper Derinboğaz (Mimar, Ekip Temsilcisi), Enise Burcu Derinboğaz (Peyzaj Mimarı)
+  - 3. Ödül (26851): Münire Sağat (Peyzaj Mimarı, Ekip Temsilcisi), Seden Cinasal Avcı (Mimar), Barış Ekmekçi (Peyzaj Mimarı), Ramazan Avcı (Mimar), İrem Malgaş (Mimar), Bengüsu Yeşiloğlu (Mimar), Özge Süvari (Mimar), Halil Baha Akyar (Mimar), Ayşe Nihan Dağoğlu (Mimar)
+  - 1. Mansiyon (47239): Burak Pekoğlu (Mimar, Ekip Temsilcisi), Mert Ege Köse (Heykeltıraş), Petek Kızılelma (Grafik Tasarımcı)
+  - 2. Mansiyon (10855): Evren Başbuğ (Mimar, Ekip Temsilcisi), Oğuz Bodur (Mimar), Nilay Altınay (İç Mimar), Cansu Çelikyürek (Mimar)
+  - 3. Mansiyon (27149): Hakan Tüzün Şengün (Mimar, Ekip Temsilcisi), Seda Kurt Şengün (Peyzaj Mimarı)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Ef8Vq6BifBeiQGRnbeBNlhUQ0tBqF3G7
+- _Not: 3. Ödül yardımcı listesi (20+ kişi) tutanakta; kısalık için kayda alınmadı. 1 sıra no'lu proje kimlik belirten ifade nedeniyle yarışma dışı._
+
+### 2021004 — Büyükada Fayton Meydanı Kentsel Tasarım Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Etüd ve Projeler Daire Başkanlığı  
+- **Tür:** Ulusal, iki kademeli kentsel tasarım yarışması
+- **Takvim:** ilan: 2021-03-01; k1_soru_son: 2021-03-13; k1_cevap: 2021-03-16; k1_teslim: 2021-04-19 17:00; k1_kargo_son: 2021-04-22; k1_juri: 2021-04-24; k2_bildirim: 2021-04-28; k2_teslim: 2021-06-22 17:00; k2_kargo_son: 2021-06-25; k2_juri: 2021-06-26/28; kolokyum: 2021-07-03
+- **Ödüller:** 1: 60.000 TL; 2: 50.000 TL; 3: 40.000 TL; mansiyon: 25.000 / 20.000 / 15.000 TL; ikinci_kademe_odemesi: 10 x 5.000 TL
+- **Asli jüri:** İnci Olgun (Mimar, Jüri Başkanı), Mehmet Zafer Akay (Mimar), Hasan Çalışlar (Mimar), Ahmet Kıvanç Kutluca (Şehir Plancısı), Tarık Yaşar (Peyzaj Mimarı)
+- **Kazananlar:**
+  - 1. Ödül (83624): Zuhal Kol (Mimar, Kentsel Tasarımcı, Ekip Temsilcisi), Ozan Önder Özener (Mimar), Ozan Şen (Mimar), Berna Yaylalı (Peyzaj Mimarı), Zehra Saday Aygün (Mimar), Başak Demireş Özkul (Şehir Plancısı)
+  - 2. Ödül (73915): Rıfat Yılmaz (Mimar, Ekip Temsilcisi), Burcu Sevinç Yılmaz (Mimar), Süleyman Yıldız (Mimar), Yusuf Cem Kuyumcu (Şehir Plancısı), Nergis Aşar (Peyzaj Mimarı)
+  - 3. Ödül (52803): Abdülkadir Eren Öztürk (Peyzaj Mimarı, Ekip Temsilcisi), Damla Turan Sütcü (Peyzaj Mimarı/Mimar), Merve Dokumacı (Mimar), Defne Saysel (Mimar), Zeynep Gülşah Aygün (Peyzaj Mimarı), Elif Tan (Şehir Plancısı/Mimar)
+  - 1. Mansiyon (48376): Ramazan Avcı (Mimar, Ekip Temsilcisi), Seden Cinasal (Mimar), Ayşe Nihan Dağoğlu (Mimar), Halil Baha Akyar (Mimar), Özge Süvari (Mimar), Emrah Söylemez (Şehir Plancısı), Nesli Naz Aksu (Peyzaj Mimarı/Mimar)
+  - 2. Mansiyon (49283): Yılmaz Değer (Mimar, Ekip Temsilcisi), Melek Zühre Yıldırım (Mimar), Berke Meder (Mimar), Deniz Akyürek (Mimar), Onursal Engel (Mimar), Merve Özgür (Mimar), Sera Tolgay (Şehir Plancısı), Melih Bozkurt (Peyzaj Mimarı), Enis Cem Özhatay (Peyzaj Mimarı)
+  - 3. Mansiyon (27490): Gülay Didir (Mimar, Ekip Temsilcisi), Betül Mutlu (Mimar), Bilge Kobak (Peyzaj Mimarı), Sinem Atak (Şehir Plancısı), Irmak Çatalcalı (Şehir Plancısı), Selin Kaya (Şehir Plancısı)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/12hBas6t5ZNQmT3WUuMkFVn8MTPrRlPUJ
+- _Not: Danışman/yardımcı listeleri kısaltıldı; tam liste tutanakta. 2. Mansiyon danışmanları (20+ kişi) kayda alınmadı._
+
+### 2021003 — Sosyal Merkezler Mimari Proje Yarışması (Esenler, Eyüpsultan, Kadıköy, Maltepe, Pendik)
+- **İdare:** İstanbul Büyükşehir Belediyesi  
+- **Tür:** Ulusal mimari proje yarışması — 5 ayrı alan için ayrı ödül grupları
+- **Takvim:** juri: 2021-06-21/25
+- **Ödüller:** 
+- **Asli jüri:** Sevince Bayrak, Sıddık Güvendi, Nurbin Paker Kahvecioğlu, Pınar Gökbayrak Yavuz, Niyazi Parlar
+- **Kazananlar:**
+  - Esenler — 1. Ödül (71630): 
+  - Esenler — 2. Ödül (32807): 
+  - Esenler — 3. Ödül (13257): 
+  - Esenler — 1. Mansiyon (93527): 
+  - Esenler — 2. Mansiyon (92071): 
+  - Esenler — 3. Mansiyon (14283): 
+  - Eyüpsultan — 1. Ödül (73149): 
+  - Eyüpsultan — 2. Ödül (95957): 
+  - Eyüpsultan — 3. Ödül (14753): 
+  - Eyüpsultan — 1. Mansiyon (90582): 
+  - Eyüpsultan — 2. Mansiyon (12401): 
+  - Eyüpsultan — 3. Mansiyon (49275): 
+  - Kadıköy — 1. Ödül (27385): 
+  - Kadıköy — 2. Ödül (72851): 
+  - Kadıköy — 3. Ödül (21065): 
+  - Kadıköy — 1. Mansiyon (73546): 
+  - Kadıköy — 2. Mansiyon (37609): 
+  - Kadıköy — 3. Mansiyon (85920): 
+  - Maltepe — 1. Ödül (17190): 
+  - Maltepe — 2. Ödül (20795): 
+  - Maltepe — 3. Ödül (83912): 
+  - Maltepe — 1. Mansiyon (25809): 
+  - Maltepe — 2. Mansiyon (73425): 
+  - Maltepe — 3. Mansiyon (76102): 
+  - Pendik — 1. Ödül (79101): 
+  - Pendik — 2. Ödül (15263): 
+  - Pendik — 3. Ödül (15206): 
+  - Pendik — 1. Mansiyon (19082): 
+  - Pendik — 2. Mansiyon (24716): 
+  - Pendik — 3. Mansiyon (35207): 
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1nQDcMXq7blQd_kHK5owHr2rdEHHW-RIH
+- _Not: Jüri üyelerinin unvanları tutanakta yok; şartnameden tamamlanmalı._
