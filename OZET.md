@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **19** · Sonucu arşivde olan: **9**
+Toplam işlenen yarışma: **22** · Sonucu arşivde olan: **9**
 
 
 ## 2026
@@ -287,3 +287,31 @@ Toplam işlenen yarışma: **19** · Sonucu arşivde olan: **9**
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1k5tjpSu1FJ5BVl_YkuoXt4ti73gPt4Wp
 - _Not: 3_rapor içindeki 'Söğüt İlçe Raporu' jüri raporu değil, şartname eki (analiz raporu); paylaşımda 1_sartname'ye konuldu. sogut_sartname.pdf aynı dosyanın kopyası._
+
+### 2022010 — Gebze Hükümet Konağı Ön Seçimli Ulusal Mimari Proje Yarışması
+- **İdare:** Gebze Belediye Başkanlığı  
+- **Tür:** Ön seçimli, ulusal, tek kademeli mimari proje yarışması
+- **Takvim:** on_secim_ilan: 2022-09-18; on_secim_basvuru_son: 2022-10-12; secilenlerin_ilani: 2022-10-17; sartname_gonderim: 2022-10-18; soru_son: 2022-10-27; cevap_ilan: 2022-11-01; teslim: 2022-12-19 17:30; kargo_son: 2022-12-21; juri: 2022-12-24/25; sonuc_ilan: 2022-12-27; kolokyum_odul: Sonuçla duyurulacak
+- **Ödüller:** 1: 150.000 TL; 2: 125.000 TL; 3: 100.000 TL; mansiyon: 4 x 50.000 TL
+- **Asli jüri:** Prof. Dr. Murat Gül (Mimar, Jüri Başkanı), Prof. Dr. Mehmet Küçükmehmetoğlu (Şehir Plancısı), Prof. Dr. Elif Özlem Aydın (Mimar), Dr. Murat Sönmez (Mimar), Doç. Dr. Mehmet Selim Ökten (İnşaat Müh.), Ali Reyhan Esen (Y. Mimar), Bünyamin Derman (Y. Mimar)
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor. (Kökte 20221020.xlsx var; muhtemelen ön seçim listesi.)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1ypdFaNFhXz0DIkO6MzAIuZ5-GLWVVMTX
+
+### 2022009 — Konya Alaeddin Tepesi, II. Kılıçarslan Köşkü ve Kazı Alanı Mimari Fikir Projesi Yarışması
+- **İdare:** Konya Büyükşehir Belediyesi  
+- **Tür:** Serbest, ulusal, iki aşamalı mimari fikir projesi yarışması (ekipte mimar, inşaat müh., arkeolog, sanat tarihçisi, peyzaj mimarı zorunlu)
+- **Takvim:** ilan: 2022-07-26; soru_son: 2022-09-05; cevap_ilan: 2022-09-19; a1_teslim: 2022-10-27 17:00; a1_kargo_son: 2022-11-01; a1_juri: 2022-11-11; a1_sonuc: 2022-11-18; a2_teslim: 2023-02-20; a2_kargo_son: 2023-02-24; a2_juri: 2023-03-10; sonuc_ilan: 2023-03-27
+- **Ödüller:** 1: 250.000 TL; 2: 200.000 TL; 3: 150.000 TL; mansiyon: 4 x 100.000 TL
+- **Asli jüri:** Cafer Bozkurt (Y. Müh.-Mimar), Han Tümertekin (Y. Mimar), Nevzat Sayın (Mimar), Dr. Öğr. Üyesi S. Armağan Güleç Korumaz (MO Konya Şube Başkanı), Dr. Öğr. Üyesi Ömer Dabanlı (Y. Müh.-Mimar), Prof. Dr. Nevzat Çevik (Arkeolog), Doç. Dr. Muharrem Çeken (Sanat Tarihçi)
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1E71bBvdYrAlNqlQFhKj9KmgzJHwgKZsC
+
+### 2022005 — İstanbul Senin, Yeşil Alanlarda Sanat Yapıtları Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Park Bahçe ve Yeşil Alanlar Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal, güzel sanat eserleri yarışması (7 ayrı yapıt)
+- **Takvim:** ilan: 2022-04-08; soru_son: 2022-04-25; cevap_ilan: 2022-04-29; teslim: 2022-06-14 17:00; kargo_son: 2022-06-16; juri: 2022-06-24; kolokyum_odul: 2022-07-02
+- **Ödüller:** her_yapit_icin: 1: 50.000 TL, 2: 40.000 TL, 3: 30.000 TL; satin_alma: Toplam 60.000 TL (jüri emrine)
+- **Asli jüri:** Bedri Baykam (Ressam, Jüri Başkanı), Rahmi Aksungur (Heykeltıraş), Ebru Erbaş Gürler (Peyzaj Mimarı), Meriç Hızal (Heykeltıraş), Nevzat Oğuz Özer (Mimar)
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1vD7_3aLEzBYDfshl3nk4ToTo2nCbL0xA
+- _Not: Arşivdeki 2022014_yesil_alanlarda_sanat klasörü bu yarışmanın birebir kopyası (aynı şartname ve soru-yanıt); ayrı yarışma sayılmadı._
