@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **145** · Sonucu arşivde olan: **37**
+Toplam işlenen yarışma: **160** · Sonucu arşivde olan: **38**
 
 
 ## 2026
@@ -1771,3 +1771,139 @@ Toplam işlenen yarışma: **145** · Sonucu arşivde olan: **37**
 - **Ödüller:** 
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Şartname dosyaları bu yıl listelenmedi._
+
+
+## 2013
+
+### 2013025 — Argos Erciyes yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2013021 — MEB yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2013019 — Kemal Kurdaş Anıt Mezarı Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Ad v3 sitesinden._
+
+### 2013018 — Çanakkale Yayın Kulesi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2013017 — Adıyaman yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2013016 — İZKA yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2013014 — Afet konulu yarışma
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2013013 — LÖSEV yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2013011 — Çanakkale Kent Meydanı yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2013009 — Kurbağalıdere Vadisi Fikir Projesi Yarışması
+- **İdare:** Kadıköy Belediyesi  
+- **Tür:** Fikir projesi yarışması
+- **Takvim:** teslim: 2013-09-02; juri: 2013-09-08/10
+- **Ödüller:** 
+- **Asli jüri:** Ersen Gürsel, Nurbin Paker Kahvecioğlu, Murat Tabanlıoğlu, Can Kubin, Firuz Soyuer
+- **Kazananlar:** — Jüri tutanağına göre ödül grubu (sıra no): 30, 33, 34, 41, 48 — dereceler ve müellifler tutanakta yok. Kimlik zarfları 10.09.2013'te açıldı; kimlik tutanağı arşivde bulunamadı.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1NGKRfVSneiGjJKvBh6TRmP6mJWwQGFoA
+- _Not: 60 proje teslim edildi; 44 kimlik zarfı olmadığı için yarışma dışı. Jüri başkanı Ersen Gürsel._
+
+### 2013005 — Gazipaşa yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2013004 — Lüleburgaz Otogar yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2013003 — Avanos köprü yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:**
+  - 1. Ödül (None): Tuna Han Koç, Sıddık Güvendi, Barış Demir, Oya Eskin Güvendi
+  - 2. Ödül (None): Süleyman Akkaş, Nihal Şenkaya Akkaş, Ceren Temel, Birce Kozanlı
+  - 3. Ödül (None): Mehmet Kütükçüoğlu, Ertuğ Uçar, Onur Akın, Tuberk Altuntaş, Caner Bilgin, Mert Velipaşaoğlu, Yiğit Yalgın, Deniz Subaşı, Candan Özatav, Hande Ciğerli
+  - 4. Ödül (None): Zeynep Sezin Sever, Erhan Vural, Ahmet Sinan Dağlıoğlu
+  - 5. Ödül (None): Keremcan Kırılmaz, Rasim Öpöz
+  - 1. Teşvik (None): Alper Ünlü, Ozan Önder Özener, Mehmet Emin Şalgamcıoğlu, Özge Ünlü Demirkuşak, Fulya Menderes, A. Eren Öztürk
+  - 2. Teşvik (None): Selami Kösehan, Okan Karakaş, Benan Dönmez
+  - 3. Teşvik (None): Kemal Serkan Demir, Ece Türkel
+  - 4. Teşvik (None): Korhan Torcu, Hasibe Torcu
+  - 5. Teşvik (None): Fikriye Aslı Yalçın, Gonca Arık, Tuğçe Eren, Begüm Yılmaz
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1NGKRfVSneiGjJKvBh6TRmP6mJWwQGFoA
+- _Not: Yarışma adı klasör adından — şartnameden teyit edilmeli. Teşvik ödüllü yapı öğrenci/fikir yarışması olabileceğini düşündürüyor._
+
+### 2013002 — Cumhuriyet Mahallesi yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
+
+### 2013001 — Borusan yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- _Not: Kısa kayıt: arşivde kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
