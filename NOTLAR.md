@@ -47,3 +47,5 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - Eşleme: `data/v3_eslesme.csv` (arşiv kodu → sitedeki yarisma id). Dört kod sitede farklı numarada: 2022002→2022012, 2022005→2022014, 2022015→2022020, 2024003→2024006.
 - Çalıştırılanlar: `aktar_2020.sql` (11 yarışmaya 26 belge; jüri/ödül sitede vardı), `aktar_2021_2026.sql`, `odul_tutarlari.sql` (boş ödül tutarları; satın almalar hariç).
 - Kurallar: sitede dolu olan alana dokunulmaz; belge/jüri/ödül yalnız sitede hiç yoksa eklenir; arşiv notları `yarismalar.ek_bilgi.arsiv` altında.
+- **Açık kalan (site):** `odul_tutarlari.sql` çalıştırıldı ama sitede ödül tutarları görünmedi (ör. 2026005 Kuşadası). İlk sürüm hiçbir satırı doldurmadı (doldurulan=0, hala_bos=0 → sitedeki ödül tutarları ya 0 ya da satın alma idi). Düzeltilmiş sürüm (0'ları ve satın almaları da dolduran) sonrası da görünmedi; sebep doğrulanmadı. Bakılacaklar: `select derece,tutar from oduller where yarisma_id=1115`, sitenin önbelleği (`worker-onbellek`), `odul_tutarlari` görünümü/kur tablosu.
+- `aktar_2021_2026.sql` çalıştırılıp çalıştırılmadığı teyit edilmedi (sonuç gelmedi).

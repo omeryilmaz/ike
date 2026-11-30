@@ -12,6 +12,10 @@
 - 2021'den 7 yarışma **kısa kayıt** (ad + şartname kopyası; takvim/jüri/ödül okunmadı): 001, 005, 010, 013, 014, 015, 017.
 - 2022003 İzmir Ekonomi şartnamesi görüntü tabanlı → OCR gerekli.
 
+## v3 sitesi
+- 2020 belgeleri, boş takvim tarihleri ve arşiv notları veritabanına yazıldı (`aktar_2020.sql`, 19/19 başarılı).
+- **Açık:** ödül tutarları sitede görünmüyor; `aktar_2021_2026.sql` sonucu teyit edilmedi. Ayrıntı: NOTLAR.md.
+
 ## Senin kararın gereken
 1. ~~Paylaşım izni~~ — **yapıldı:** `yarismalar_paylasim` ve altındaki her şey "bağlantıya sahip herkes görüntüleyebilir". Kök: https://drive.google.com/drive/folders/1OpbuDT0tQOIxoJK9Z0JRl-guowiuRytg
 
