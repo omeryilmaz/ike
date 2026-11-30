@@ -27,8 +27,13 @@ function envOku() {
   return e;
 }
 const env = { ...envOku(), ...process.env };
-const BAGLANTI = env.DIRECT_URL || env.DATABASE_URL;
-if (!BAGLANTI) { console.error('HATA: .env içinde DIRECT_URL veya DATABASE_URL bulunamadı. Betiği v3 proje klasöründe çalıştır.'); process.exit(1); }
+// Öncelik: PGHOST/PGUSER/PGPASSWORD parçaları (şifrede özel karakter olsa da sorunsuz), sonra DIRECT_URL/DATABASE_URL.
+const PARCA = env.PGHOST && env.PGPASSWORD;
+const BAGLANTI = PARCA ? null : (env.DIRECT_URL || env.DATABASE_URL);
+if (!PARCA && !BAGLANTI) { console.error('HATA: PGHOST+PGPASSWORD ya da DATABASE_URL tanımlı değil.'); process.exit(1); }
+if (PARCA) console.log(`Bağlanılıyor: ${env.PGUSER || 'postgres'}@${env.PGHOST}:${env.PGPORT || 5432}/${env.PGDATABASE || 'postgres'}`);
+else { try { const u = new URL(BAGLANTI); console.log(`Bağlanılıyor: ${decodeURIComponent(u.username)}@${u.hostname}:${u.port}${u.pathname}`); }
+       catch { console.error('HATA: DATABASE_URL okunamadı. Şifrede özel karakter varsa PGHOST/PGUSER/PGPASSWORD ile dene.'); process.exit(1); } }
 
 // ---- yardımcılar ----
 const TR = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i', û: 'u' };
@@ -75,7 +80,9 @@ const veri = await (await fetch(VERI_URL)).json();
 const liste = veri.filter(r => !KOD || r.kod === KOD);
 if (!liste.length) { console.error('Kayıt yok:', KOD); process.exit(1); }
 
-const db = new pg.Client({ connectionString: BAGLANTI, ssl: BAGLANTI.includes('localhost') ? false : { rejectUnauthorized: false } });
+const db = new pg.Client(PARCA
+  ? { host: env.PGHOST, port: +(env.PGPORT || 5432), database: env.PGDATABASE || 'postgres', user: env.PGUSER || 'postgres', password: env.PGPASSWORD, ssl: { rejectUnauthorized: false } }
+  : { connectionString: BAGLANTI, ssl: BAGLANTI.includes('localhost') ? false : { rejectUnauthorized: false } });
 await db.connect();
 const q = (s, p) => db.query(s, p).then(r => r.rows);
 const rapor = [];
