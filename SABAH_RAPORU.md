@@ -12,7 +12,7 @@
 - 2022003 İzmir Ekonomi şartnamesi görüntü tabanlı → OCR gerekli.
 
 ## Senin kararın gereken
-1. **Paylaşım izni:** `yarismalar_paylasim` klasörü şu an yalnız sana açık. Siteye gömmek için "bağlantıya sahip herkes görüntüleyebilir" yapayım mı? (Herkese açık bir değişiklik olduğu için sormadan yapmadım.)
+1. ~~Paylaşım izni~~ — **yapıldı:** `yarismalar_paylasim` ve altındaki her şey "bağlantıya sahip herkes görüntüleyebilir". Kök: https://drive.google.com/drive/folders/1OpbuDT0tQOIxoJK9Z0JRl-guowiuRytg
 
 ## Arşivde eksik / hatalı
 - **Sonucu arşivde olmayanlar:** 2026004 Keçiören, 2026005 Kuşadası, 2026006 Muğla, 2026007 Samsun, 2025001 Biga, 2025002 Bursa Setbaşı, 2025005 Trabzon Ortahisar, 2024002 Milas Balavca, 2023002 İzmir Şehir Meclisleri, 2022003, 005, 007, 009, 010, 015, 2021001, 005, 010, 012, 013, 014, 015, 017.
