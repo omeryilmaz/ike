@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **18** · Sonucu arşivde olan: **9**
+Toplam işlenen yarışma: **19** · Sonucu arşivde olan: **9**
 
 
 ## 2026
@@ -274,3 +274,16 @@ Toplam işlenen yarışma: **18** · Sonucu arşivde olan: **9**
   - Satın Alma (19537): Furkan Şanlı (Mimar, ekip temsilcisi), Yunus Emre Görgüç (Mimar), Ezgi Oğur (Mimar), Burak Can Gün (İnşaat Mühendisi)
   - Satın Alma (37068): Mehmet Ziya İmren (Mimar, ekip temsilcisi)
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Iu0nZmNMrU0hPLm1bn81A4_meZeM5-_A
+
+
+## 2022
+
+### 2022015 — Söğüt Tarih ve Doğayla Buluşma-Karşılaşma Alanı Mimari Proje Yarışması
+- **İdare:** TMMOB Mimarlar Odası Bursa Şubesi (Söğüt Belediyesi işbirliğiyle)  
+- **Tür:** Serbest, ulusal, tek aşamalı mimari proje yarışması
+- **Takvim:** ilan: 2022-10-10; soru_son: 2022-11-01; cevap_ilan: 2022-11-08; teslim: 2022-12-15 18:00; kargo_son: 2022-12-19; juri: 2022-12-24; sonuc_ilan: 2022-12-27; kolokyum_odul: Daha sonra duyurulacak
+- **Ödüller:** 1: 100.000 TL; 2: 80.000 TL; 3: 60.000 TL; mansiyon: 3 x 30.000 TL; satin_alma: 40.000 TL
+- **Asli jüri:** Dürrin Süer (Mimar, Jüri Başkanı), Alişan Çırakoğlu (Mimar), Enise Burcu Derinboğaz (Peyzaj Mimarı), Kutlu İnanç Bal (Mimar), Murat Uluğ (Mimar)
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1k5tjpSu1FJ5BVl_YkuoXt4ti73gPt4Wp
+- _Not: 3_rapor içindeki 'Söğüt İlçe Raporu' jüri raporu değil, şartname eki (analiz raporu); paylaşımda 1_sartname'ye konuldu. sogut_sartname.pdf aynı dosyanın kopyası._

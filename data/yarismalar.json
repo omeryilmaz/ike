@@ -3049,5 +3049,91 @@
     "gomme": "https://drive.google.com/file/d/1GsU6BwAhbmS-Ga23EFedh1h4nyhyY8Go/preview"
    }
   ]
+ },
+ {
+  "kod": "2022015",
+  "klasor": "2022015_sogut",
+  "klasor_id": "15kFa7qxZdMPB2670204qZTfaMAWKTLEx",
+  "ad": "Söğüt Tarih ve Doğayla Buluşma-Karşılaşma Alanı Mimari Proje Yarışması",
+  "idare": "TMMOB Mimarlar Odası Bursa Şubesi (Söğüt Belediyesi işbirliğiyle)",
+  "tur": "Serbest, ulusal, tek aşamalı mimari proje yarışması",
+  "yer": "Bilecik, Söğüt, Balaban Mah. 300 ada 8-9-10 parsel ve 301 ada 5 parsel",
+  "takvim": {
+   "ilan": "2022-10-10",
+   "soru_son": "2022-11-01",
+   "cevap_ilan": "2022-11-08",
+   "teslim": "2022-12-15 18:00",
+   "kargo_son": "2022-12-19",
+   "juri": "2022-12-24",
+   "sonuc_ilan": "2022-12-27",
+   "kolokyum_odul": "Daha sonra duyurulacak"
+  },
+  "juri": {
+   "danisman": [
+    "İsmet Sever (Söğüt Belediye Başkanı)",
+    "Fatma Tanrıkulu Özdemir (Söğüt Bld. İmar ve Şehircilik Müdür V.)",
+    "Rahmi Dede (Mimarlar Odası Bursa Şubesi II. Başkanı)",
+    "Necla Özkaplan Yörüklü (Peyzaj Y. Mimarı)",
+    "Faruk Özgökçe (MO Bursa Yarışmalar Komitesi)"
+   ],
+   "asli": [
+    "Dürrin Süer (Mimar, Jüri Başkanı)",
+    "Alişan Çırakoğlu (Mimar)",
+    "Enise Burcu Derinboğaz (Peyzaj Mimarı)",
+    "Kutlu İnanç Bal (Mimar)",
+    "Murat Uluğ (Mimar)"
+   ],
+   "yedek": [
+    "Ahmed İlyas Bilgin (Mimar)",
+    "Abdurrahman Mansur (Mimar)",
+    "Merve Ersoy Mirici (Peyzaj Mimarı)"
+   ],
+   "raportor": [
+    "Berkay Künan (Mimar)",
+    "Gökçecan Polat (Mimar)",
+    "Rukiye Adaşıroğlu (Mimar)",
+    "Serhan Güler (Mimar)"
+   ],
+   "raportor_yardimcisi": [
+    "Seda Nur Yaşar",
+    "Selman Faruk Agavur",
+    "Tarık Dindar"
+   ]
+  },
+  "oduller": {
+   "1": "100.000 TL",
+   "2": "80.000 TL",
+   "3": "60.000 TL",
+   "mansiyon": "3 x 30.000 TL",
+   "satin_alma": "40.000 TL"
+  },
+  "katilim": "Kayıt ücreti 150 TL",
+  "kazananlar": null,
+  "kazananlar_notu": "Arşivde sonuç belgesi yok — eklenmesi gerekiyor.",
+  "kaynak": {
+   "sartname": "16Gt675DsuYorT6GSexuhuXw26knMWRvF"
+  },
+  "notlar": "3_rapor içindeki 'Söğüt İlçe Raporu' jüri raporu değil, şartname eki (analiz raporu); paylaşımda 1_sartname'ye konuldu. sogut_sartname.pdf aynı dosyanın kopyası.",
+  "paylasim": {
+   "klasor": "https://drive.google.com/drive/folders/1k5tjpSu1FJ5BVl_YkuoXt4ti73gPt4Wp",
+   "sartname": "https://drive.google.com/drive/folders/1sibzAoiLg8ocexJfddBr63yrCP2Pjk3l",
+   "soru_yanit": "https://drive.google.com/drive/folders/1JUeqtjA5e_DuUdeSn4B1QPbwfay45tPo",
+   "rapor": "https://drive.google.com/drive/folders/1yVjhDsUHphJcLymJlr7o4NAjIzAw2Yt6",
+   "tutanak": "https://drive.google.com/drive/folders/1HfCAK_jhn8ruRJYE68Sc9UaJXTP6hfLq"
+  },
+  "belgeler": [
+   {
+    "kategori": "1_sartname",
+    "ad": "SÖĞÜT TARİH VE DOĞA İLE BULUŞMA-KARŞILAŞMA ALANI ŞARTNAMESİ.pdf",
+    "goruntule": "https://drive.google.com/file/d/1c05VjfZRCypIXuvzan-VS2pVFAHplkR6/view",
+    "gomme": "https://drive.google.com/file/d/1c05VjfZRCypIXuvzan-VS2pVFAHplkR6/preview"
+   },
+   {
+    "kategori": "1_sartname",
+    "ad": "Söğüt İlçe Raporu.pdf",
+    "goruntule": "https://drive.google.com/file/d/1-T_TZlJHuAkvFhmWXIPeil5qDstCNspL/view",
+    "gomme": "https://drive.google.com/file/d/1-T_TZlJHuAkvFhmWXIPeil5qDstCNspL/preview"
+   }
+  ]
  }
 ]
