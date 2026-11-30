@@ -21,6 +21,7 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2024: 3/3 tamam. Sonuçlu: 001 Hopa, 003 Bodrum Sağlık Vakfı. Sonuçsuz: 002 Milas Balavca.
 - 2023: 2/2 tamam. Sonuçlu: 001 İBB Kültür Sanat Odağı. Sonuçsuz: 002 İzmir Şehir Meclisleri.
 - 2022: 12 klasör, 11 yarışma (2022014 = 2022005'in kopyası). Sonuçlu (isimli): 001 Fatih Topkapı Kaleiçi, 008 Küçükçekmece Lagünü. Sonuç var ama isimsiz (yalnız sıra no): 002 Ankara 100. Yıl Anıtı, 004 100. Yıl Çarşısı. Ödül verilmedi: 006 Edirne. Sonuçsuz: 003 İzmir Ekonomi (şartname görüntü, OCR gerek), 005 Yeşil Alanlarda Sanat, 007 AKM Heykel, 009 Konya, 010 Gebze, 015 Söğüt.
+- 2021: 12 yarışma. Sonuçlu (isimli): 004 Büyükada Fayton Meydanı, 007 Salgınlar ve Sağlık Emekçileri (İBB), 016 Tarsus Şelalesi. Sonuç var ama isimsiz: 003 İBB Sosyal Merkezler (5 alan, 30 derece; yalnız sıra/rumuz). Tam kayıt ama sonuçsuz: 012 Bursa Kent Mobilyaları. Kısa kayıt (yalnız ad + şartname kopyası; takvim/jüri okunmadı): 001 Ankara Sağlık Çalışanlarına Şükran, 005 Gaziantep 100. Yıl Anıtı, 010 Talas Millet Bahçesi, 013 Antakya Köprübaşı, 014 Şanlıurfa Kızılay, 015 Nilüfer Sağlık Çalışanlarına Yapıt, 017 Adana 5 Ocak Parkı. Bu kısa kayıtlarda paylaşım klasöründe yalnız dolu alt klasörler açıldı.
 
 ## Arşivde tespit edilen sorunlar
 - Kullanıcının yerinde açtığı 1_/3_/4_ klasörlerindeki bazı dosyalar yanlış sınıflanmış (zemin etüdü "rapor", yol kotu tutanağı "tutanak" sayılmış). Paylaşım ağacında içeriğe göre düzeltildi.

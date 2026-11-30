@@ -427,6 +427,7 @@ Toplam işlenen yarışma: **41** · Sonucu arşivde olan: **17**
 - **Takvim:** 
 - **Ödüller:** 
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Cly2MMRSv8gi17i9CqEkpIQrRrm-M5BJ
 - _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur). Arşiv klasör adı '15_ocak' ama şartnamede '5 Ocak Parkı'._
 
 ### 2021016 — Tarsus Şelalesi Turizm Tesisleri Mimari Proje Yarışması
@@ -450,6 +451,7 @@ Toplam işlenen yarışma: **41** · Sonucu arşivde olan: **17**
 - **Takvim:** 
 - **Ödüller:** 
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1rb0fvGujC9qM17rhEWmM2tYfUsyJbYDt
 - _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur)._
 
 ### 2021014 — Şanlıurfa Kızılay Meydanı ve Kentsel Tasarım Fikir Yarışması
@@ -458,6 +460,7 @@ Toplam işlenen yarışma: **41** · Sonucu arşivde olan: **17**
 - **Takvim:** 
 - **Ödüller:** 
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/18lm9fQXm153j98y8knistjJcZ_INFwUj
 - _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur)._
 
 ### 2021013 — Antakya Köprübaşı Kent Meydanı ve Yakın Çevresi Kentsel Tasarım Proje Yarışması
@@ -466,6 +469,7 @@ Toplam işlenen yarışma: **41** · Sonucu arşivde olan: **17**
 - **Takvim:** 
 - **Ödüller:** 
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1hDExY2y4PLeybmWnCN9Q6KuDDYpGmE5Q
 - _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur)._
 
 ### 2021012 — Bursa Kent Mobilyaları Tasarım Yarışması
@@ -475,6 +479,7 @@ Toplam işlenen yarışma: **41** · Sonucu arşivde olan: **17**
 - **Ödüller:** 1: 100.000 TL; 2: 60.000 TL; 3: 40.000 TL; mansiyon: 3 x 20.000 TL; satin_alma: Toplam 20.000 TL
 - **Asli jüri:** Prof. Dr. Tülin Vural Arslan (Mimar), Doç. Dr. Gül Sayan Atanur (Peyzaj Mimarı), Doç. Dr. Onur Mengi (Şehir Plancısı), Dr. A. Bülben Yazıcı (Endüstriyel Tasarımcı), Sertaç Ersayın (Y. Endüstriyel Tasarımcı, ETMK Başkanı), Kunter Şekercioğlu (Endüstriyel Tasarımcı), Emel Baş (Y. Endüstriyel Tasarımcı)
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1AmIjxOaSPwbXt40T6_c8s398M0ys4vaC
 - _Not: Güncel şartname (sartname-21_09.pdf) 2021 yıl klasörü kökünde duruyordu. 4_tutanak'taki 'YARIŞMA_KATILIM_TUTANAĞI' boş form (şartname eki)._
 
 ### 2021010 — Talas Millet Bahçesi Proje Yarışması
@@ -483,6 +488,7 @@ Toplam işlenen yarışma: **41** · Sonucu arşivde olan: **17**
 - **Takvim:** 
 - **Ödüller:** 
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1yoUiENE8FDtLZRF--QcpWeOOg39SKV-z
 - _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur). Yarışma adı klasör ve şartname içeriğinden çıkarıldı, doğrulanmalı._
 
 ### 2021007 — Salgınlar ve Sağlık Emekçilerini Anma Mekânı Tasarım Yarışması
@@ -507,6 +513,7 @@ Toplam işlenen yarışma: **41** · Sonucu arşivde olan: **17**
 - **Takvim:** 
 - **Ödüller:** 
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1xL4WUU9DX6f8_wTTE21YnPA3aDvvKFbE
 - _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur)._
 
 ### 2021004 — Büyükada Fayton Meydanı Kentsel Tasarım Yarışması
@@ -571,4 +578,5 @@ Toplam işlenen yarışma: **41** · Sonucu arşivde olan: **17**
 - **Takvim:** 
 - **Ödüller:** 
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Vr_J7p0H3V5eE-Z9NjRMJarJDEA0d9RX
 - _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur)._
