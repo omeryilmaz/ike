@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **25** · Sonucu arşivde olan: **10**
+Toplam işlenen yarışma: **29** · Sonucu arşivde olan: **13**
 
 
 ## 2026
@@ -349,3 +349,71 @@ Toplam işlenen yarışma: **25** · Sonucu arşivde olan: **10**
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1vD7_3aLEzBYDfshl3nk4ToTo2nCbL0xA
 - _Not: Arşivdeki 2022014_yesil_alanlarda_sanat klasörü bu yarışmanın birebir kopyası (aynı şartname ve soru-yanıt); ayrı yarışma sayılmadı._
+
+### 2022004 — 100. Yıl Çarşısı ve Yakın Çevresi Fikir Projesi Yarışması
+- **İdare:** Ankara Büyükşehir Belediyesi, Kültür ve Tabiat Varlıkları Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal, tek kademeli fikir projesi yarışması (Yarışmayla Ankara programı)
+- **Takvim:** ilan: 2022-02-15; soru_son: 2022-03-03 23:59; cevap_ilan: 2022-03-10; teslim: 2022-05-10 18:00 (dijital 23:59); kargo_son: 2022-05-12 17:00; juri: 2022-05-14/18
+- **Ödüller:** esdeger_odul: 3 x 100.000 TL; esdeger_mansiyon: 5 x 50.000 TL
+- **Asli jüri:** Hasan Özbay (Mimar, Jüri Başkanı), A. Güliz Bilgin Altınöz (Mimar), Ali Cengizkan (Mimar), Belemir Dalokay (Peyzaj Mimarı), Erdal Sorgucu (Mimar), Yakup Hazan (Mimar), Yavuz Özkaya (Mimar)
+- **Kazananlar:**
+  - Eşdeğer Ödül (None): 
+  - Eşdeğer Ödül (None): 
+  - Eşdeğer Ödül (None): 
+  - Eşdeğer Mansiyon (None): 
+  - Eşdeğer Mansiyon (None): 
+  - Eşdeğer Mansiyon (None): 
+  - Eşdeğer Mansiyon (None): 
+  - Eşdeğer Mansiyon (None): 
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1MbUdDdwdlxZW-bREq4p8LJiuxYlnBeX3
+- _Not: 3_rapor içindeki 'şpo-ulus raporu', 'JEORADAR RAPORU', 'ULUS_KAIP_ARASTIRMA_RAPORU' şartname ekleri; paylaşımda kopyalanmadı (KAIP 246 MB)._
+
+### 2022003 — İzmir Ekonomi Üniversitesi Güzelbahçe Yerleşkesi Mimari Proje Yarışması
+- **İdare:** İzmir Ticaret Odası Eğitim ve Sağlık Vakfı / İzmir Ekonomi Üniversitesi  
+- **Tür:** Serbest, ulusal, tek aşamalı mimari proje yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1i0Fa-PW_dl0q8xH7-zFTOU28p1H7VWej
+- _Not: Şartnamenin madde içerikleri görüntü olarak gömülü; metin çıkmadı (takvim/jüri/ödül için OCR gerekli)._
+
+### 2022002 — 2023 Cumhuriyet'in 100. Yılı Anıtı Fikir Projesi Yarışması
+- **İdare:** Ankara Büyükşehir Belediyesi, Kültür ve Tabiat Varlıkları Dairesi Başkanlığı  
+- **Tür:** Serbest, ulusal, tek kademeli fikir projesi yarışması (ekipte mimar, heykeltıraş, şehir plancısı, peyzaj mimarı zorunlu)
+- **Takvim:** ilan: 2022-02-14; soru_son: 2022-03-09 17:00; cevap_ilan: 2022-03-18; teslim: 2022-06-01 17:00; kargo_son: 2022-06-03 17:00; juri: 2022-06-11/12; kolokyum_odul: 2022-06-25
+- **Ödüller:** 1: 200.000 TL; 2: 120.000 TL; 3: 80.000 TL; mansiyon: 5 x 25.000 TL; satin_alma: Toplam 50.000 TL
+- **Asli jüri:** Prof. Dr. Suha Özkan (Mimar, Jüri Başkanı), Ömer Selçuk Baz (Mimar), Doç. Osman Mete Demirbaş (Heykeltıraş), Prof. Dr. Adile Nejdet Jale Erzen (Sanat Tarihçisi), Dr. Oktan Nalbantoğlu (Peyzaj Mimarı), Doç. Seval Şener (Heykeltıraş), Metin Yurdanur (Heykeltıraş) — değerlendirmede yerine Mihrişah Bora Türkkan asli üye olarak imzaladı
+- **Kazananlar:**
+  - 1. Ödül (None): 
+  - 2. Ödül (None): 
+  - 3. Ödül (None): 
+  - 1. Mansiyon (None): 
+  - 2. Mansiyon (None): 
+  - 3. Mansiyon (None): 
+  - 4. Mansiyon (None): 
+  - 5. Mansiyon (None): 
+  - Satın Alma (None): 
+  - Satın Alma (None): 
+  - Satın Alma (None): 
+  - Satın Alma (None): 
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1x5x9Am1mKuhcyc28TMZ_sC1-xnY_ZN_-
+
+### 2022001 — İstanbul Kara Surları Topkapı Kaleiçi Meydanı Kentsel Tasarım Yarışması
+- **İdare:** Fatih Belediyesi, Plan ve Proje Müdürlüğü  
+- **Tür:** Serbest, ulusal, tek kademeli kentsel tasarım proje yarışması (ekipte şehir plancısı, mimar, peyzaj mimarı zorunlu)
+- **Takvim:** ilan: 2022-01-10; soru_son: 2022-02-02; cevap_ilan: 2022-02-10; teslim: 2022-05-10 17:00; kargo_son: 2022-05-12; juri: 2022-05-21; sonuc_ilan: 2022-06-06; kolokyum_odul: 2022-06-12
+- **Ödüller:** 1: 125.000 TL; 2: 100.000 TL; 3: 80.000 TL; esdeger_mansiyon: 3 x 40.000 TL; satin_alma: Toplam 40.000 TL
+- **Asli jüri:** Zekiye Yenen (Mimar, Şehir Plancı, Jüri Başkanı), Deniz Aslan (Mimar), Nilüfer Kart Aktaş (Peyzaj Mimarı, Sosyolog), Uğur İnan (Şehir Plancı), Yüksel Demir (Mimar)
+- **Kazananlar:**
+  - 1. Ödül (94721): M. Batu Kepekcioğlu (Mimar, Dr., Ekip Temsilcisi), Tayfun Salihoğlu (Şehir ve Bölge Plancısı, Doç. Dr.), Ecem Çalışkan (Mimar), Emre Söylemez (Şehir ve Bölge Plancısı), Neslihan Atakan (Peyzaj Mimarı), Doğa Dinemis Aman (Peyzaj Mimarı, Dr.), Neslişah Kesici (Şehir ve Bölge Plancısı), Burcu Soygüzeloğlu (Şehir ve Bölge Plancısı), Selen Öztürk (Şehir ve Bölge Plancısı), Erkan Akan (Mimar), Araf Öykü Türken (Mimar), Ayşe Şeyma Çelebi (Şehir ve Bölge Plancısı, Mimar), Tuba Ölmez (Mimar), Furkan Özşafak (Şehir ve Bölge Plancısı), Selin Aslan (Şehir ve Bölge Plancısı), Damla Silahsızoğlu (Şehir ve Bölge Plancısı), Ceyda Kiraz (Şehir ve Bölge Plancısı), Nihan Balkan (Şehir ve Bölge Plancısı), Abdullah Ömer Akman (Peyzaj Mimarı), Dilek Arık (Mimar), Didem İçen (Mimar)
+  - 2. Ödül (30187): Ozan Yalçın (Mimar, Ekip Temsilcisi), Bulut Bora (Mimar), Hazal Pehlivan (Şehir Plancısı), Nurefşan Kutlu (Peyzaj Mimarı)
+  - 3. Ödül (75621): Emre Kul (Peyzaj Mimarı, Ekip Temsilcisi), Dr. Doruk Görkem Özkan (Peyzaj Mimarı), Sinem Dedeoğlu Özkan (Y. Şehir Plancısı), Selçuk Özkaya (Peyzaj Mimarı), Burcu Bayık (Mimar)
+  - Eşdeğer Mansiyon (73192): İbrahim Özvarış (Şehir Plancısı-Mimar, Ekip Temsilcisi), Nur Dilan Özdemir (Mimar), Merve Yamak (Peyzaj Mimarı)
+  - Eşdeğer Mansiyon (47381): Tuğba Ashi (Mimar, Ekip Temsilcisi), Merve Gülistan Artar (Şehir Plancısı), Mustafa Safa Bozkuş (Mimar), Rumeysa Leventoğlu (Mimar), Elif Yurtkuran Pense (Peyzaj Mimarı)
+  - Eşdeğer Mansiyon (14237): Yrd. Doç. Dr. A. Oktan Nalbantoğlu (Peyzaj Y. Mimarı, Ekip Temsilcisi), Ferdi İnanlı (Peyzaj Y. Mimarı), Öğr. Gör. Dr. Cem Korkmaz (Y. Mimar), Burak Baş (Peyzaj Mimarı), Aybüke Tufan (Şehir Plancısı), Hasan Sertan Öksüz (Mimar)
+  - Satın Alma (61380): Şeyma Köse Ateş (Mimar, Ekip Temsilcisi), Abdullah Ateş (Mimar), Beyza Nur Kesgin (Mimar), Doç. Dr. Sertaç Güngör (Peyzaj Mimarı), Nezire Bal (Şehir Plancısı)
+  - Satın Alma (17980): Sıddık Güvendi (Mimar, Ekip Temsilcisi), Cihan Sevindik (Mimar), Merve Yavuz (Peyzaj Mimarı), Özge Müberra Akyüz (Şehir Plancısı)
+  - Satın Alma (27391): Gülay Didir (Mimar, Ekip Temsilcisi), Peker Ayan (Mimar), Simay Çağ (Mimar), Bilge Kobak (Peyzaj Mimarı), Şevval Cefik (Şehir Plancısı), Ece Güven (Şehir Plancısı)
+  - Satın Alma (68473): Aynur Uzdu (Mimar, Ekip Temsilcisi), Feyza Çınar (Mimar), Sadiye Gülgün Atalay (Peyzaj Mimarı), Halenur Ballısoy (Şehir Plancısı)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1dv8NejH90lXbzYXn5SvfRBwCuMS7ckag
+- _Not: Arşiv klasör adı '2022001_fatih' (genel); belgelerden yarışma adı tespit edildi._
