@@ -11,7 +11,7 @@ KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 veri = json.load(open(os.path.join(KOK, 'data/yarismalar.json'), encoding='utf-8'))
 os.makedirs(os.path.join(KOK, 'sql'), exist_ok=True)
 
-MESLEK = re.compile(r'mimar|plancı|mühendis|müh\\.|heykel|sanat|tasarım|restorat|arkeolog|tarihç|sosyolog|psikolog|biyolog|ekolog|ressam|grafik|yazar|küratör|öğrenci|uzman|danışman|akademisyen|ekonomist|hukukçu|avukat|fotoğraf', re.I)
+MESLEK = re.compile(r'mimar|plancı|mühendis|müh\.|heykel|sanat|tasarım|restorat|arkeolog|tarihç|sosyolog|psikolog|biyolog|ekolog|ressam|grafik|yazar|küratör|öğrenci|uzman|danışman|akademisyen|ekonomist|hukukçu|avukat|fotoğraf', re.I)
 UNVAN = re.compile(r'^((Prof\.|Doç\.|Dr\.|Yrd\.|Öğr\.|Gör\.|Av\.|Arş\.)\s*)+')
 def kisi(metin):
     m = re.match(r'^(.*?)\s*(?:\((.*)\))?\s*$', metin)
