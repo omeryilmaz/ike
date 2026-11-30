@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **33** · Sonucu arşivde olan: **17**
+Toplam işlenen yarışma: **41** · Sonucu arşivde olan: **17**
 
 
 ## 2026
@@ -421,6 +421,14 @@ Toplam işlenen yarışma: **33** · Sonucu arşivde olan: **17**
 
 ## 2021
 
+### 2021017 — Adana'nın Kurtuluşunun 100. Yılı — Geleceğe Dönük Yüzümüz 5 Ocak Parkı ve Yakın Çevresi Kentsel Tasarım Yarışması
+- **İdare:** Adana Büyükşehir Belediyesi  
+- **Tür:** Kentsel tasarım yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur). Arşiv klasör adı '15_ocak' ama şartnamede '5 Ocak Parkı'._
+
 ### 2021016 — Tarsus Şelalesi Turizm Tesisleri Mimari Proje Yarışması
 - **İdare:** Mersin Büyükşehir Belediyesi, Etüt ve Projeler Dairesi Başkanlığı  
 - **Tür:** Serbest, ulusal, tek kademeli mimari proje yarışması
@@ -435,6 +443,47 @@ Toplam işlenen yarışma: **33** · Sonucu arşivde olan: **17**
   - Eşdeğer Mansiyon (17532): C. Kumru Alpaydın Altınkök (Mimar, Ekip Temsilcisi), Türker Kesiktaş (Mimar), U. Baran Gökgöz (Mimar), Gülay Erdivan (Peyzaj Mimarı)
   - Eşdeğer Mansiyon (87290): Neslinaz Aksu (Mimar-Peyzaj Mimarı, Ekip Temsilcisi), Ezgi Başar (Mimar), Zehra Aksu (Mimar)
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Rdx7TEtGlHy-UtXgICOEG2DV2prXwG8e
+
+### 2021015 — Sağlık Çalışanlarına Adanmış Bir Yapıt Yarışması
+- **İdare:** Nilüfer Belediyesi (Bursa)  
+- **Tür:** Güzel sanat eseri yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur)._
+
+### 2021014 — Şanlıurfa Kızılay Meydanı ve Kentsel Tasarım Fikir Yarışması
+- **İdare:** Şanlıurfa Büyükşehir Belediyesi  
+- **Tür:** Fikir yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur)._
+
+### 2021013 — Antakya Köprübaşı Kent Meydanı ve Yakın Çevresi Kentsel Tasarım Proje Yarışması
+- **İdare:** Antakya Belediyesi  
+- **Tür:** Kentsel tasarım proje yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur)._
+
+### 2021012 — Bursa Kent Mobilyaları Tasarım Yarışması
+- **İdare:** Bursa Büyükşehir Belediyesi, Deprem Risk Yönetimi ve Kentsel İyileştirme Dairesi Başkanlığı, Kentsel Tasarım Şube Müdürlüğü  
+- **Tür:** Ulusal, serbest, tek aşamalı tasarım yarışması
+- **Takvim:** ilan: 2021-06-21; soru_son: 2021-07-12 17:00; cevap_ilan: 2021-07-27; teslim: 2021-09-22 17:00; kargo_son: 2021-09-24 17:00; juri: 2021-10-04; sonuc_ilan: 2021-10-19
+- **Ödüller:** 1: 100.000 TL; 2: 60.000 TL; 3: 40.000 TL; mansiyon: 3 x 20.000 TL; satin_alma: Toplam 20.000 TL
+- **Asli jüri:** Prof. Dr. Tülin Vural Arslan (Mimar), Doç. Dr. Gül Sayan Atanur (Peyzaj Mimarı), Doç. Dr. Onur Mengi (Şehir Plancısı), Dr. A. Bülben Yazıcı (Endüstriyel Tasarımcı), Sertaç Ersayın (Y. Endüstriyel Tasarımcı, ETMK Başkanı), Kunter Şekercioğlu (Endüstriyel Tasarımcı), Emel Baş (Y. Endüstriyel Tasarımcı)
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- _Not: Güncel şartname (sartname-21_09.pdf) 2021 yıl klasörü kökünde duruyordu. 4_tutanak'taki 'YARIŞMA_KATILIM_TUTANAĞI' boş form (şartname eki)._
+
+### 2021010 — Talas Millet Bahçesi Proje Yarışması
+- **İdare:** Talas Belediyesi (Kayseri)  
+- **Tür:** 
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur). Yarışma adı klasör ve şartname içeriğinden çıkarıldı, doğrulanmalı._
 
 ### 2021007 — Salgınlar ve Sağlık Emekçilerini Anma Mekânı Tasarım Yarışması
 - **İdare:** İstanbul Büyükşehir Belediyesi, Park, Bahçe ve Yeşil Alanlar Dairesi Başkanlığı  
@@ -451,6 +500,14 @@ Toplam işlenen yarışma: **33** · Sonucu arşivde olan: **17**
   - 3. Mansiyon (27149): Hakan Tüzün Şengün (Mimar, Ekip Temsilcisi), Seda Kurt Şengün (Peyzaj Mimarı)
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Ef8Vq6BifBeiQGRnbeBNlhUQ0tBqF3G7
 - _Not: 3. Ödül yardımcı listesi (20+ kişi) tutanakta; kısalık için kayda alınmadı. 1 sıra no'lu proje kimlik belirten ifade nedeniyle yarışma dışı._
+
+### 2021005 — 25 Aralık 2021 Gaziantep'in Kurtuluşunun 100. Yılında Kahramanlarımızın Anılması İçin Anıt ve Çevre Düzenlemesi Proje Yarışması
+- **İdare:** Gaziantep Büyükşehir Belediyesi  
+- **Tür:** 
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur)._
 
 ### 2021004 — Büyükada Fayton Meydanı Kentsel Tasarım Yarışması
 - **İdare:** İstanbul Büyükşehir Belediyesi, Etüd ve Projeler Daire Başkanlığı  
@@ -507,3 +564,11 @@ Toplam işlenen yarışma: **33** · Sonucu arşivde olan: **17**
   - Pendik — 3. Mansiyon (35207): 
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1nQDcMXq7blQd_kHK5owHr2rdEHHW-RIH
 - _Not: Jüri üyelerinin unvanları tutanakta yok; şartnameden tamamlanmalı._
+
+### 2021001 — Sağlık Çalışanlarına Şükran ve Anma Mekânı Proje Yarışması
+- **İdare:** Ankara Büyükşehir Belediyesi  
+- **Tür:** 
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
+- _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur)._

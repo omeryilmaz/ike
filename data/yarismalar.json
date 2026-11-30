@@ -4511,6 +4511,31 @@
   ]
  },
  {
+  "kod": "2021017",
+  "klasor": "2021017_adana_15_ocak",
+  "klasor_id": "1MLoE_tnXUBprwEkfnVIGlyxleXw3LRW2",
+  "ad": "Adana'nın Kurtuluşunun 100. Yılı — Geleceğe Dönük Yüzümüz 5 Ocak Parkı ve Yakın Çevresi Kentsel Tasarım Yarışması",
+  "idare": "Adana Büyükşehir Belediyesi",
+  "tur": "Kentsel tasarım yarışması",
+  "yer": "Adana — 5 Ocak Parkı ve yakın çevresi",
+  "takvim": {},
+  "juri": {
+   "danisman": [],
+   "asli": [],
+   "yedek": [],
+   "raportor": [],
+   "raportor_yardimcisi": []
+  },
+  "oduller": {},
+  "kazananlar": null,
+  "kazananlar_notu": "Arşivde sonuç belgesi yok — eklenmesi gerekiyor.",
+  "kaynak": {
+   "sartname": "1MM7JJkMF2WmIt9DarTXjwlLTpSprzWDz"
+  },
+  "notlar": "Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur). Arşiv klasör adı '15_ocak' ama şartnamede '5 Ocak Parkı'.",
+  "belgeler": []
+ },
+ {
   "kod": "2021016",
   "klasor": "2021016_tarsus_selalesi",
   "klasor_id": "1Kf9eq8p_oM-ld5TfMCezH1qkHqrLnvfj",
@@ -4721,6 +4746,179 @@
     "gomme": "https://drive.google.com/file/d/1GHTVdwYvvmkNaajgz4u-6C15_D4YLQWY/preview"
    }
   ]
+ },
+ {
+  "kod": "2021015",
+  "klasor": "2021015_nilufer_saglik_aniti",
+  "klasor_id": "1Tt4mmH0Zz1ClQ87YcHkJZkqVJsXoIb_i",
+  "ad": "Sağlık Çalışanlarına Adanmış Bir Yapıt Yarışması",
+  "idare": "Nilüfer Belediyesi (Bursa)",
+  "tur": "Güzel sanat eseri yarışması",
+  "yer": "Bursa, Nilüfer",
+  "takvim": {},
+  "juri": {
+   "danisman": [],
+   "asli": [],
+   "yedek": [],
+   "raportor": [],
+   "raportor_yardimcisi": []
+  },
+  "oduller": {},
+  "kazananlar": null,
+  "kazananlar_notu": "Arşivde sonuç belgesi yok — eklenmesi gerekiyor.",
+  "kaynak": {
+   "sartname": "1TvcUxCeaWwB2tXoR9eZfXPBppPTzPc1Y",
+   "soru_yanit": "1TvSXYqiffZW8ur879bD-bzKSwwNcCGgR",
+   "juri": "1Tw22LYMgc5QV2oXf0-K59-sLR10cm6ul"
+  },
+  "notlar": "Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur).",
+  "belgeler": []
+ },
+ {
+  "kod": "2021014",
+  "klasor": "2021014_sanliurfa_kizilay",
+  "klasor_id": "14w6OYoGCiy8Jyxi8l7gdB5qIyZtUBak9",
+  "ad": "Şanlıurfa Kızılay Meydanı ve Kentsel Tasarım Fikir Yarışması",
+  "idare": "Şanlıurfa Büyükşehir Belediyesi",
+  "tur": "Fikir yarışması",
+  "yer": "Şanlıurfa — Kızılay Meydanı",
+  "takvim": {},
+  "juri": {
+   "danisman": [],
+   "asli": [],
+   "yedek": [],
+   "raportor": [],
+   "raportor_yardimcisi": []
+  },
+  "oduller": {},
+  "kazananlar": null,
+  "kazananlar_notu": "Arşivde sonuç belgesi yok — eklenmesi gerekiyor.",
+  "kaynak": {
+   "sartname": "14wyLHXVTHA5b8bxbXh4q-TkIzxpHzxDD"
+  },
+  "notlar": "Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur).",
+  "belgeler": []
+ },
+ {
+  "kod": "2021013",
+  "klasor": "2021013_antakya_koprubasi",
+  "klasor_id": "1jWA4DuDB9kYGNv8Mpe4shkA4XgEL8214",
+  "ad": "Antakya Köprübaşı Kent Meydanı ve Yakın Çevresi Kentsel Tasarım Proje Yarışması",
+  "idare": "Antakya Belediyesi",
+  "tur": "Kentsel tasarım proje yarışması",
+  "yer": "Hatay, Antakya — Köprübaşı",
+  "takvim": {},
+  "juri": {
+   "danisman": [],
+   "asli": [],
+   "yedek": [],
+   "raportor": [],
+   "raportor_yardimcisi": []
+  },
+  "oduller": {},
+  "kazananlar": null,
+  "kazananlar_notu": "Arşivde sonuç belgesi yok — eklenmesi gerekiyor.",
+  "kaynak": {
+   "sartname": "1lBs7VV44V8my2DuhO1jVoIv3qNE6iw69"
+  },
+  "notlar": "Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur).",
+  "belgeler": []
+ },
+ {
+  "kod": "2021012",
+  "klasor": "2021012_bursa_kent_mobilyalari",
+  "klasor_id": "1jPOIttkuVVWIH_rSioXSGHbAdy1DkpNu",
+  "ad": "Bursa Kent Mobilyaları Tasarım Yarışması",
+  "idare": "Bursa Büyükşehir Belediyesi, Deprem Risk Yönetimi ve Kentsel İyileştirme Dairesi Başkanlığı, Kentsel Tasarım Şube Müdürlüğü",
+  "tur": "Ulusal, serbest, tek aşamalı tasarım yarışması",
+  "yer": "Bursa — kent geneli dış mekânlar",
+  "takvim": {
+   "ilan": "2021-06-21",
+   "soru_son": "2021-07-12 17:00",
+   "cevap_ilan": "2021-07-27",
+   "teslim": "2021-09-22 17:00",
+   "kargo_son": "2021-09-24 17:00",
+   "juri": "2021-10-04",
+   "sonuc_ilan": "2021-10-19"
+  },
+  "juri": {
+   "danisman": [
+    "Kübra Güzelsesli (Y. Mimar, BBB Kentsel Tasarım Şube Müdürü)",
+    "Yükseler Göktaş (İnşaat Müh., BBB Kent Estetiği Şube Müdürü)",
+    "Merve Ekmekçi (Mimar, BBB Meclis Üyesi)",
+    "Dr. Doğan Yavaş (Sanat Tarihçi)",
+    "Necla Yörüklü (Y. Peyzaj Mimarı, PMO Bursa Şube Başkanı)",
+    "Kenan Erdinç (Y. Endüstriyel Tasarımcı)",
+    "Veysel Kapçak (Öğr. Üyesi)"
+   ],
+   "asli": [
+    "Prof. Dr. Tülin Vural Arslan (Mimar)",
+    "Doç. Dr. Gül Sayan Atanur (Peyzaj Mimarı)",
+    "Doç. Dr. Onur Mengi (Şehir Plancısı)",
+    "Dr. A. Bülben Yazıcı (Endüstriyel Tasarımcı)",
+    "Sertaç Ersayın (Y. Endüstriyel Tasarımcı, ETMK Başkanı)",
+    "Kunter Şekercioğlu (Endüstriyel Tasarımcı)",
+    "Emel Baş (Y. Endüstriyel Tasarımcı)"
+   ],
+   "yedek": [
+    "Haluk Seyrek (Y. Endüstriyel Tasarımcı)",
+    "İsa Eren Akbıyık (Y. Peyzaj Mimarı)",
+    "Prof. Dr. Deniz Özkut (Mimar)",
+    "Ayşegül Vural (Y. Endüstriyel Tasarımcı)"
+   ],
+   "raportor": [
+    "İlkay Aslan (Mimar)",
+    "Nergis Yıldırım (Y. Kentsel Tasarımcı, Peyzaj Mimarı)"
+   ],
+   "raportor_yardimcisi": [
+    "M. Bünyamin Uğur (Y. Mimar)",
+    "Zehra Erman (Mimar)",
+    "Ayşe Kaya (Şehir Plancısı)"
+   ]
+  },
+  "oduller": {
+   "1": "100.000 TL",
+   "2": "60.000 TL",
+   "3": "40.000 TL",
+   "mansiyon": "3 x 20.000 TL",
+   "satin_alma": "Toplam 20.000 TL"
+  },
+  "katilim": "Kayıt 50 TL",
+  "kazananlar": null,
+  "kazananlar_notu": "Arşivde sonuç belgesi yok — eklenmesi gerekiyor.",
+  "kaynak": {
+   "sartname": "1lxQv6w5oX5rPPxQPgjArmNdFt-8vJRUC",
+   "sartname_guncel": "1X1iQ8p0Ywvx4nJxkxWDf9CvnKiFLcAyb"
+  },
+  "notlar": "Güncel şartname (sartname-21_09.pdf) 2021 yıl klasörü kökünde duruyordu. 4_tutanak'taki 'YARIŞMA_KATILIM_TUTANAĞI' boş form (şartname eki).",
+  "belgeler": []
+ },
+ {
+  "kod": "2021010",
+  "klasor": "2021010_talas_millet_bahcesi",
+  "klasor_id": "1SW1oG0BLs_qbNJw0A7YDlA0S1OlRzXJb",
+  "ad": "Talas Millet Bahçesi Proje Yarışması",
+  "idare": "Talas Belediyesi (Kayseri)",
+  "tur": "",
+  "yer": "Kayseri, Talas (eski İl Jandarma Komutanlığı alanı)",
+  "takvim": {},
+  "juri": {
+   "danisman": [],
+   "asli": [],
+   "yedek": [],
+   "raportor": [],
+   "raportor_yardimcisi": []
+  },
+  "oduller": {},
+  "kazananlar": null,
+  "kazananlar_notu": "Arşivde sonuç belgesi yok — eklenmesi gerekiyor.",
+  "kaynak": {
+   "sartname": "1T53tsZITciTZGL7AltB18_w86lczNw2H",
+   "sartname_ekleri": "1TBi76fEn7Dd0KSPJucZ1WifgJ23RQvoK",
+   "soru_yanit": "1SxBcj-hsoApv--Ci8DFjdQdfFrwtSAFw"
+  },
+  "notlar": "Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur). Yarışma adı klasör ve şartname içeriğinden çıkarıldı, doğrulanmalı.",
+  "belgeler": []
  },
  {
   "kod": "2021007",
@@ -4950,6 +5148,31 @@
     "gomme": "https://drive.google.com/file/d/1FWA6cBtBgRfYq0IqOOlW27J7vSPoqPBy/preview"
    }
   ]
+ },
+ {
+  "kod": "2021005",
+  "klasor": "2021005_gaziantep",
+  "klasor_id": "1kYsNDHcyd6RiwXOoQ7i6bIh0SdN-WLc7",
+  "ad": "25 Aralık 2021 Gaziantep'in Kurtuluşunun 100. Yılında Kahramanlarımızın Anılması İçin Anıt ve Çevre Düzenlemesi Proje Yarışması",
+  "idare": "Gaziantep Büyükşehir Belediyesi",
+  "tur": "",
+  "yer": "Gaziantep",
+  "takvim": {},
+  "juri": {
+   "danisman": [],
+   "asli": [],
+   "yedek": [],
+   "raportor": [],
+   "raportor_yardimcisi": []
+  },
+  "oduller": {},
+  "kazananlar": null,
+  "kazananlar_notu": "Arşivde sonuç belgesi yok — eklenmesi gerekiyor.",
+  "kaynak": {
+   "sartname": "18tDAo25waw4xqxTmRvfnWcl8j1KZc_uv"
+  },
+  "notlar": "Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur).",
+  "belgeler": []
  },
  {
   "kod": "2021004",
@@ -5505,5 +5728,30 @@
     "gomme": "https://drive.google.com/file/d/1_2jjcyo9p-Fxsaal6HCmRw_ltrbHI1uL/preview"
    }
   ]
+ },
+ {
+  "kod": "2021001",
+  "klasor": "2021001_ankara_saglik",
+  "klasor_id": "1Sni8jM66mObj4T5uVGjRPPHZISfhTjBk",
+  "ad": "Sağlık Çalışanlarına Şükran ve Anma Mekânı Proje Yarışması",
+  "idare": "Ankara Büyükşehir Belediyesi",
+  "tur": "",
+  "yer": "Ankara",
+  "takvim": {},
+  "juri": {
+   "danisman": [],
+   "asli": [],
+   "yedek": [],
+   "raportor": [],
+   "raportor_yardimcisi": []
+  },
+  "oduller": {},
+  "kazananlar": null,
+  "kazananlar_notu": "Arşivde sonuç belgesi yok — eklenmesi gerekiyor.",
+  "kaynak": {
+   "sartname": "1LApk_LlR44019987TktF7EarM1u3tUVK"
+  },
+  "notlar": "Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur).",
+  "belgeler": []
  }
 ]
