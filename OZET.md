@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **75**
+Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **80**
 
 
 ## 2026
@@ -3536,26 +3536,52 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **75**
 ### 1985007 — Ankara Polis Akademisi Kampüsü Mimari Proje Yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** teslim: 1985-06-10; juri: 1985-06-24/25
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Enis Kortan (Prof., Jüri Başkanı), Affan Kırımlı, Affan Yatman, Murat Artu, Müslim Karakayalı
+- **Kazananlar:**
+  - 1. Ödül (17435): Edip Önder Us, Merih Karaaslan, Nuran Karaaslan
+  - 2. Ödül (54321): Orhan Genç, N. Kurtuluş Konur
+  - 3. Ödül (16185): Cem Açıkkol
+  - 1. Mansiyon (34567): Haldun Sunal, Ali Uğur Tunçay
+  - 2. Mansiyon (10511): Mustafa Aytöre, Hayri Anamurluoğlu
+  - 3. Mansiyon (69867): Arif Nafiz Aköz, İsmail Erdoğmuş
+  - 4. Mansiyon (36185): Ayşe Bayoğlu, Osman Ümit Sirel, Erkan Bıçak
+  - 5. Mansiyon (21108): Jülide Dikmen, M. Nedim Dikmen
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1985006 — Ankara Kenti Altınpark Düzenlemesi Proje Yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** sonuc: 1985-06-07
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Orhan Alsaç (Jüri Başkanı), Ahmet Uzel, Özcan Altaban
+- **Kazananlar:**
+  - 1. Derece (37245): Öner Tokcan, Hulusi İ. Gönül, A. Kader Tokcan (okuma belirsiz)
+  - Derece (sırası belirsiz) (14327): Özgür Ecevit, Cem Güneyli
+  - 4. Derece (47589): Fatih Gorbon, Zehra Kaya Dinçer, Süha Durukan
+  - 5. Derece (60029): Hasan Özbay, A. Tamer Başbuğ
+  - Mansiyon (12312): Ümit Asutay
+  - Mansiyon (07549): Özkan Elgin
+  - Mansiyon (None): Togrul Derves, M. Adnan Ohal, Kaya Aksel
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1985005 — Ankara Gölbaşı Polis Okulu Ek Tesisleri Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** T.C. Emniyet Genel Müdürlüğü / Bayındırlık ve İskan Bakanlığı (teyit edilmedi)  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** teslim: 1986-01-17; juri: 1986-01-30/02-01
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Mustafa Aslan Aslaner (Jüri Başkanı), Sezar Aygen, Gülay Andaç, Ziya Tanalı, Hilmi Bayazıt
+- **Kazananlar:**
+  - 1. Ödül (64707): Mustafa Aytöre, Hayri Anamurluoğlu
+  - 2. Ödül (62750): Şükrü Ünal
+  - 3. Ödül (84223): Yusuf Dino
+  - 1. Mansiyon (60186): Nuran Karaaslan, Merih Karaaslan
+  - 2. Mansiyon (57500): H. Serdar Gürol, Emine Eken, Başol Tosun
+  - 3. Mansiyon (61285): Sirel (ad okunamadı), Sirel (ad okunamadı)
+  - 4. Mansiyon (17186): Melih Baturalp, Ahmet Epikman
+  - 5. Mansiyon (36353): Selçuk Uysal (okuma belirsiz)
+- _Not: Jüri Ocak–Şubat 1986'da toplandı._
 
 
 ## 1984
@@ -3569,12 +3595,24 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **75**
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1984023 — Bolu 275 Yataklı Devlet Hastanesi Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** T.C. Bayındırlık ve İskan Bakanlığı  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1985-02-18/20
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Niyazi Duranay (Jüri Başkanı), M. Aslan Aslaner, Hasan Alkım, İhsan Onrat, Nişan Yaubyan
+- **Kazananlar:**
+  - 1. Ödül (50027): Erdal Sorgucu, Hasan Özbay, A. Tamer Başbuğ
+  - 2. Ödül (92876): Kemal Çorapçıoğlu, Hüsnü Birecikli, Erkan Bıçak
+  - 3. Ödül (28185): Cem Açıkkol
+  - 1. Mansiyon (77741): Sinan Şenil, Hadi Diler
+  - 2. Mansiyon (77810): Refik Şenvardar, Cengiz Bayülgen, Gönül Bayülgen, Ümit Coşkun
+  - 3. Mansiyon (19680): İ. Yalçın İleri, R. Behçet Ökte
+  - 4. Mansiyon (25737): Şükrü Ünal, M. Timur Özkan
+  - 5. Mansiyon (73290): Enis Faik Arcan, Osman Ümit Sirel
+  - 1. Satın Alma (52634): Mehmet Altuntaş, Ünal Tümer
+  - 2. Satın Alma (42472): Çiçek Tuncer, Ebubekir Özmert
+  - 3. Satın Alma (12679): İsmail Turhan Erdem (okuma belirsiz)
+- _Not: Jüri Şubat 1985'te toplandı._
 
 ### 1984022 — Yarının Yaşamı için Konut ve Çevresi Uluslararası Proje Yarışması
 - **İdare:** None  
@@ -3592,12 +3630,21 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **75**
 - **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
-### 1984018 — Samsun Devlet Hastanesi Reorganizasyonu ve Tevsii Mimari Proje Yarışması
-- **İdare:** None  
+### 1984018 — 415 Yataklı Samsun Devlet Hastanesi Reorganizasyonu ve Tevsii Mimari Proje Yarışması
+- **İdare:** T.C. Bayındırlık ve İskan Bakanlığı Yapı İşleri Genel Müdürlüğü  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1984-11-01/03
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Adnan Taşçıoğlu (Jüri Başkanı), Uğur Alkım, Melih Baturalp (yedekten), Aynur Omurtag, İ. Yalçın İleri
+- **Kazananlar:**
+  - 1. Ödül (19333): Alpay Aşkun, P. İlgi Yüce Aşkun
+  - 2. Ödül (12357): Mustafa Aytöre, Orhan Genç
+  - 3. Ödül (13517): Ümit Sirel, Enis Faik Arcan, Ayşe Bayoğlu
+  - 1. Mansiyon (75321): İhsan Onrat
+  - 2. Mansiyon (77114): Edip Önder Us
+  - 3. Mansiyon (18595): Sinan Atasoy, Saadettin Özdönmez
+  - 4. Mansiyon (40025): Hasan Özbay, Tamer Başbuğ
+  - 5. Mansiyon (24710): A. Sayıl Özmen, Jülide Dikmen, M. Nedim Dikmen, Haluk Özmen
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1984017 — Milli Güvenlik Kurulu Genel Sekreterliği Hizmet Binası

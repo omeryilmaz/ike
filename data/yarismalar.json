@@ -21897,13 +21897,156 @@
   "idare": null,
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "teslim": "1985-06-10",
+   "juri": "1985-06-24/25"
+  },
+  "juri": {
+   "asli": [
+    "Enis Kortan (Prof., Jüri Başkanı)",
+    "Affan Kırımlı",
+    "Affan Yatman",
+    "Murat Artu",
+    "Müslim Karakayalı"
+   ],
+   "danisman": [
+    "Saffet Arıkan Bedük (Emniyet Genel Müdürü, katılmadı)",
+    "Siyamettin Yalınpala",
+    "Selçuk Özgen",
+    "Rüçhan Erkan",
+    "Turan Yaşlıca",
+    "Bekir Ünüvar (katılmadı)"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
+  "katilim": 11,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 10,
+    "rumuz": "17435",
+    "muellifler": [
+     "Edip Önder Us",
+     "Merih Karaaslan",
+     "Nuran Karaaslan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Oğuzhan Özturan",
+     "Sevar Arıbaş",
+     "Ahmet İşçi"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 2,
+    "rumuz": "54321",
+    "muellifler": [
+     "Orhan Genç",
+     "N. Kurtuluş Konur"
+    ],
+    "danismanlar": [
+     "V. Turgay Ateş (peyzaj, okuma belirsiz)"
+    ],
+    "yardimcilar": [
+     "Zekiye Yağcı",
+     "Işık Uçman"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 11,
+    "rumuz": "16185",
+    "muellifler": [
+     "Cem Açıkkol"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 8,
+    "rumuz": "34567",
+    "muellifler": [
+     "Haldun Sunal",
+     "Ali Uğur Tunçay"
+    ],
+    "danismanlar": [
+     "Ercüment Berberoğlu",
+     "Ali Fuat Özmen"
+    ],
+    "yardimcilar": [
+     "Kaya Sunal",
+     "Seyhan Ergün",
+     "Alper Özbirinci"
+    ]
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 3,
+    "rumuz": "10511",
+    "muellifler": [
+     "Mustafa Aytöre",
+     "Hayri Anamurluoğlu"
+    ],
+    "danismanlar": [
+     "Yalçın Oğuz"
+    ],
+    "yardimcilar": [
+     "Faruk Güngör",
+     "Münevver Çıldam",
+     "Şenol Gökçe"
+    ]
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 1,
+    "rumuz": "69867",
+    "muellifler": [
+     "Arif Nafiz Aköz",
+     "İsmail Erdoğmuş"
+    ],
+    "danismanlar": [
+     "Seyhan Kökülüslü (okuma belirsiz)"
+    ],
+    "yardimcilar": [
+     "Derya Şengün (maket)"
+    ]
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": 5,
+    "rumuz": "36185",
+    "muellifler": [
+     "Ayşe Bayoğlu",
+     "Osman Ümit Sirel",
+     "Erkan Bıçak"
+    ],
+    "danismanlar": [
+     "Besalet Pamay (Prof. Dr.)"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": 6,
+    "rumuz": "21108",
+    "muellifler": [
+     "Jülide Dikmen",
+     "M. Nedim Dikmen"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Ali İnce",
+     "Harun Güner",
+     "Ümit Yücel"
+    ]
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı (OCR). Murat Artu ve Müslim Karakayalı 1. ve 2. ödüle karşı oy kullandı.",
+  "kaynak": {
+   "tutanak": "1985007_1_tutanak_ocr.pdf (1IANm07khgELAbjUXX3yLPlC3YKEWYS3V)"
+  },
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
  },
@@ -21915,13 +22058,127 @@
   "idare": null,
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "sonuc": "1985-06-07"
+  },
+  "juri": {
+   "asli": [
+    "Orhan Alsaç (Jüri Başkanı)",
+    "Ahmet Uzel",
+    "Özcan Altaban"
+   ],
+   "raportor": [
+    "Gülay Çevik",
+    "Sema Vidinlisan (okuma belirsiz)"
+   ]
+  },
   "oduller": {},
   "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
+  "kazananlar": [
+   {
+    "derece": "1. Derece",
+    "sira_no": 8,
+    "rumuz": "37245",
+    "muellifler": [
+     "Öner Tokcan",
+     "Hulusi İ. Gönül",
+     "A. Kader Tokcan (okuma belirsiz)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "Derece (sırası belirsiz)",
+    "sira_no": 21,
+    "rumuz": "14327",
+    "muellifler": [
+     "Özgür Ecevit",
+     "Cem Güneyli"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Azize Ecevit",
+     "Hayri Kalpçıoğlu"
+    ]
+   },
+   {
+    "derece": "4. Derece",
+    "sira_no": 3,
+    "rumuz": "47589",
+    "muellifler": [
+     "Fatih Gorbon",
+     "Zehra Kaya Dinçer",
+     "Süha Durukan"
+    ],
+    "danismanlar": [
+     "Kayhan Bakan (peyzaj)"
+    ],
+    "yardimcilar": [
+     "Feridun Kayahan",
+     "Adnan Tuzun"
+    ]
+   },
+   {
+    "derece": "5. Derece",
+    "sira_no": null,
+    "rumuz": "60029",
+    "muellifler": [
+     "Hasan Özbay",
+     "A. Tamer Başbuğ"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Çigen Özbay",
+     "Arife Özçelik",
+     "Mehtap Süzmezer"
+    ]
+   },
+   {
+    "derece": "Mansiyon",
+    "sira_no": 1,
+    "rumuz": "12312",
+    "muellifler": [
+     "Ümit Asutay"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Sinan Günüçer",
+     "Semih Kadri Felek",
+     "Alpaslan Asutay"
+    ]
+   },
+   {
+    "derece": "Mansiyon",
+    "sira_no": 4,
+    "rumuz": "07549",
+    "muellifler": [
+     "Özkan Elgin"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Işın Baççıl",
+     "Aren Maden",
+     "Suat Yener",
+     "Erhan Kiper"
+    ]
+   },
+   {
+    "derece": "Mansiyon",
+    "sira_no": null,
+    "rumuz": null,
+    "muellifler": [
+     "Togrul Derves",
+     "M. Adnan Ohal",
+     "Kaya Aksel"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Sonuç tutanağı (07.06.1985) OCR çok bozuk: derece sıraları ile rumuz/sıra no eşleşmeleri çelişkili (37245 hem 8 hem 13 sıra no ile geçiyor). Yalnız ekipler güvenilir; derece ataması tahmini, belgeden teyit gerekli.",
+  "kaynak": {
+   "tutanak": "1985006_1_tutanak_ocr.pdf (1bG27OwOADFQKAwatIshx66nXph2Hksiz)"
+  },
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
  },
@@ -21930,17 +22187,130 @@
   "klasor": "1985005_ankara_golbasi_polis_okulu_ek_tesisleri_mimari_proje_yarismasi",
   "klasor_id": "1kC9Zxa1KmKnhlaldilXpas-Yc2U8SrZB",
   "ad": "Ankara Gölbaşı Polis Okulu Ek Tesisleri Mimari Proje Yarışması",
-  "idare": null,
+  "idare": "T.C. Emniyet Genel Müdürlüğü / Bayındırlık ve İskan Bakanlığı (teyit edilmedi)",
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "teslim": "1986-01-17",
+   "juri": "1986-01-30/02-01"
+  },
+  "juri": {
+   "asli": [
+    "Mustafa Aslan Aslaner (Jüri Başkanı)",
+    "Sezar Aygen",
+    "Gülay Andaç",
+    "Ziya Tanalı",
+    "Hilmi Bayazıt"
+   ],
+   "danisman": [
+    "İrfan Güngördü",
+    "Bedriye Gavuzoğlu",
+    "Turgut Yılmaz",
+    "Ceyhun Ertürk"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
-  "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
+  "katilim": 17,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 11,
+    "rumuz": "64707",
+    "muellifler": [
+     "Mustafa Aytöre",
+     "Hayri Anamurluoğlu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Ümit Cingil"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 12,
+    "rumuz": "62750",
+    "muellifler": [
+     "Şükrü Ünal"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 4,
+    "rumuz": "84223",
+    "muellifler": [
+     "Yusuf Dino"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 15,
+    "rumuz": "60186",
+    "muellifler": [
+     "Nuran Karaaslan",
+     "Merih Karaaslan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "İlker Aksu",
+     "Serdar Aksu"
+    ]
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 9,
+    "rumuz": "57500",
+    "muellifler": [
+     "H. Serdar Gürol",
+     "Emine Eken",
+     "Başol Tosun"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 5,
+    "rumuz": "61285",
+    "muellifler": [
+     "Sirel (ad okunamadı)",
+     "Sirel (ad okunamadı)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": 13,
+    "rumuz": "17186",
+    "muellifler": [
+     "Melih Baturalp",
+     "Ahmet Epikman"
+    ],
+    "danismanlar": [
+     "Levent Akvardar"
+    ],
+    "yardimcilar": []
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": 2,
+    "rumuz": "36353",
+    "muellifler": [
+     "Selçuk Uysal (okuma belirsiz)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı (OCR); 3. ve 5. Mansiyon müellifleri belirsiz. Sezar Aygen ve Hilmi Bayazıt 12 no'lu projeyi 1. ödüle önerdi (karşı oy raporu).",
+  "kaynak": {
+   "tutanak": "1985005_1_tutanak_ocr.pdf (1pdADSI8I9M5-jIEl7m1jjPYFYz56uAYY)"
+  },
+  "notlar": "Jüri Ocak–Şubat 1986'da toplandı.",
   "belgeler": []
  },
  {
@@ -21966,17 +22336,162 @@
   "klasor": "1984023_bolu_275_yatakli_devlet_hastanesi_mimari_proje_yarismasi",
   "klasor_id": "1akrToYO_IleLCJsQqlk_-A5dczfxqtEZ",
   "ad": "Bolu 275 Yataklı Devlet Hastanesi Mimari Proje Yarışması",
-  "idare": null,
+  "idare": "T.C. Bayındırlık ve İskan Bakanlığı",
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "juri": "1985-02-18/20"
+  },
+  "juri": {
+   "asli": [
+    "Niyazi Duranay (Jüri Başkanı)",
+    "M. Aslan Aslaner",
+    "Hasan Alkım",
+    "İhsan Onrat",
+    "Nişan Yaubyan"
+   ],
+   "danisman": [
+    "Rahmi Kasapoğlu",
+    "Yücel Şengün (Dr.)",
+    "Perihan Yıldız",
+    "Yılmaz Topkara (katılmadı)",
+    "Muzaffer Işın (katılmadı)"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
-  "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
+  "katilim": 29,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 24,
+    "rumuz": "50027",
+    "muellifler": [
+     "Erdal Sorgucu",
+     "Hasan Özbay",
+     "A. Tamer Başbuğ"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 3,
+    "rumuz": "92876",
+    "muellifler": [
+     "Kemal Çorapçıoğlu",
+     "Hüsnü Birecikli",
+     "Erkan Bıçak"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Gülferah Örs"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 7,
+    "rumuz": "28185",
+    "muellifler": [
+     "Cem Açıkkol"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 22,
+    "rumuz": "77741",
+    "muellifler": [
+     "Sinan Şenil",
+     "Hadi Diler"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 4,
+    "rumuz": "77810",
+    "muellifler": [
+     "Refik Şenvardar",
+     "Cengiz Bayülgen",
+     "Gönül Bayülgen",
+     "Ümit Coşkun"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 12,
+    "rumuz": "19680",
+    "muellifler": [
+     "İ. Yalçın İleri",
+     "R. Behçet Ökte"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": 27,
+    "rumuz": "25737",
+    "muellifler": [
+     "Şükrü Ünal",
+     "M. Timur Özkan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": 18,
+    "rumuz": "73290",
+    "muellifler": [
+     "Enis Faik Arcan",
+     "Osman Ümit Sirel"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Satın Alma",
+    "sira_no": 10,
+    "rumuz": "52634",
+    "muellifler": [
+     "Mehmet Altuntaş",
+     "Ünal Tümer"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Satın Alma",
+    "sira_no": 15,
+    "rumuz": "42472",
+    "muellifler": [
+     "Çiçek Tuncer",
+     "Ebubekir Özmert"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Satın Alma",
+    "sira_no": 20,
+    "rumuz": "12679",
+    "muellifler": [
+     "İsmail Turhan Erdem (okuma belirsiz)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı OCR; satın alma ve ödül ekiplerinin sıra no eşleşmesi tutanaktaki sıralamaya göre (tahmini).",
+  "kaynak": {
+   "tutanak": "1984023_1_tutanak_ocr.pdf (1zMkIAjghrTruB88jh7SD-XWj4YbTibUe)"
+  },
+  "notlar": "Jüri Şubat 1985'te toplandı.",
   "belgeler": []
  },
  {
@@ -22019,17 +22534,150 @@
   "kod": "1984018",
   "klasor": "1984018_samsun_devlet_hastanesi_reorganizasyonu_ve_tevsii_mimari_proje_yarismasi",
   "klasor_id": "10Yu1Z6mP1YWCwAktzqactmN3BZZQrG4D",
-  "ad": "Samsun Devlet Hastanesi Reorganizasyonu ve Tevsii Mimari Proje Yarışması",
-  "idare": null,
+  "ad": "415 Yataklı Samsun Devlet Hastanesi Reorganizasyonu ve Tevsii Mimari Proje Yarışması",
+  "idare": "T.C. Bayındırlık ve İskan Bakanlığı Yapı İşleri Genel Müdürlüğü",
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
+  "takvim": {
+   "juri": "1984-11-01/03"
+  },
+  "juri": {
+   "asli": [
+    "Adnan Taşçıoğlu (Jüri Başkanı)",
+    "Uğur Alkım",
+    "Melih Baturalp (yedekten)",
+    "Aynur Omurtag",
+    "İ. Yalçın İleri"
+   ],
+   "danisman": [
+    "Özdemir Gürçay (Prof. Dr.)",
+    "Şefik Erkut",
+    "Coşkun Yetkin (Op. Dr.)",
+    "Yücel Özyurt",
+    "Perihan Yıldız"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
+  "katilim": 13,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 2,
+    "rumuz": "19333",
+    "muellifler": [
+     "Alpay Aşkun",
+     "P. İlgi Yüce Aşkun"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 10,
+    "rumuz": "12357",
+    "muellifler": [
+     "Mustafa Aytöre",
+     "Orhan Genç"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Hayri Anamurluoğlu",
+     "Zekiye Yağcı",
+     "Belma Cingiller"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 1,
+    "rumuz": "13517",
+    "muellifler": [
+     "Ümit Sirel",
+     "Enis Faik Arcan",
+     "Ayşe Bayoğlu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Süreyya Saruhan",
+     "Ayşe Karademir",
+     "Gonca Gündoğdu"
+    ]
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 4,
+    "rumuz": "75321",
+    "muellifler": [
+     "İhsan Onrat"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 13,
+    "rumuz": "77114",
+    "muellifler": [
+     "Edip Önder Us"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Çetin Yatıkçı",
+     "Celal Ersöz",
+     "Oğuzhan Özturan",
+     "Ali İnce"
+    ]
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 8,
+    "rumuz": "18595",
+    "muellifler": [
+     "Sinan Atasoy",
+     "Saadettin Özdönmez"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Ümit Coşkun",
+     "Fatih Demirkan",
+     "Hırant Yazar",
+     "Nurettin Zapçı",
+     "Ali Hak",
+     "Mehmet Ateş"
+    ]
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": 5,
+    "rumuz": "40025",
+    "muellifler": [
+     "Hasan Özbay",
+     "Tamer Başbuğ"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Mehtap Süzmezer",
+     "Arife Özçelik",
+     "Selçuk Özhan"
+    ]
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": 6,
+    "rumuz": "24710",
+    "muellifler": [
+     "A. Sayıl Özmen",
+     "Jülide Dikmen",
+     "M. Nedim Dikmen",
+     "Haluk Özmen"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Kimlik tespit tutanağı (OCR).",
+  "kaynak": {
+   "tutanak": "1984018_1_tutanak_ocr.pdf (1bOG0d13art32ZO5BSGKcOaqCojmIJtNv)"
+  },
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
  },
