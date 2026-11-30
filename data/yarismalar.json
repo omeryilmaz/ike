@@ -25127,5 +25127,471 @@
   "kaynak": {},
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
+ },
+ {
+  "kod": "1979004",
+  "klasor": "1979004_tbmm_binalarina_ek_cumhuriyet_senatosu_binasi_mimari_proje_yarismasi",
+  "klasor_id": "1X8UOLmeegQgWK4Vg3e2cMwVpHZ_02vKY",
+  "ad": "TBMM Binalarına Ek Cumhuriyet Senatosu Binası Mimari Proje Yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Ankara",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
+  "kaynak": {},
+  "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
+  "belgeler": []
+ },
+ {
+  "kod": "1978007",
+  "klasor": "1978007_turkiye_buyuk_millet_meclisi_ataturk_aniti_yarismasi",
+  "klasor_id": "1B_OhH1vD2g24y7rBZrq784NMQgNyjAqe",
+  "ad": "Türkiye Büyük Millet Meclisi Atatürk Anıtı Yarışması",
+  "idare": null,
+  "tur": "İki aşamalı",
+  "yer": "Ankara",
+  "takvim": {
+   "juri_1_asama": "1979-03-08/09",
+   "kolokyum": "1979-03-21",
+   "sonuc_2_asama": "1979-06 (öngörülen)"
+  },
+  "juri": {
+   "baskan": "Sadun Ersin (iç mimar)",
+   "baskan_yardimcisi": "Orhan Özgüner (mimar)",
+   "asli": [
+    "Turan Erol (ressam)",
+    "Muzaffer Ertoran (heykelci; yedekten)",
+    "İsmail Tunalı (sanat eleştirmeni)",
+    "Zühtü Müridoğlu (heykelci)",
+    "Süha Özkan (mimar; yedekten, Vedat Dalokay yerine)"
+   ],
+   "danisman": [
+    "Behruz Çinici (mimar)"
+   ],
+   "yedek": [
+    "Zerrin Bölükbaşı (heykelci)"
+   ],
+   "raportor": "Ergun Akçar"
+  },
+  "oduller": {},
+  "katilim": 43,
+  "kazananlar": [
+   {
+    "derece": "2. aşamaya kalan",
+    "sira_no": 1,
+    "rumuz": "13920",
+    "muellifler": [
+     "Hüseyin Gezer (heykeltıraş)",
+     "İmran Gezer (mimar)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. aşamaya kalan",
+    "sira_no": 4,
+    "rumuz": "12312",
+    "muellifler": [
+     "Orhan Aydınoğlu",
+     "Murat Eriç",
+     "Ümit Sirel",
+     "Saim Bugay (heykeltıraş)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Nazar Cemil",
+     "Ayşe Bayoğlu",
+     "Hulusi Yolasığmaz"
+    ]
+   },
+   {
+    "derece": "2. aşamaya kalan",
+    "sira_no": 6,
+    "rumuz": "91151",
+    "muellifler": [
+     "İmran Gezer",
+     "Hüseyin Gezer"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. aşamaya kalan",
+    "sira_no": 8,
+    "rumuz": "31416",
+    "muellifler": [
+     "Hüseyin Anka Özkan (heykeltıraş)",
+     "Aydın Burçecene (dekoratör)",
+     "Ömer Derin (mimar)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. aşamaya kalan",
+    "sira_no": 15,
+    "rumuz": "25128",
+    "muellifler": [
+     "Mine Sunar (heykelci)",
+     "Naim Bekitoğlu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. aşamaya kalan",
+    "sira_no": 20,
+    "rumuz": "53941",
+    "muellifler": [
+     "Haluk Tezonar (heykeltıraş)",
+     "Necdet Ertuğan"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. aşamaya kalan",
+    "sira_no": 23,
+    "rumuz": "61217",
+    "muellifler": [
+     "M. Şadi Çalık (heykeltıraş)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. aşamaya kalan",
+    "sira_no": 30,
+    "rumuz": "13349",
+    "muellifler": [
+     "Mehmet Aksoy (heykeltıraş)",
+     "Canan Erselçuk"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. aşamaya kalan",
+    "sira_no": 34,
+    "rumuz": "53820",
+    "muellifler": [
+     "Ali Teoman Germaner (heykeltıraş)",
+     "Yalçın Gültekin"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. aşamaya kalan",
+    "sira_no": 37,
+    "rumuz": "81822",
+    "muellifler": [
+     "Tamer Başoğlu (heykeltıraş)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Yalnız 1. aşama sonucu (10 eşdeğer yapıt 2. aşamaya). Ad–sıra no eşlemesi tutanak 5'teki sıraya göre tahmini (ad listesi sütunsuz). 2. aşama (Haziran 1979) sonucu arşivde yok.",
+  "kaynak": {
+   "juri_raporu": "1978007_3_juriraporu_ocr.pdf (15pwudXaSv6gyYYob3QkwmfVIX4mDrDFr)"
+  },
+  "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
+  "belgeler": []
+ },
+ {
+  "kod": "1978003",
+  "klasor": "1978003_bayindirlik_bakanligi_genel_mudurlukleri",
+  "klasor_id": "1uNyGE62iVL5mLhNDEEx54xa1o5TKpgBZ",
+  "ad": "Bayındırlık Bakanlığı Genel Müdürlükleri Binaları Mimari Proje Yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Ankara",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 7,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 2,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 12,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 5,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 6,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 8,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": 3,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": 13,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Yalnız jüri raporu (OCR) var; derece–sıra no eşlemesi kesin, müellif adları yok. 1. Ödül uygulanabilir. Satın alma önerilenler: 1(?), 9, 10, 4 sıra no'lu projeler.",
+  "kaynak": {
+   "juri_raporu": "1978003_3_juriraporu_ocr.pdf (1rNLt4BprxApm_NuHsFDJk9PsJGv22q5i)"
+  },
+  "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
+  "belgeler": []
+ },
+ {
+  "kod": "1977002",
+  "klasor": "1977002_izmit_kiyi_kesimi_kultur_fuar_rekreasyon",
+  "klasor_id": "1PysaZuF2PdsjU8iB1PVpK_WhQb4AElFZ",
+  "ad": "İzmit Kıyı Kesimi Kültür, Fuar ve Rekreasyon Alanı Yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "İzmit",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
+  "kaynak": {},
+  "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
+  "belgeler": []
+ },
+ {
+  "kod": "1976001",
+  "klasor": "1976001_tbmm_anitlar_dizisi",
+  "klasor_id": "1c0zesIRzwe678GgKmlF8nUhMrjP8oUIM",
+  "ad": "TBMM Anıtlar Dizisi Yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Ankara",
+  "takvim": {},
+  "juri": {},
+  "oduller": {},
+  "katilim": null,
+  "kazananlar": null,
+  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
+  "kaynak": {},
+  "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
+  "belgeler": []
+ },
+ {
+  "kod": "1973008",
+  "klasor": "1973008_gaziantep_kent_butunu_imar_plani",
+  "klasor_id": "1kdXFlz4x1c_oAvjj6mycXq9Yf-BMqAw_",
+  "ad": "Gaziantep Kent Bütünü İmar Planı Yarışması",
+  "idare": null,
+  "tur": null,
+  "yer": "Gaziantep",
+  "takvim": {
+   "juri": "1973-06-04/11"
+  },
+  "juri": {
+   "baskan": "Rauf Beyru",
+   "asli": [
+    "Dr. İrem Acaroğlu (?)",
+    "Polat Sökmen (yedekten; Güven Bilsel yerine)"
+   ],
+   "not": "Diğer asli üye adları OCR'da okunamadı."
+  },
+  "oduller": {},
+  "katilim": 18,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 18,
+    "rumuz": "51272",
+    "muellifler": [
+     "Zühtü Can",
+     "Yalçın Alaybeyoğlu",
+     "Abdallah Dellaloğlu",
+     "Müzeyyen Can",
+     "Haluk Anıl"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Fahri Üreten",
+     "Ayşe Şenol",
+     "Erdal Akkar",
+     "Halil Aygün"
+    ]
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 14,
+    "rumuz": "11571",
+    "muellifler": [
+     "Kamutay Türkoğlu",
+     "Turan Barlas",
+     "Ahmet Uzel"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Atilla Çetikol",
+     "Öktem Ediz",
+     "Sina Dinçkal",
+     "Bülent Çetinel",
+     "Erhan Türkoğlu",
+     "Aydın Barlas"
+    ]
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 16,
+    "rumuz": "75194",
+    "muellifler": [
+     "İbrahim Şanlı",
+     "Saim Beygo",
+     "Tuncay Saydam",
+     "R. Cihangir Tutluoğlu"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Nursel Akyazı"
+    ]
+   },
+   {
+    "derece": "4. Ödül",
+    "sira_no": 8,
+    "rumuz": "19046",
+    "muellifler": [
+     "Öztürk Başarır",
+     "Gülümser Kocabıyıkoğlu",
+     "Lütfi Öncel",
+     "Özcan Altaban",
+     "Teoman Öztürk",
+     "Cemal Arkon",
+     "Yaşar Ergin"
+    ],
+    "danismanlar": [
+     "Ali Türel",
+     "Meriç Öztürkcan",
+     "Oral Ünal"
+    ],
+    "yardimcilar": [
+     "Mehmet Yürüyen",
+     "Taner Aykaç",
+     "Ahmet Özmen"
+    ]
+   },
+   {
+    "derece": "5. Ödül",
+    "sira_no": 17,
+    "rumuz": "34567",
+    "muellifler": [
+     "Baykan Günay",
+     "Doğan Özüt (?)",
+     "Özer Örüklü",
+     "Tuba Günay",
+     "Rüştü Meriçelli (?)"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Ezel İnanç",
+     "Selva Uluç",
+     "Ferda Balkan",
+     "Özhan Akçalı"
+    ]
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 5,
+    "rumuz": "27173",
+    "muellifler": [
+     "Faruk Akça",
+     "M. Cemal Bolgil"
+    ],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 9,
+    "rumuz": "12124",
+    "muellifler": [
+     "İsmet Elker",
+     "Cüneyt Elker"
+    ],
+    "danismanlar": [],
+    "yardimcilar": [
+     "Hüseyin Aksu"
+    ]
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 4,
+    "rumuz": "17131",
+    "muellifler": [
+     "Somer Ural",
+     "Yusuf Özkarakoç",
+     "S. Mete Ünügür"
+    ],
+    "danismanlar": [
+     "Prof. Lütfi Zeren",
+     "Doç. Nevzat Kor",
+     "Remzi Demirlikan",
+     "Şadan Bezeyiş",
+     "Güven Öztaş",
+     "Mehmet Küçükdoğu",
+     "Ülkü İzmirligil"
+    ],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Jüri raporu ve kimlik listesi (1973008_3_juriraporu.pdf, metin katmanlı). Satın almalar: 2 (11000: Baran İdil, Gürkan Gezim, Mehmet Aydemir, Cahit Duru), 13 (22035: Türkay Ateş vd.), 1 (52357: Engin Gürel vd.), 6 (31973: Oral Ataman vd.), 7 (79979: Akın Eryoldaş vd.), 15 (25713: Oday Kozak vd.).",
+  "kaynak": {
+   "juri_raporu": "1973008_3_juriraporu.pdf (1FF78QLzik0WhDWnVeAMCu0yw8EZM60tV)"
+  },
+  "notlar": "3, 10, 11, 12 no'lu projeler eksikler nedeniyle yarışma dışı.",
+  "belgeler": []
  }
 ]
