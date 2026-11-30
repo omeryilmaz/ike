@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **207** · Sonucu arşivde olan: **47**
+Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **53**
 
 
 ## 2026
@@ -2436,3 +2436,664 @@ Toplam işlenen yarışma: **207** · Sonucu arşivde olan: **47**
   - Satın Alma (None): 
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1NDqQ23J9Hg6ubNw-Jb4zJUf1X5gMd64r
 - _Not: Jüri adlarının bir kısmı tutanakta baş harfle; danışman jüri üyeleri (Gökçek, Altınsoy, Koç) 1. ödüle muhalefet şerhi yazdı._
+
+
+## 1999
+
+### 1999004 — Ankara TESKOMB Binası
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1999003 — Muğla Dalaman Havalimanı Yeni Dış Hatlar Terminal Binası Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1998
+
+### 1998013 — Muğla Milas Havalimanı
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1998012 — İzmir Adnan Menderes Havalimanı Yeni Dış Hatlar Terminal Binası ve Katlı Otopark Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1998008 — Ankara Esenboğa Havalimanı Yeni İç Dış Hatlar Terminal Binası ve Katlı Otopark Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1997
+
+### 1997024 — Bursa Ticaret ve Sanayi Odası (BTSO) Bina Kompleksi Mimari Proje Yarışması
+- **İdare:** Bursa Ticaret ve Sanayi Odası (Organize Sanayi Bölgesi Müdürlüğü)  
+- **Tür:** Ulusal mimari proje yarışması
+- **Takvim:** sonuc: 1997-05-20; kolokyum_odul: 1997-05-28
+- **Ödüller:** 
+- **Kazananlar:**
+  - 1. Ödül (None): Ayşe Sincanlı, Naci Çetingök, Nizamettin Kaya
+  - 2. Ödül (None): Selim Velioğlu, Özlem Berk
+  - 3. Ödül (None): Ahmet Yertutan
+  - 1. Mansiyon (None): Gökhan Avcıoğlu
+  - 2. Mansiyon (None): Ekin Çoban, Ozan Turhan
+  - 3. Mansiyon (None): Bülent Tarım, Ece Tarım
+  - 4. Mansiyon (None): Mehmet Soylu, Hüsnü Ceyhan, Mete Öz, M. Mürşit Günday
+  - 5. Mansiyon (None): Namık Erkal
+- _Not: oduller.pdf'in bu yarışmaya ait olduğu içerikten çıkarıldı (BTSO Organize Sanayi; klasör adı 'bursa_organize_sanayi_buro_binasi')._
+
+### 1997023 — TBMM Milletvekili Çalışma Binası Mimari Proje Yarışması
+- **İdare:** Türkiye Büyük Millet Meclisi  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:**
+  - 1. Ödül (02048): Semra Uygur, Özcan Uygur
+  - 2. Ödül (97001): Hayri Anamurluoğlu, Bilal Yakut, Faruk Eşim
+  - 3. Ödül (23456): Haldun Sunal
+  - 4. Ödül (01234): Cüneyt Akbulut, Simin Akbulut
+  - 5. Ödül (97125): Dilek Topuz Derman, Pınar Atay, Bünyamin Derman
+  - 6. Ödül (33817): Ahmet Yertutan, Süleyman Bayrak
+  - 7. Ödül (11849): Mürşid Günday, Mete Öz, Mehmet Soylu, Hüsnü Ceyhan
+  - 8. Ödül (71281): Semin Goral
+  - Satın Alma (04037): Erdoğan Elmas, Can Elmas
+  - Satın Alma (79347): Ela Çil, Tan Kamil Gürel, Yavuz İnce
+  - Satın Alma (15748): Özlem Berk, Selim Velioğlu
+  - Satın Alma (47581): Yakup Hazan
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1997021 — Konya Çifte Kümbetler Parkı ve Çevresi Kentsel Tasarım Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1997019 — Isparta Çarşamba Pazarı Kentsel Tasarım ve Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1997009 — Konya Selçuklu Cemile Düzel Kız Meslek Lisesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1997006 — Kocaeli Derince Belediye Sarayı Alışveriş Merkezi Büro Kompleksi ve Çevre Düzenlemesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1996
+
+### 1996023 — Türk Eczacıları Birliği Sosyal ve Kültürel Tesisleri Ulusal Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1996022 — Trabzon Belediyesi Hizmet Binası Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1996021 — TED Ankara Koleji Yerleşkesi ve Eğitim Tesisleri Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1996020 — Konya Eski Garaj Kesimi
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1996017 — Bursa Yıldırım Belediyesi Kültür Merkezi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1996016 — Bandırma Belediyesi Cin Çukuru Kent Merkezi Düzenleme Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1995
+
+### 1995029 — Gaziantep Merkezi Hal Bölgesi Koruma Geliştirme Amaçlı Kentsel Tasarım Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995028 — Tekirdağ 250 Yataklı Devlet Hastanesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995027 — TBMM Genel Kurul Salonunun Yeniden Düzenlenmesi
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995026 — Samsun 100 Yataklı Onkoloji Hastanesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995025 — Konya 250 Yataklı Göğüs Hastalıkları Hastanesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995023 — İstanbul Gaziosmanpaşa 300 Yataklı Devlet Hastanesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995022 — İstanbul Dünya Ticaret Merkezi Kentsel Tasarım Davetli Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995021 — Ankara Kongre ve Kültür Merkezi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995020 — Ankara 400 Yataklı Trafik Acil Yardım ve Travmatoloji Hastanesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995019 — 500 Yataklı Tip Devlet Hastanesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995018 — 400 Yataklı Tip Devlet Hastanesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995011 — Kastamonu 100 Yataklı Guatr Merkezi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1995006 — Çankaya Belediyesi Hizmet Binası ve Çevre Düzenlemesi Ulusal Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1994
+
+### 1994010 — Marmaris Höyüktepe Kültür Merkezi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1994008 — Cumhurbaşkanlığı Muhafız Alayı
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1994004 — Tariş Genel Müdürlüğü Hizmet Binası Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1993
+
+### 1993032 — Karşıyaka Zübeyde Hanım Kültür ve Sanat Merkezi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1993030 — Söğüt Ertuğrul Gazi Kültür Merkezi ve Çevre Düzenlemesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1993024 — GAP Kültür ve Sanat Merkezi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1993016 — KOSGEB Hizmet Binası Mimari Proje Yarışması
+- **İdare:** T.C. Sanayi ve Ticaret Bakanlığı, KOSGEB (Küçük ve Orta Ölçekli Sanayi Geliştirme ve Destekleme İdaresi Başkanlığı)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Asli jüri:** Cem Açıkkol, Aytek İtez, Bozkurt Gürsoytrak
+- **Kazananlar:**
+  - 1. Ödül (35272): Hakan Dölgen
+  - 2. Ödül (15989): Murat Uluğ, Haldun Aşçıkoca
+  - 3. Ödül (65431): Engin Akçin, Feride Önal
+  - 1. Mansiyon (74578): Erdal Sorgucu, Ayhan Ertuğrul, Mustafa Kün
+  - 2. Mansiyon (02893): Yavuz Selim Sepin, Güven Şener
+  - 3. Mansiyon (11081): Tamer Başbuğ, Baran İdil
+  - 4. Mansiyon (78945): Murat Artu
+  - 5. Mansiyon (02009): Ahmet Yertutan, Süleyman Bayrak
+  - Satın Alma (93201): Güngör Aydemir
+  - Satın Alma (17771): Semra Teber, Ferhan Teber
+  - Satın Alma (52583): Yunus Eşkinat
+  - Satın Alma (14099): Salih Erbora, Ayşe Erbora
+  - Satın Alma (02037): Semra Uygur, Özcan Uygur
+  - Satın Alma (99888): İlhami Ural, Adnan Ural
+  - Satın Alma (00017): Filiz Erkal, Coşkun Erkal
+  - Satın Alma (25193): Selim Velioğlu, Sinan M. Şener
+  - Satın Alma (00301): Özkan Sunar, Cem İlhan
+  - Satın Alma (51978): Ömer Faruk Kurdak, Sevda Kuşlu
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1993013 — Konya 200 Yataklı Onkoloji Hastanesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1993012 — Kartal Merkez Sahil Kesimi Düzenlemesi Fikir Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1993011 — İzmir Buca 125 Yataklı Doğum ve Çocuk Bakımevi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1993010 — İstanbul Kadıköy Hükümet Konağı Mimari Proje Yarışması
+- **İdare:** Kadıköy Kaymakamlığı / Bayındırlık ve İskan Bakanlığı (teyit edilmedi)  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Asli jüri:** Yalçın Oğuz (Jüri Başkanı, okuma belirsiz), Gönül Aslanoğlu Evyapan (Prof. Dr.), Ersen Gürsel, Müslim Karakayalı
+- **Kazananlar:**
+  - 1. Ödül (49033): B. Haldun Erdoğan
+  - 2. Ödül (31193): Yavuz Selim Sepin, Mehmet Bulut
+  - 3. Ödül (83212): Aytek İtez, Neşe İtez, Müberra Çekirge
+  - 1. Mansiyon (38011): Mete Öz, Mehmet Soylu
+  - 2. Mansiyon (35219): Sinan M. Şener, Selim Velioğlu
+  - 3. Mansiyon (27956): Hüseyin L. Kahvecioğlu, Ayşe Sevil Kahvecioğlu, Nurbin Paker
+  - 4. Mansiyon (93745): Salim Alp, Nilgün Alp
+  - 5. Mansiyon (95351): Edip Önder Us, Oğuzhan Özturan
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1993008 — Gaziantep Yapı Sektörü Merkezi YASEM Ulusal Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1993006 — 250 Yataklı Tip Devlet Hastanesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1993002 — Ankara Merkezi İş Alanı Kuzeybatı Kesimi Planlama ve Geliştirme Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1993001 — Akdeniz Gençlik Kültür ve Sanat Parkı Çevre Düzenlemesi Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1992
+
+### 1992035 — Güzel Ankara Projesi Kent Girişleri Düzenlemesi İzmir Girişi Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1992034 — Fethiye Belediyesi Sosyal ve Kültürel Tesisleri Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1992033 — Fethiye Belediyesi Rant Tesisleri Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1992029 — Aydın Belediye Sarayı ve Çevre Düzenlemesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1992022 — Nevşehir Hacı Bektaş-ı Veli Kültür Merkezi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1992019 — Kütahya Belediyesi Alışveriş Merkezi ve Sosyal Tesisleri Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1992004 — Ankara Ulus Tarihi Kent Merkezi Saraçlar Çarşısı Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1992003 — Ankara 250 Yataklı Çocuk Hastanesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1992001 — Atatürk Kültür Merkezi Cumhurbaşkanlığı Senfoni Orkestrası Konser Salonu ve Koro Çalışma Binaları
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1991
+
+### 1991021 — Bursa Hükümet Konağı Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1991020 — Bursa Cumhuriyet Alanı ve Atatürk Caddesi Düzenlemesi Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1991019 — Konya Mevlana Kültür Merkezi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1991017 — İstanbul Bakırköy Surdışı Adalet Binaları Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1991015 — Düzce İş Merkezi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1991007 — Güzel Ankara Projesi Kent Omurgası Kuzey Bölümü Kentsel Tasarım Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1991003 — Ahlat Selçuklu Kültür Merkezi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1991001 — Gelenekten Geleceğe Evimiz Konulu Fikir Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+
+## 1990
+
+### 1990020 — Kayseri Kocasinan Belediyesi Hizmet Binası Sınırlı Ulusal Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1990016 — (Adsız klasör 1990016)
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1990009 — Şanlıurfa 500 Yataklı Devlet Hastanesi Mimari Proje Yarışması
+- **İdare:** T.C. Sağlık Bakanlığı / Bayındırlık ve İskan Bakanlığı (teyit edilmedi)  
+- **Tür:** None
+- **Takvim:** juri: 1990-11-22/25
+- **Ödüller:** 
+- **Asli jüri:** Yılmaz Uğurlu (Jüri Başkanı), İ. Yalçın İleri, İhsan Onrat, Müslim Karakayalı, Hasan Özbay
+- **Kazananlar:**
+  - 1. Ödül (77777): Affan Yatman, Nesrin Yatman
+  - 2. Ödül (61185): Jülide Dikmen, Nedim Dikmen
+  - 3. Ödül (02025): Semra Uygur, Özcan Uygur
+  - 1. Mansiyon (75741): Orhan Genç, A. Nuri Kurtuluş Konur
+  - 2. Mansiyon (19091): Ümit Anamurluoğlu, Hayri Anamurluoğlu
+  - 3. Mansiyon (90119): Ebubekir Özmert, Çiçek Özmert
+  - 4. Mansiyon (12476): M. Çiçek Uluğ, M. Murat Uluğ
+  - 5. Mansiyon (05716): Edip Önder Us, Oğuzhan Özturan
+  - 1. Satın Alma (56046): Ahmet Yertutan, Süleyman Bayrak
+  - 2. Satın Alma (35921): Mete Öz, Mehmet Soylu
+  - 3. Satın Alma (31258): B. Haldun Erdoğan, Hüseyin Keçeci
+- _Not: 1. Ödül için tatbik kabiliyeti var kararı._
+
+### 1990007 — İzmir Fuarı Kültürpark Çevre Düzenlemesi ve Fuar Kompleksi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** juri: 1990-12-18/21; kolokyum: 1991-01-19
+- **Ödüller:** 
+- **Asli jüri:** Ergun Unaran, Fatih Gorbon, Orhan Çakmakçıoğlu, Neşet Arolat, Ali Terzibaşoğlu, Kaya Dinçer (yedekten), Nafiz Aköz (yedekten)
+- **Kazananlar:**
+  - 1. Ödül (55151): A. Merih Karaaslan, N. Şükrü Kocagöz, M. Mürşit Günday
+  - 2. Ödül (59151): Selim Velioğlu, Duygu Okay
+  - 3. Ödül (90063): Hasan Özbay, Baran İdil, Tamer Başbuğ
+  - 4. Ödül (24566): Haldun Sunal, Fuat Özmen, Kaya Sunal
+  - 5. Ödül (79388): Işıl Hacıhasanoğlu, Tahir Elçi, Orhan Hacıhasanoğlu
+  - Mansiyon (11122): Affan M. Yatman, Cem Açıkkol, Nesrin K. Yatman
+  - Mansiyon (83518): Ahmet Yertutan, Süleyman Bayrak
+  - Mansiyon (28490): N. Oğuz Özer, M. Saygın Sansoy, Yasemin Say Özer, M. Ömür Artırma Sansoy
+  - Mansiyon (17960): Mustafa Yücesan, Kenan Özdemir
+  - Mansiyon (88414): İ. Levent Timurhan
+- _Not: 1. ödül için tatbik kabiliyeti var kararı; uygulama İzmir 1 No'lu Koruma Kurulu onayına tabi._
+
+### 1990006 — İstanbul Beşiktaş Meydanı ve Çevresi Kentsel Tasarım Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1990004 — Güzel Ankara Projesi Kent Girişleri Düzenlemesi İstanbul Girişi Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1990002 — Bağ-Kur Genel Müdürlük Sitesi Mimari Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+
+### 1990001 — Antalya Kalekapısı ve Çevresi Kentsel Tasarım Proje Yarışması
+- **İdare:** None  
+- **Tür:** None
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
