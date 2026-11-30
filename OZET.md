@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
+Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **94**
 
 
 ## 2026
@@ -3292,12 +3292,20 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
 
 ## 1988
 
-### 1988009 — Ankara Kalesi Koruma Geliştirme İmar Planı
-- **İdare:** None  
+### 1988009 — Ankara Kalesi Koruma Geliştirme İmar Planı Yarışması
+- **İdare:** Altındağ Belediyesi; Kültür ve Turizm Bakanlığı Eski Eserler ve Müzeler Genel Müdürlüğü  
 - **Tür:** None
 - **Takvim:** 
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Kazananlar:**
+  - 1. Ödül (None): 
+  - 2. Ödül (None): 
+  - 3. Ödül (None): 
+  - 1. Mansiyon (None): 
+  - 2. Mansiyon (None): 
+  - 3. Mansiyon (None): 
+  - 4. Mansiyon (None): 
+  - 5. Mansiyon (None): 
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1988008 — Gaziantep 100 Yıl Atatürk Kültür Parkı ve Çevresi Kentsel Tasarım Yarışması
@@ -3308,13 +3316,22 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
 - **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
-### 1988006 — Petrol Ofisi Satış ve Servis İstasyonu Tip Proje Yarışması
-- **İdare:** None  
+### 1988006 — Petrol Ofisi A.Ş. Genel Müdürlüğü Tip Satış ve Servis İstasyonları Mimari Proje Yarışması
+- **İdare:** Petrol Ofisi A.Ş. Genel Müdürlüğü  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1988-09-01/05
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Haldun Sunal, Taylan Karabey (inş. müh.), Affan Yatman, Füsun Uluer
+- **Kazananlar:**
+  - 1. Ödül (?) (12112): Hakan Dalgeç (?)
+  - 2. Ödül (?) (90049): Hasan Özbay, Baran İdil
+  - 3. Ödül (62953): Yakup Hazan
+  - Mansiyon (derece belirsiz) (11111): Çiçek Gedik, Murat Uluğ
+  - Mansiyon (derece belirsiz) (None): Ozan Kıdvay Kutlutan (?)
+  - Mansiyon (derece belirsiz) (10012): Tuğrul Akçal (?)
+  - 4. Mansiyon (?) (22422): Çiğdem Yücel, Adnan Aksu, Mustafa Koçyiğit (?), Ümit Yöre (?)
+  - Mansiyon (derece belirsiz) (57795): Salih Zeki Sabaz (?), Fatih Açıkalın (?)
+- _Not: 10 no'lu proje şartnameye uymadığı için yarışma dışı._
 
 ### 1988004 — MSB Maslak Askeri Hastanesi
 - **İdare:** None  
@@ -3354,9 +3371,18 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
 ### 1987004 — Bursa Şehirlerarası Otobüs Terminali Mimari Proje Yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1987-07-08/12
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Prof. Maruf Önal, Doç. Dr. Atilla Yücel, Dr. Ahmet Uzel (yedekten), Haluk Alatan (yedekten)
+- **Kazananlar:**
+  - 1. Ödül (22687): Merih Karaaslan, Necmi Bilgin, Cem Açıkkol
+  - 2. Ödül (02019): Semra Uygur, Özcan Uygur
+  - 3. Ödül (80042): Baran İdil, Tamer Başbuğ, Hasan Özbay
+  - 1. Mansiyon (12527): Selim Velioğlu
+  - 2. Mansiyon (35193): Yakup Hazan
+  - 3. Mansiyon (23540): Affan Yatman, Nesrin Yatman
+  - 4. Mansiyon (00080): Dr. Ender Ergün, Yalçın Gültekin
+  - 5. Mansiyon (19871): M. Mürşit Günday, M. Fatih Özgöz
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1987003 — Bursa Zafer ve Şehreküstü Meydanları Kentsel Tasarım ve Mimari Proje Yarışması
@@ -3403,20 +3429,38 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1986008 — Giresun Hükümet Konağı Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** T.C. Bayındırlık ve İskan Bakanlığı  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** teslim: 1986-03-26; juri: 1986-04-09/12
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Eren Boran, Orhan Genç, Ziya Utkutuğ, Mustafa Altıntaş
+- **Kazananlar:**
+  - 1. Ödül (02015): Semra Uygur, Özcan Uygur
+  - 2. Ödül (60035): Hasan Özbay, A. Tamer Başbuğ
+  - 3. Ödül (64979): C. Akçakol (?), Nejat Tavman
+  - 1. Mansiyon (19864): M. Mürşit Günday, M. Fatih Özgöz
+  - 2. Mansiyon (75867): A. Nafiz Aköz, İsmail Erdoğmuş
+  - 3. Mansiyon (00013): Nilgün Sargın (?)
+  - 4. Mansiyon (13616): Naci Günel
+  - 5. Mansiyon (17710): İlgi Yüce Aşkun, Alpay Aşkun, Osman Beytekin
+- _Not: 4, 8, 12, 27, 29, 31, 34 no'lu projeler maliyet tavanı vb. nedenle yarışma dışı. Jüri başkanı Merih Karaaslan 1. Ödül kararına karşı oy kullandı._
 
-### 1986007 — Gaziantep Büyükşehir Belediyesi Hizmet Binası Mimari Proje Yarışması
-- **İdare:** None  
+### 1986007 — Gaziantep Belediyesi Hizmet Binası Mimari Proje Yarışması
+- **İdare:** Gaziantep Belediyesi  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1986-04-10/12
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Yusuf Dino, Müslim Karakayalı, S. Yılmaz Küçük, Coşkun Erkal
+- **Kazananlar:**
+  - 1. Ödül (60036): 
+  - 2. Ödül (23456): Orhan Genç
+  - 3. Ödül (13574): Murat Artu, Aytek İtez
+  - 1. Mansiyon (13763): Azan Kozbe (?)
+  - 2. Mansiyon (15358): Sinan Atasoy
+  - 3. Mansiyon (31386/B): Yalçın Oğuz, Beate Oğuz, Şenol Gökçe
+  - 4. Mansiyon (34981): Abdullah Çağıl, Öğlen Çağıl (?), Jülide Dikmen, Nedim Dikmen
+  - 5. Mansiyon (36501): Serdar Sandıkçı, Göktürk Gültek (?)
+- _Not: Açılabilir kayıtlı: 1 (Feridun Fadıloğlu, Aysun Eren, Handan Api), 6 (Selçuk Uysal, Necdet Tanatmış...), 14 (Deniz Eryılmaz, Oya Çerşil)._
 
 ### 1986006 — Elazığ El Sanatları Atölyeleri ve Fuar Alanı Düzenlemesi Sınırlı Proje Yarışması
 - **İdare:** None  
@@ -3426,13 +3470,22 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
 - **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
-### 1986004 — Antalya Belediyesi Otobüs Terminali Tesisleri Mimari Proje Yarışması
-- **İdare:** None  
+### 1986004 — Antalya Belediyesi Otobüs Terminal Tesisleri Ulusal Mimari Proje Yarışması
+- **İdare:** Antalya Belediyesi  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1986-09-25/28
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Mehmet Konuralp, Salih Erbora, Mehmet Kaytanlıoğlu, Sacit Güngör (inş. müh.), Özcan Kırmızıoğlu, Nilüfer Topçuoğlu (şehir pl.)
+- **Kazananlar:**
+  - 1. Ödül (83517): İlhami Özkesen, Yakup Hazan
+  - 2. Ödül (30986): Gülnur Özdağlar, Candan Töre, Aytekin Gültekin
+  - 3. Ödül (23456): Haldun Sunal, Ş. Kaya Sunal, A. Fuat Özmen
+  - 1. Mansiyon (05986): Nesrin Yatman, Nuran Karaaslan, Affan Yatman, Merih Karaaslan
+  - 2. Mansiyon (80039): A. Tamer Başbuğ, Hasan Özbay
+  - 3. Mansiyon (31111): Doç. Dr. Hasan Olgun (?), N. Çiçek Gedik, M. Murat Uluğ
+  - 4. Mansiyon (10724): Mustafa Davran Eşkinat
+  - 5. Mansiyon (07070): Metin Erkun, Burhanettin Haldun Erdoğan, Kürşat Aybak
+- _Not: Danışman jüri üyeleri Ercan Evren ve Fahri Toğuç 37 no'lu projeyi tercih ettiklerini rapora yazdı._
 
 ### 1986003 — Ankara Ulus Tarihi Kent Merkezi Çevre Düzenlemesi Proje Yarışması
 - **İdare:** None  
@@ -3445,13 +3498,15 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
 
 ## 1985
 
-### 1985025 — Başbakanlık Toplu Konut İdaresi Hizmet Binası
-- **İdare:** None  
-- **Tür:** None
-- **Takvim:** 
+### 1985025 — Başbakanlık Toplu Konut ve Kamu Ortaklığı İdaresi Başkanlığı Hizmet Binası Sınırlı Mimari Proje Yarışması
+- **İdare:** Toplu Konut ve Kamu Ortaklığı İdaresi  
+- **Tür:** Sınırlı
+- **Takvim:** juri: 1985-10-30/31
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Adnan Taşpınar, İbrahim Kobaner, Alhan Gedik, Özcan Ergiydiren
+- **Kazananlar:**
+  - Birincilik (54321-A): Erdoğan Elmas
+- _Not: Mimari danışman raporu birinci projenin uygulanabilirliğini sorguluyor._
 
 ### 1985024 — Altındağ Belediyesi Belediye Sarayı ve Çevre Düzenlemesi Proje Yarışması
 - **İdare:** None  
@@ -3477,21 +3532,36 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
 - **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
-### 1985019 — Trabzon Sahil Şeridi Çevre Düzenlemesi
+### 1985019 — Trabzon Sahil Şeridi Çevre Düzenleme ve Mimari Proje Yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1985-06-24
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Prof. Niyazi Duman, Doç. Dr. Zafer Ertürk, Doç. Dr. Gülsün Sağlamer
+- **Kazananlar:**
+  - 1. Ödül (12527): Selim Velioğlu
+  - 2. Ödül (60029): Hasan Özbay, A. Tamer Başbuğ
+  - 3. Ödül (10999): Erkin Erten
+  - 4. Mansiyon (18196): Ümit Güzel Yardımoğlu, M. Reşat Sümerkan, M. Ali Yardımoğlu
+  - 5. Mansiyon (36140): Necdet Kırhan Yazıcı, Sonay Çevik, Gülhan Aydıntan
+- _Not: 1 ve 9 no'lu projeler maliyet tavanını aştığı için yarışma dışı._
 
 ### 1985017 — İzmir Bornova Fen Lisesi Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** T.C. Bayındırlık ve İskan Bakanlığı  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1985-06-10/11
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Güngör Kaftancı, Ergun Unaran, Aydın Pelin (?), Fevzi Akansel
+- **Kazananlar:**
+  - 1. Ödül (03462): İ. Yalçın İleri, R. Behçet Ökte, Yüksel Tür
+  - 2. Ödül (12537): Murat Artu, Emine Dişli
+  - 3. Ödül (13537): Alpay Aşkun, İlgi Yüce Aşkun
+  - 1. Mansiyon (02010): Semra Uygur, Özcan Uygur
+  - 2. Mansiyon (23585): Nuran Karaaslan, Merih Karaaslan
+  - 3. Mansiyon (47147): Sinan Şenil, Hadi Diler
+  - 4. Mansiyon (11414): Mazhar Berke, İsmail Keçeli, Özgül Elçi, Nükhet Pakiz Erbay
+  - 5. Mansiyon (25310): Şahsuvar Talay, Mehmet Şanlı, Mehmet Fevzi Sözen
+- _Not: Açılabilir kayıtlı projeler: 4 (Semih Göğüş, Zeki Ağaçgözgü), 5 (Ersan Çetinkale), 13 (Naci Günel), 29 (Aytek/Neşe/Mustafa K. İtez), 34 (Osman Akkocaoğlu)._
 
 ### 1985015 — İstanbul Çamlıca Dinlenme ve Rekreasyon Merkezi Mimari Proje Yarışması
 - **İdare:** T.C. Bayındırlık ve İskan Bakanlığı  
@@ -3766,10 +3836,10 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
 - **Ödüller:** 
 - **Asli jüri:** A. Teoman Germaner (Prof. Dr.), Ümit Serdaroğlu (Prof. Dr.), Ayşen Ergin (Doç. Dr.), Şükran Başaran, Ziya Tanalı
 - **Kazananlar:**
-  - 1. Ödül (16169): Metin Hepgüler, İlhan Şahin
-  - 2. Ödül (10271): Şevket Sinan (okuma belirsiz)
-  - 3. Ödül (None): Kemal Çorapçıoğlu, Yusuf Cavsezer
-  - 1. Mansiyon (44629): Fatih Gorbon, Kaya Dinçer, Çiğdem (soyadı okunamadı)
+  - 1. Ödül (16169): Y. Metin Hepgüler, İlhan Şahin
+  - 2. Ödül (10271): Şevket Sunar
+  - 3. Ödül (33954): Kemal Çorapçıoğlu, Yusuf Cavsezer
+  - 1. Mansiyon (44629): Fatih Gorbon, Kaya Dinçer, Çiğdem Parlar
   - 2. Mansiyon (14257): Öner Tokcan, Hulusi İtri Gönül
   - 3. Mansiyon (86315): Özgür Ecevit
   - 4. Mansiyon (53984/A): Erdal Kemahlıoğlu
@@ -3829,11 +3899,19 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1983008 — Çalışma Bakanlığı Binası Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** T.C. Çalışma Bakanlığı  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1983-11-23/24
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Kazananlar:**
+  - 1. Ödül (None): 
+  - 2. Ödül (None): 
+  - 3. Ödül (None): 
+  - 1. Mansiyon (None): 
+  - 2. Mansiyon (None): 
+  - 3. Mansiyon (None): 
+  - 4. Mansiyon (None): 
+  - 5. Mansiyon (None): 
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1983007 — Cumhurbaşkanlığı Hizmet Binası Mimari Proje Yarışması
@@ -3866,13 +3944,22 @@ Toplam işlenen yarışma: **345** · Sonucu arşivde olan: **83**
 
 ## 1981
 
-### 1981007 — Isparta Devlet Mühendislik ve Mimarlık Akademisi Kampüsü
-- **İdare:** None  
-- **Tür:** None
-- **Takvim:** 
+### 1981007 — Isparta Devlet Mühendislik ve Mimarlık Akademisi Mimari Proje Sınırlı Yarışması
+- **İdare:** T.C. İmar ve İskan Bakanlığı  
+- **Tür:** Sınırlı
+- **Takvim:** juri: 1981-11-02/04
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Sezar Aygen, Şükran Başaran, Fikret ? (soyadı okunamadı), Şeref Gedik
+- **Kazananlar:**
+  - 1. Ödül (12345): Erdoğan Elmas
+  - 2. Ödül (80001): Tanju Kaptanoğlu
+  - 3. Ödül (18430): Alpay Aşkun
+  - 1. Mansiyon (97381): Edip Önder Us
+  - 2. Mansiyon (12745): Affan Yatman
+  - 3. Mansiyon (16343): Yusuf Dino
+  - 4. Mansiyon (19877): Yalçın İleri
+  - 5. Mansiyon (33585): Yıldırım Sağlıkova
+- _Not: Yer görmeye bizzat gitmeyen 2 davetlinin projelerinin, sıralamadan sonra yarışma dışı bırakılmasına 4-1 karar verildi (karşı oy Sezar Aygen); tutanakta hangileri olduğu belirtilmiyor._
 
 ### 1981006 — Gecekondu Önleme Bölgeleri ve Geri Kalmış Yörelerde Kiralık Konut
 - **İdare:** None  

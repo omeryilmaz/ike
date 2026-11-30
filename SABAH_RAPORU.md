@@ -10,7 +10,8 @@
 - **2019 → 2010** arası işlendi (Drive __arsiv/2010_2019): **112 yarışma** kaydı, **11'ünde** kazanan listesi var; geri kalanı kısa kayıt (çoğunun adı klasör adından). Ayrıntı: NOTLAR.md '2010–2019 arşivi'.
 - **2009 → 2000** işlendi (Drive __arsiv/2000_2009): **35 yarışma**, **8'inde** kazanan listesi (2000001 yalnız sıra no). Paylaşım klasörü + tutanak kopyası yalnız bu 8'i için açıldı. Ayrıntı: NOTLAR.md '2000–2009 arşivi'.
 - **1999 → 1990** işlendi: **70 yarışma**, **24'ünde** kazanan listesi (birkaçı kısmi). Paylaşım klasörleri henüz açılmadı. Ayrıntı: NOTLAR.md '1990–1999 arşivi'.
-- 1980'ler, 1970'ler işlenmedi.
+- **1989 → 1980** işlendi: **68 yarışma**, **23'ünde** kazanan listesi (21'inde adlar, 2'sinde yalnız derece–sıra no). OCR kalitesi düşük; birçok eşleme tahmini. Paylaşım klasörleri açılmadı. Ayrıntı: NOTLAR.md '1980–1989 arşivi'.
+- 1970'ler işlenmedi.
 - 2020'den 7 yarışma kısa kayıt: 001, 002, 006, 008, 013, 016, 018; 017 Aydınlatma'nın yalnız ön seçimi var.
 - 2021'den 7 yarışma **kısa kayıt** (ad + şartname kopyası; takvim/jüri/ödül okunmadı): 001, 005, 010, 013, 014, 015, 017.
 - 2022003 İzmir Ekonomi şartnamesi görüntü tabanlı → OCR gerekli.

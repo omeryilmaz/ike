@@ -24391,14 +24391,13 @@
     "sira_no": 8,
     "rumuz": "16169",
     "muellifler": [
-     "Metin Hepgüler",
+     "Y. Metin Hepgüler",
      "İlhan Şahin"
     ],
-    "danismanlar": [
-     "M. Selimoğlu"
-    ],
+    "danismanlar": [],
     "yardimcilar": [
-     "Refai (heykeltıraş-modelist, soyadı okunamadı)"
+     "M. Selimoğlu",
+     "Refainer (heykeltıraş-modelist, ad okunamadı)"
     ]
    },
    {
@@ -24406,20 +24405,20 @@
     "sira_no": 10,
     "rumuz": "10271",
     "muellifler": [
-     "Şevket Sinan (okuma belirsiz)"
+     "Şevket Sunar"
     ],
     "danismanlar": [],
     "yardimcilar": [
-     "Tüten Suna",
-     "Selçuk Evgi",
+     "Tüten Sunar",
+     "Selçuk Evci",
      "Göksel Işoğlu",
      "Ata Tayman"
     ]
    },
    {
     "derece": "3. Ödül",
-    "sira_no": null,
-    "rumuz": null,
+    "sira_no": 11,
+    "rumuz": "33954",
     "muellifler": [
      "Kemal Çorapçıoğlu",
      "Yusuf Cavsezer"
@@ -24436,10 +24435,13 @@
     "muellifler": [
      "Fatih Gorbon",
      "Kaya Dinçer",
-     "Çiğdem (soyadı okunamadı)"
+     "Çiğdem Parlar"
     ],
     "danismanlar": [],
-    "yardimcilar": []
+    "yardimcilar": [
+     "Dilek Erbil",
+     "Suha Durukan"
+    ]
    },
    {
     "derece": "2. Mansiyon",
@@ -24454,15 +24456,19 @@
    },
    {
     "derece": "3. Mansiyon",
-    "sira_no": null,
+    "sira_no": 36,
     "rumuz": "86315",
     "muellifler": [
      "Özgür Ecevit"
     ],
-    "danismanlar": [],
+    "danismanlar": [
+     "Mustafa Düzgün (inş. müh.)",
+     "Orcan Gündüz (peyzaj)",
+     "Ekrem Görenli",
+     "Oral Okay"
+    ],
     "yardimcilar": [
-     "Dilek Erbil",
-     "Suha Durukan"
+     "Atilla Türkoğlu"
     ]
    },
    {
@@ -24491,7 +24497,7 @@
     "yardimcilar": []
    }
   ],
-  "kazananlar_notu": "Kimlik tespit tutanağı OCR çok bozuk; rumuz ve bazı adlar belirsiz (2.M rumuzu 14237/14257, 5.M 13572/B–13579/B). Teyit gerekli.",
+  "kazananlar_notu": "Kimlik tespit tutanağı IV (temiz OCR kopyası: kimlik_tespit_tutanagı.pdf 126F8fcYDEc1u_Cdc8_ecJRDPv2_UY_Eb) ile düzeltildi. Jüri: Başkan Prof. Orhan Alsaç; asli Prof. Dr. A. Teoman Germaner, Doç. Dr. Aygen Ergin, Nejat Özbaykal, Prof. Dr. Ümit Serdaroğlu, Ziya Tanalı; danışman B. Alb. Selami Başaran, Nevzat Yüzbaşıoğlu, Şükran Başaran, Prof. Dr. Yüksel Öztan. Jüri 1984-03-16. Sıra no'lar rumuz listesinden.",
   "kaynak": {
    "tutanak": "1984006_1_tutanak_kimlik_tespit_ocr.pdf (1VLSa9whOIuqOx2WsseMZ0PttwVovthJn)"
   },
@@ -24716,16 +24722,93 @@
   "klasor": "1983008_calisma_bakanligi_binasi_mimari_proje_yarismasi",
   "klasor_id": "1z_5ODi0PeLfiOILmQwV1iQs5kYf5IN_0",
   "ad": "Çalışma Bakanlığı Binası Mimari Proje Yarışması",
-  "idare": null,
+  "idare": "T.C. Çalışma Bakanlığı",
   "tur": null,
-  "yer": null,
-  "takvim": {},
-  "juri": {},
+  "yer": "Ankara",
+  "takvim": {
+   "juri": "1983-11-23/24"
+  },
+  "juri": {
+   "baskan": "Ergun Unaran",
+   "uyeler_ocr": [
+    "Hami Doğruer",
+    "Esen Onat",
+    "Yalçın İleri",
+    "A. Orhan Başekim (?)"
+   ]
+  },
   "oduller": {},
-  "katilim": null,
-  "kazananlar": null,
-  "kazananlar_notu": "Sonuç/kimlik tutanağı arşivde bulunamadı.",
-  "kaynak": {},
+  "katilim": 35,
+  "kazananlar": [
+   {
+    "derece": "1. Ödül",
+    "sira_no": 34,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Ödül",
+    "sira_no": 14,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Ödül",
+    "sira_no": 18,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "1. Mansiyon",
+    "sira_no": 7,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "2. Mansiyon",
+    "sira_no": 21,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "3. Mansiyon",
+    "sira_no": 19,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "4. Mansiyon",
+    "sira_no": 24,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   },
+   {
+    "derece": "5. Mansiyon",
+    "sira_no": 10,
+    "rumuz": null,
+    "muellifler": [],
+    "danismanlar": [],
+    "yardimcilar": []
+   }
+  ],
+  "kazananlar_notu": "Yalnız jüri raporu ve tutanak III-IV (OCR) var; derece–sıra no eşlemesi kesin, müellif/rumuz yok. 1. Ödül uygulanabilir.",
+  "kaynak": {
+   "juri_raporu": "1983008_3_juriraporu_ocr.pdf (1v6BpqA0bVNXUlWi0vtZ1JDkYSbhHGNu4)"
+  },
   "notlar": "Kısa kayıt: ad klasör adından; şartname okunmadı.",
   "belgeler": []
  },

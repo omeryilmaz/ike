@@ -25,6 +25,7 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2020: 19 yarışma. Sonuçlu (isimli): 003 İBB Kent Mobilyaları ve Oyun-Rekreasyon (2 kategori, 25 derece), 004 Haliç Kıyıları (7 bölge, 40 derece), 005 İzmit Fethiye Caddesi, 007 Taksim (uluslararası, 3 eşdeğer ödül + 5 eşdeğer mansiyon), 010 Denizli Meserret Sokak (profesyonel + öğrenci), 011 Salacak, 012 Kadıköy Meydanı, 014 Theodosius Limanı, 015 İstanbul'un Mezarları (19 mezar, 58 derece), 019 Üsküdar'da Mimar Sinan'ı Anmak. Sonuç var ama isimsiz: 009 Bakırköy Meydanı (eşdeğer ödüller 9, 12, 23; kimlik tutanağı yok). Yalnız ön seçim: 017 İBB Aydınlatma Ürünleri (8 ekip geçti). Kısa kayıt (ad + şartname kopyası): 001 İZTO Binası, 002 Meles Çayı, 006 İzmir Ana Transfer Merkezi, 008 Uşak Yayalaştırılan Sokaklar, 013 Talas Mevlana Meydanı, 016 Melikgazi Buluşma Noktası, 018 Bursa Hanlar Çarşıbaşı (sonuç 2021'de olabilir).
 - 2009→2000: 35 yarışma (8 sonuçlu). Ayrıntı: "2000–2009 arşivi" bölümü.
 - 1999→1990: 70 yarışma (24 sonuçlu). Ayrıntı: "1990–1999 arşivi".
+- 1989→1980: 68 yarışma (23 sonuçlu; 21'inde ad var). Ayrıntı: "1980–1989 arşivi".
 
 ## Arşivde tespit edilen sorunlar
 - Kullanıcının yerinde açtığı 1_/3_/4_ klasörlerindeki bazı dosyalar yanlış sınıflanmış (zemin etüdü "rapor", yol kotu tutanağı "tutanak" sayılmış). Paylaşım ağacında içeriğe göre düzeltildi.
@@ -90,3 +91,12 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - OCR'ı olmayan `tutanak.pdf`'ler (taranmış; read_file_content metin vermeyebilir) okunmadı: 1990001?/1990002?/… klasör eşleşmesi yapılmadı — ör. 1149qIlF5GEIxemkDtlbWoGrhPsoYCFaA, 1F43NMxiVGMvuYD7Q5AIskhwLQZsWUhnk, 1mmJq8gTR-eip_eTeQGURt3xoC5MVhP8V, 1JU-x1iXKDPrdwEvm0ZsaKR-tN8pfRIGJ, 1FgRIdwbjsv6oAWWs7F0yUYDdKdi44ywf, 1JUS7xRble3kDVsT2qtpj_yZUaCdpJeO-, 1F71XjafcQRLspbuLHQBbss2tmFlR1C7a, 1x_pdDrCB0NiyHLfjeDEEXJO4AJiLd4PL, 1C-IxjggFPeHLm_hZIQcHBeCQzKBAS8Jv, 16a7YTC6xflcd_Tq9BcoyDJNI7PGZ20R5, 1U7azYFExT0A1O7osP3AV2O9TAecg64XP (parentId'ler). Bunlar sonuçsuz görünen yarışmalara ait olabilir.
 - Paylaşım klasörü ve kopyalar 1990'lar için **açılmadı** (bütçe); yapılacaklar listesinde.
 - Şartnameler okunmadı.
+
+## 1980–1989 arşivi (Drive __arsiv/1980_1989)
+- 68 yarışma klasörü; tümü kayda girdi (adlar klasör adından).
+- Kazanan listesi olan 23 yarışma: 1981007 Isparta DMMA (sınırlı), 1983008 Çalışma Bakanlığı (yalnız derece–sıra no), 1984004, 1984006 Kabatepe Şehitliği, 1984008, 1984015, 1984018, 1984023, 1985005, 1985006, 1985007, 1985011, 1985013, 1985015 Çamlıca, 1985017 Bornova Fen Lisesi, 1985019 Trabzon Sahil Şeridi, 1985025 TOKİ Hizmet Binası (sınırlı; yalnız birincilik), 1986004 Antalya Otogar, 1986007 Gaziantep Belediyesi, 1986008 Giresun Hükümet Konağı, 1987004 Bursa Otogar, 1988006 Petrol Ofisi istasyonları, 1988009 Ankara Kalesi (yalnız derece–sıra no).
+- **OCR güvenilirliği düşük:** 1988006 (font tanınmamış; yalnız 3. Ödül kesin), 1986008 (3. Ödül, 3. Mansiyon adları), 1986007 (1. Ödül mimar adları OCR'da yok), 1985025 (jüri listesi). Mimar/mühendis ayrımı birçok kayıtta tahmini; `kazananlar_notu`'na bakın.
+- 1984006 kaydı, sınıflandırılmamış `kimlik_tespit_tutanagı.pdf` (126F8fcYDEc1u_Cdc8_ecJRDPv2_UY_Eb) ile düzeltildi; bu dosya Kabatepe'ye ait.
+- 1986008'in 1. Mansiyon adları (M. Mürşit Günday, M. Fatih Özgöz) 1987004 tutanağındaki aynı ekipten düzeltildi.
+- Okunmayan jüri raporları (ad içermiyor olabilir): 1984002 (okundu, sonuç yok), 1984009, 1985014, 1985022, 1985024, 1987003, 1987004 raporu.
+- Paylaşım klasörleri 1980'ler için açılmadı; şartnameler okunmadı.
