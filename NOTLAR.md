@@ -22,6 +22,7 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2023: 2/2 tamam. Sonuçlu: 001 İBB Kültür Sanat Odağı. Sonuçsuz: 002 İzmir Şehir Meclisleri.
 - 2022: 12 klasör, 11 yarışma (2022014 = 2022005'in kopyası). Sonuçlu (isimli): 001 Fatih Topkapı Kaleiçi, 008 Küçükçekmece Lagünü. Sonuç var ama isimsiz (yalnız sıra no): 002 Ankara 100. Yıl Anıtı, 004 100. Yıl Çarşısı. Ödül verilmedi: 006 Edirne. Sonuçsuz: 003 İzmir Ekonomi (şartname görüntü, OCR gerek), 005 Yeşil Alanlarda Sanat, 007 AKM Heykel, 009 Konya, 010 Gebze, 015 Söğüt.
 - 2021: 12 yarışma. Sonuçlu (isimli): 004 Büyükada Fayton Meydanı, 007 Salgınlar ve Sağlık Emekçileri (İBB), 016 Tarsus Şelalesi. Sonuç var ama isimsiz: 003 İBB Sosyal Merkezler (5 alan, 30 derece; yalnız sıra/rumuz). Tam kayıt ama sonuçsuz: 012 Bursa Kent Mobilyaları. Kısa kayıt (yalnız ad + şartname kopyası; takvim/jüri okunmadı): 001 Ankara Sağlık Çalışanlarına Şükran, 005 Gaziantep 100. Yıl Anıtı, 010 Talas Millet Bahçesi, 013 Antakya Köprübaşı, 014 Şanlıurfa Kızılay, 015 Nilüfer Sağlık Çalışanlarına Yapıt, 017 Adana 5 Ocak Parkı. Bu kısa kayıtlarda paylaşım klasöründe yalnız dolu alt klasörler açıldı.
+- 2020: 19 yarışma. Sonuçlu (isimli): 003 İBB Kent Mobilyaları ve Oyun-Rekreasyon (2 kategori, 25 derece), 004 Haliç Kıyıları (7 bölge, 40 derece), 005 İzmit Fethiye Caddesi, 007 Taksim (uluslararası, 3 eşdeğer ödül + 5 eşdeğer mansiyon), 010 Denizli Meserret Sokak (profesyonel + öğrenci), 011 Salacak, 012 Kadıköy Meydanı, 014 Theodosius Limanı, 015 İstanbul'un Mezarları (19 mezar, 58 derece), 019 Üsküdar'da Mimar Sinan'ı Anmak. Sonuç var ama isimsiz: 009 Bakırköy Meydanı (eşdeğer ödüller 9, 12, 23; kimlik tutanağı yok). Yalnız ön seçim: 017 İBB Aydınlatma Ürünleri (8 ekip geçti). Kısa kayıt (ad + şartname kopyası): 001 İZTO Binası, 002 Meles Çayı, 006 İzmir Ana Transfer Merkezi, 008 Uşak Yayalaştırılan Sokaklar, 013 Talas Mevlana Meydanı, 016 Melikgazi Buluşma Noktası, 018 Bursa Hanlar Çarşıbaşı (sonuç 2021'de olabilir).
 
 ## Arşivde tespit edilen sorunlar
 - Kullanıcının yerinde açtığı 1_/3_/4_ klasörlerindeki bazı dosyalar yanlış sınıflanmış (zemin etüdü "rapor", yol kotu tutanağı "tutanak" sayılmış). Paylaşım ağacında içeriğe göre düzeltildi.
@@ -32,6 +33,10 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - 2022014_yesil_alanlarda_sanat klasörü 2022005'in birebir kopyası.
 - 2022015 Söğüt/3_rapor, 2022008/3_rapor, 2022004/3_rapor: şartname ekleri (analiz/jeoradar/KAİP raporları) rapor klasörüne konmuş.
 - 2022002 ve 2022004: ödül alanların kimlik tespit tutanağı arşivde yok.
+- 2020 jüri değişiklikleri (şartnameye göre): 2020005 İzmit'te Ali Kural ve Nermin Tirben yerine yedekler; 2020007 Taksim'de Manuel de Rivero yerine Arman Akdoğan, Korhan Gümüş yerine Oktay Özel.
+- 2020004 Haliç/3_rapor: plan raporları (200MB'lık) şartname eki olarak rapor klasöründe.
+- 2020006 İzmir otogar: sonuç belgesi yok, yalnız yarışma kitabı (kitap.pdf, 119MB) var — sonuçlar orada olabilir.
+- 2020010 Merkezefendi ödül listeleri el yazısı/tarama; OCR isimleri kontrol edilmeli, iki teşvik ödülünün sıra no'su okunamadı.
 
 ## Yöntem notları
 - Klasör başına: 1_/2_/3_/4_ alt klasörlerinin doğrudan çocukları + kök listelenir (sartname_ekleri ve 5_projeler atlanır).

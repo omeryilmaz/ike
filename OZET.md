@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **41** · Sonucu arşivde olan: **17**
+Toplam işlenen yarışma: **60** · Sonucu arşivde olan: **28**
 
 
 ## 2026
@@ -580,3 +580,374 @@ Toplam işlenen yarışma: **41** · Sonucu arşivde olan: **17**
 - **Kazananlar:** — Arşivde sonuç belgesi yok — eklenmesi gerekiyor.
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Vr_J7p0H3V5eE-Z9NjRMJarJDEA0d9RX
 - _Not: Kısa kayıt: yarışma adı belirlendi; takvim/jüri/ödül için şartname henüz ayrıntılı okunmadı (sonraki tur)._
+
+
+## 2020
+
+### 2020019 — Üsküdar'da Mimar Sinan'ı Anmak Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Kültür Varlıkları Daire Başkanlığı  
+- **Tür:** Uluslararası, serbest güzel sanat eseri yarışması (Türkçe/İngilizce; dijital teslim)
+- **Takvim:** ilan: 2020-09-22; soru_son: 2020-10-21; cevap_ilan: 2020-10-26; teslim: 2021-01-06 23:59; kargo_son: 2021-01-13; juri: 2021-01-16 (kimlik tespit 2021-06-05); kolokyum_odul: 2021-01-30
+- **Ödüller:** esdeger_odul: 3 x 20.000 €; mansiyon: 15.000 / 12.500 / 10.000 / 7.500 / 5.000 €
+- **Asli jüri:** Nilüfer Ergin Doğruer (Heykeltıraş, Jüri Başkanı), Rahmi Aksungur (Heykeltıraş), Emre Arolat (Mimar), Levent Çalıkoğlu (Sanat Tarihçisi), Kerem Erginoğlu (Mimar), Neslihan Pala (Heykeltıraş), Han Tümertekin (Mimar)
+- **Kazananlar:**
+  - Eşdeğer Ödül (17A28Y39): Birge Yıldırım Okta (Mimar), Gürkan Okta (Mimar), Burak Arifoğlu (Mimar)
+  - Eşdeğer Ödül (8M19B305): Paşa Kaya (Mimar, Peyzaj Mimarı), Ezel Yağmur Çebi Okumuş (Mimar, Peyzaj Mimarı), Cemil Hamdi Okumuş (Peyzaj Mimarı)
+  - Eşdeğer Ödül (HA603415): İbrahim Alp (Şehir Plancısı, Ekip Temsilcisi), Sena Miray Karakaş (Mimar), Jülide Alp (Şehir Plancısı)
+  - 1. Mansiyon (71371251): Umut Baykan (Mimar), Doğuşcan Aladağ (Mimar)
+  - 2. Mansiyon (5210AU7R): Ajdin Bajrovic (Mimar)
+  - 3. Mansiyon (KZTNS014): Sinan Günay (Mimar), Nurhayat Öz (Mimar)
+  - 4. Mansiyon (41709285): Celal Abdi Güzer (Mimar, Ekip Temsilcisi), Lale Özgenel (Mimar), Zehra Akdemir Veryeri (Mimar), Müjdat Kadri Atabaş (Mimar), Hayri Baysak (Peyzaj Mimarı)
+  - 5. Mansiyon (672762XJ): Aykut Erol (Endüstriyel Ürün Tasarımcısı)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1bKRWzCA4VZiayQx8VBpkSQmA6pscayDA
+- _Not: Eşdeğer ödüller arasından uygulanacak proje halk oylaması + jüri + yerel yönetim sıralamasıyla seçilecekti (şartname). Kimlik zarfları 5 Haziran 2021'de açıldı._
+
+### 2020018 — Bursa Hanlar Bölgesi Çarşıbaşı Kentsel Tasarım Proje Yarışması
+- **İdare:** Bursa Büyükşehir Belediyesi  
+- **Tür:** Kentsel tasarım proje yarışması
+- **Takvim:** sartname_tarihi: 2020-09-15; son_basvuru: 2020-12-25
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1LHxY7ckZL5Mwgf7_1m7mB9tEbS8yFKmn
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı yok; jüri ve takvim için şartname tam okunmadı. Şartname 15 Eylül 2020 tarihli; son başvuru 25.12.2020. Sonuç muhtemelen 2021'de._
+
+### 2020017 — İstanbul Senin - Aydınlatma Ürünleri Tasarımı Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi (Park, Bahçe ve Yeşil Alanlar Daire Başkanlığı)  
+- **Tür:** Ön seçimli (portfolyo) tasarım yarışması
+- **Takvim:** onsecim_juri: 2020-09-24
+- **Ödüller:** 
+- **Asli jüri:** Duygu Çakır, Kurtul Erkmen, Şule Koç, Atilla Kuzu, Faruk Uyan
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1JjU84i9ZBnFCzaHmThZNqXsKj9MlsGSW
+- _Not: Arşivde yalnızca ön seçim tutanağı (24.09.2020) var: 26 başvurudan 8'i (sıra no 2, 5, 6, 7, 10, 12, 17, 23) ön seçimi geçti. Final sonucu arşivde yok; 'revizyon_kenet_istanbulseninaydinlatmaprojesi.pdf' uygulamaya geçen ekip olabilir (doğrulanmadı)._
+
+### 2020016 — Kayseri Melikgazi Buluşma Noktası Ulusal Fikir Yarışması
+- **İdare:** Melikgazi Belediyesi (Kayseri)  
+- **Tür:** Ulusal fikir yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1FTMLDA_sZqw9JjyB7NgRTfRy9HBc_iN_
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı yok; jüri ve takvim için şartname tam okunmadı._
+
+### 2020015 — İstanbul'un Mezarları Tasarım Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Kültür Varlıkları Daire Başkanlığı  
+- **Tür:** Serbest, ulusal güzel sanat eserleri yarışması — 19 ayrı mezar için ayrı ödüller
+- **Takvim:** ilan: 2020-08-07; kayit_son: 2020-09-18; soru_son: 2020-10-12; cevap_ilan: 2020-10-15; teslim: 2020-11-24; kargo_son: 2020-11-26; juri: 2020-12-02/07; kolokyum_odul: 2020-12-12
+- **Ödüller:** her_mezar_icin: 1. Ödül 12.500 TL, 2. Ödül 7.500 TL; satin_alma: Toplam 40.000 TL
+- **Asli jüri:** Gevher Gökçe (Sanat Tarihçisi, Jüri Başkanı), Bulut Cebeci (Mimar), Ferit Özşen (Heykeltıraş), Seyhun Topuz (Heykeltıraş), Ertuğ Uçar (Mimar)
+- **Kazananlar:**
+  - Adile Naşit — 1. Ödül (36952): Adem Şahinoğlu (Mimar)
+  - Adile Naşit — 2. Ödül (16957): İsmail Kerem Erginoğlu (Mimar, Ekip Temsilcisi), Ayşe Kübra Göç (Mimar), Katharina Anna Thomas (Mimar)
+  - Adile Naşit — Satın Alma (36948): Sedat Dulkadiroğlu (Mimar)
+  - Ahmet Mete Işıkara — 1. Ödül (09415): Ceren Bilgin (Mimar, Ekip Temsilcisi), Setenay Kamazoğlu (Mimar), Tolga Gündoğdu (Sahne Tasarımcısı)
+  - Ahmet Mete Işıkara — 2. Ödül (37190): Hüseyin Öztürk (Peyzaj Mimarı)
+  - Âşık Daimi — 1. Ödül (02381): Deniz Uygur (Mimar)
+  - Âşık Daimi — 2. Ödül (17970): Cihan Sevindik (Mimar, Ekip Temsilcisi), Sıddık Güvendi (Mimar)
+  - Âşık Daimi — Satın Alma (96837): Ezgi Gündüz Çetinkaya (Mimar), Füsun Tamer Türer (Mimar), Can Türer (Mimar)
+  - Cihat Burak — 1. Ödül (03785): Coşkun Alper Derinboğaz (Mimar, Ekip Temsilcisi), Enise Burcu Derinboğaz (Peyzaj Mimarı)
+  - Cihat Burak — 2. Ödül (12798): Ali Cengizkan (Mimar, Ekip Temsilcisi), Müge Cengizkan (Mimar), Fatih Yavuz (Mimar), Emre Şavural (Mimar), Pınar Ünal (Mimar), Hasan Hüseyin Özdurmuş (Mimar), Özlem Kurtçu (Mimar), Merve Uğurlu (Öğrenci), Nilsu Taşel (Öğrenci), Beyza Ayaz (Öğrenci), Berk Bingöl (Öğrenci), Emre Cansever (Öğrenci)
+  - Cihat Burak — Satın Alma (61594): Adem Şahinoğlu (Mimar)
+  - Didem Madak — 1. Ödül (10598): Ali Cengizkan (Mimar, Ekip Temsilcisi), Müge Cengizkan (Mimar), Fatih Yavuz (Mimar), Emre Şavural (Mimar), Pınar Ünal (Mimar), Hasan Hüseyin Özdurmuş (Mimar), Özlem Kurtçu (Mimar), Merve Uğurlu (Öğrenci), Nilsu Taşel (Öğrenci), Beyza Ayaz (Öğrenci), Berk Bingöl (Öğrenci), Emre Cansever (Öğrenci)
+  - Didem Madak — 2. Ödül (74128): Pınar Kılıç (Mimar), Merve Coşkun (Mimar)
+  - Didem Madak — Satın Alma (98460): Sabri Gökmen (Mimar), Eren Demir (Öğrenci), Abdullah Berat Kara (Öğrenci)
+  - Elmalılı Muhammed Hamdi Yazır — 1. Ödül (29150): Rumeysa Zeynep Kurtuluş (Mimar), Zeynep Nur Şahbaz (Mimar)
+  - Elmalılı Muhammed Hamdi Yazır — 2. Ödül (81321): Deniz Uygur (Mimar)
+  - Elmalılı Muhammed Hamdi Yazır — Satın Alma (71364): Ezgi Gündüz Çetinkaya (Mimar), Füsun Tamer Türer (Mimar), Can Türer (Mimar)
+  - Eremya Çelebi Kömürciyan — 1. Ödül (73524): Elif Simge Fettahoğlu Özgen (Mimar), Ceylan Gezer Çatalbaş (Mimar), Canan Ganiç (Mimar), Sena Özfiliz (Mimar)
+  - Eremya Çelebi Kömürciyan — 2. Ödül (59281): Musa Can Çilek (Mimar)
+  - Eremya Çelebi Kömürciyan — Satın Alma (83512): Ferhat Bulduk (Mimar), Hümeyra Kanitoğlu (Öğrenci)
+  - Eremya Çelebi Kömürciyan — Satın Alma (24736): Erkut Sancar (Mimar)
+  - Eremya Çelebi Kömürciyan — Satın Alma (24061): İpek Palalı Tizer (Mimar), Zeynep Oksay (Peyzaj Mimarı), Ersin Demir (Makine Müh.)
+  - Eremya Çelebi Kömürciyan — Satın Alma (98652): Hasan Çalışlar (Mimar), Talia Nur Koç (Mimar), Katharina Anna Thomas (Mimar), Natali Koçyan Gazeroğlu (Mimar)
+  - Eremya Çelebi Kömürciyan — Satın Alma (36195): Mert Uslu (Tasarımcı), Nilay Özcan Uslu (Tasarımcı), Merve Çelik (Tasarımcı), Gülcan Gürsoy (Tasarımcı)
+  - Halide Edip Adıvar — 1. Ödül (28795): Mustafa Çağhan Keskin (Mimar, Ekip Temsilcisi), Ebru Ece Keskin (İç Mimar), Mert Okay (Öğrenci)
+  - Halide Edip Adıvar — 2. Ödül (13726): Pınar Gülpınar (Mimar)
+  - Halil Kaya — 1. Ödül (59283): Yusuf Burak Dolu (Mimar)
+  - Halil Kaya — 2. Ödül (57142): Berkayhan Soybora (Mimar)
+  - Halil Kaya — Satın Alma (35273): Evren Başbuğ (Mimar), Oğuz Bodur (Mimar), Nilay Altınay (İç Mimar)
+  - Hilmi Ziya Ülken — 1. Ödül (08132): Deniz Uygur (Mimar)
+  - Hilmi Ziya Ülken — 2. Ödül (54327): Erkut Sancar (Mimar)
+  - Lefter Küçükandonyadis — 1. Ödül (50738): Sevda Duygu Kolbay (Mimar), Sevgi Derya Kolbay (Heykeltıraş)
+  - Lefter Küçükandonyadis — 2. Ödül (47053): Burak Mesutoğlu (Mimar, Ekip Temsilcisi), Samet Bayrak (Mimar), Özgür Ceylan (Mimar), Ufuk Elbistan (Öğrenci)
+  - Mes'ud Cemil — 1. Ödül (94628): Bekir Sami Ateşci (Mimar), Numan Ebubekir Yüksel (Mimar)
+  - Mes'ud Cemil — 2. Ödül (92073): Nuray Uygur (Mimar), Alper Uygur (Yazar)
+  - Mes'ud Cemil — Satın Alma (24613): Pınar Gülpınar (Mimar)
+  - Naim Süleymanoğlu — 1. Ödül (73198): Deren Uysal (Mimar, Ekip Temsilcisi), Selen Özdoğan (Mimar, Şehir Plancısı), Dilara Yılmaz (Mimar)
+  - Naim Süleymanoğlu — 2. Ödül (30182): Adem Şahinoğlu (Mimar)
+  - Naim Süleymanoğlu — Satın Alma (50163): Damla Sari (Heykeltıraş)
+  - Naim Süleymanoğlu — Satın Alma (10387): Gözde Dalaklı (Mimar), Müge Öktem (Mimar), Seda Özten (Mimar)
+  - Neyzen Tevfik Kolaylı — 1. Ödül (25197): Nihal Konar Naş
+  - Neyzen Tevfik Kolaylı — 2. Ödül (80613): Füsun Tamer Türer (Mimar), Can Türer (Mimar), Ezgi Gündüz Çetinkaya (Mimar)
+  - Neyzen Tevfik Kolaylı — Satın Alma (63185): Hüsnü Ertuğ Atlı
+  - Neyzen Tevfik Kolaylı — Satın Alma (37220): İlker Turan (Mimar), Nevriye Pierson (İç Mimar), Berkan Çelik (Mimar), Emine Can (Peyzaj Mimarı), Alize Eren (İç Mimar), Zeynep Aslan (Peyzaj Mimarı)
+  - Optik Başkan — 1. Ödül (24869): Mustafa Çağhan Keskin (Mimar, Ekip Temsilcisi), Ebru Ece Keskin (İç Mimar), Mert Okay (Öğrenci)
+  - Optik Başkan — 2. Ödül (51862): Pınar Gülpınar (Mimar)
+  - Orhan Kemal — 1. Ödül (35972): Alican Tüfenkoğlu (Öğrenci), Kemal Taş (Öğrenci), Serhat Şen (Öğrenci)
+  - Orhan Kemal — 2. Ödül (07009): Evren Başbuğ (Mimar, Ekip Temsilcisi), Oğuz Bodur (Mimar), Nilay Altınay (İç Mimar)
+  - Turgut Uyar — 1. Ödül (93847): Havva Yetkin (Mimar), Büşra Kara (Mimar), Melike Sena Erden (Mimar), Alperen Coşkuner (Mimar)
+  - Turgut Uyar — 2. Ödül (27306): Füsun Tamer Türer (Mimar), Can Türer (Mimar), Ezgi Gündüz Çetinkaya (Mimar)
+  - Turgut Uyar — Satın Alma (42318): Merve Coşkun (Mimar), Pınar Kılıç (Mimar)
+  - Turgut Uyar — Satın Alma (36190): Hakan Tüzün Şengün (Mimar), Seda Kurt Şengün (Peyzaj Mimarı)
+  - Turgut Uyar — Satın Alma (10897): Ali Cengizkan (Mimar, Ekip Temsilcisi), Müge Cengizkan (Mimar), Fatih Yavuz (Mimar), Emre Şavural (Mimar), Pınar Ünal (Mimar), Hasan Hüseyin Özdurmuş (Mimar), Özlem Kurtçu (Mimar), Merve Uğurlu (Öğrenci), Nilsu Taşel (Öğrenci), Beyza Ayaz (Öğrenci), Berk Bingöl (Öğrenci), Emre Cansever (Öğrenci)
+  - Turgut Uyar — Satın Alma (91688): Eda Soylu (Sanatçı), Can Cumalı (Mimar), Çağlar İşbilir (Mimar)
+  - Ali Nezih Uzel — 1. Ödül (79513): Hüseyin Çınar (Mimar)
+  - Ali Nezih Uzel — 2. Ödül (38256): Aslıhan Sücüllü (Mimar), Batuhan Kumru (Mimar)
+  - Cevdet Kılıçlar - Necdet Yıldırım — 1. Ödül (16095): Talha Girgin (Mimar)
+  - Cevdet Kılıçlar - Necdet Yıldırım — 2. Ödül (63197): Ahmet Sait Uzunoğlu (Mimar)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1QKhszIuSnDQM-idtjn0OUIPGm5CGB-od
+- _Not: 13 ve 15 numaralı mezarlar (listede yok) yarışma dışı — muhtemelen yeterli kayıt yok. Derece adlarında mezar sahibinin adı önde._
+
+### 2020014 — Theodosius Limanı Arkeolojik Alanı Mimari Proje Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Kültür Varlıkları Daire Başkanlığı  
+- **Tür:** Serbest, ulusal mimarlık yarışması (ekipte mimar, peyzaj mimarı, inşaat müh. zorunlu)
+- **Takvim:** ilan: 2020-07-20; soru_son: 2020-08-13; cevap_ilan: 2020-08-17; teslim: 2020-10-26; kargo_son: 2020-10-30; juri: 2020-10-31 / 2020-11-02 (şartnamede 2020-11-07); kolokyum_odul: 2020-11-21
+- **Ödüller:** 1: 80.000 TL; 2: 60.000 TL; 3: 40.000 TL; mansiyon: 5 x 30.000 TL
+- **Asli jüri:** Nevzat Oğuz Özer (Mimar, Jüri Başkanı), Zeynep Eres Özdoğan (Mimar), Cem Sorguç (Mimar), Ata Turak (Peyzaj Plancısı), Tunç Tibet Akbaş (İnşaat Müh.)
+- **Kazananlar:**
+  - 1. Ödül (84102): Ilgın Avcı (Mimar, Ekip Başı), Alişan Çırakoğlu (Mimar), Eda Ekim Yılmaz (Peyzaj Mimarı), Efkan Solmaz (İnşaat Müh.)
+  - 2. Ödül (53980): Eren Başak (Mimar, Ekip Başı), Seray Türkay Coşkun (Mimar), Esatcan Çoşkun (Mimar), Doğuşcan Aladağ (Mimar), Zeynep Eraydın (Şehir Plancısı, Kentsel Tasarımcı), Funda Baş Bütüner (Peyzaj Mimarı), A. Güliz Bilgin Altınöz (Mimar, Koruma Uzmanı), Elifnaz Durusoy Özmen (Şehir Plancısı, Koruma Uzmanı), Özgün Özçakır (Mimar, Koruma Uzmanı), Gökçe Naz Soysal (Mimar), Metin Başaran (İnşaat Müh.)
+  - 3. Ödül (97153): Ş. Tülin Görgülü (Mimar, Ekip Başı), M. Ebru Erdönmez Dinçer (Mimar), Burak Haznedar (Mimar), F. Türköz Haznedar (Mimar), Fahri Celeb (İnşaat Müh.), Sezgin Karaman (Peyzaj Mimarı)
+  - 1. Mansiyon (47582): Kemal Bal (Mimar), Nil Bıçak (Mimar), Erol Kalmaz (Mimar), Doruk Kemal Kaplan (İnşaat Müh.), Gamze Alpan (Peyzaj Mimarı)
+  - 2. Mansiyon (82143): Recep Semizoğlu (Mimar), Baran Yardımcı (Mimar), Nergiz Koçak (Mimar), Damla İçyer (Mimar), Mehmet Kılıç (İnşaat Müh.), Altan Abdüloğlu (Peyzaj Mimarı)
+  - 3. Mansiyon (27914): Dilek Derman (Mimar, Ekip Başı), Bünyemin Derman (Y. Mimar), Ahmet Topbaş (İnşaat Müh.), Selin Etkinöz Tunçer (Peyzaj Mimarı)
+  - 4. Mansiyon (17969): Sıddık Güvendi (Mimar, Ekip Başı), Cihan Sevindik (Mimar), Barış Ekmekci (Peyzaj Mimarı), Mehmet Ali Yılmaz (İnşaat Müh.)
+  - 5. Mansiyon (47213): Bünyamin Atan (Mimar, Ekip Başı), Cansu Kabadayı (Peyzaj Mimarı), Furkan Şahin (İnşaat Müh.)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1hMERURUbpwG-7WYFYh7OSiEgMCFvgrZS
+- _Not: 1 no'lu proje (5. Mansiyon) kimlik zarfında inşaat müh. belgesi eksik olduğundan çıkarıldı; yerine 32 no'lu proje. 3_rapor'daki 25BİN raporu, Arkeoloji Müzeleri raporu, CDP raporu vb. şartname ekleri._
+
+### 2020013 — Kayseri Talas Mevlana Mahallesi Meydanı Ulusal Fikir Yarışması
+- **İdare:** Talas Belediyesi (Kayseri)  
+- **Tür:** Ulusal fikir yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1B4O49-VCXvASM7fmGqVsfb5EyUJ9QnHv
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı yok; jüri ve takvim için şartname tam okunmadı._
+
+### 2020012 — Kadıköy Meydanı Kentsel Tasarım Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Etüd ve Projeler Daire Başkanlığı  
+- **Tür:** Serbest, ulusal, kentsel tasarım yarışması (tek aşamalı)
+- **Takvim:** ilan: 2020-06-29; soru_son: 2020-07-29; cevap_ilan: 2020-08-05; teslim: 2020-10-13; kargo_son: 2020-10-15; juri: 2020-10-24; kimlik_tespit: 2020-10-27; kolokyum_odul: 2020-11-07
+- **Ödüller:** esdeger_odul: 3 × 150.000 TL; mansiyon: 5 × 50.000 TL; satin_alma: Toplam 100.000 TL
+- **Asli jüri:** Özgür Bingöl (Mimar), Hakan Demirel (Mimar), Ebru Firidin Özgür (Şehir Plancısı, Jüri Başkanı), Cem İlhan (Mimar), Seher Demet Kap Yücel (Peyzaj Mimarı)
+- **Kazananlar:**
+  - Eşdeğer Ödül (37859): Hatice Büşra Al Özdilek (Mimar, Ekip Başı), Ozan Özdilek (Mimar), Bihter Öztürk (Mimar), Arzu Kutkam Nuhoğlu (Peyzaj Mimarı), Bora Yerliyurt (Şehir Plancısı, Mimar), Mehmet Doruk Özügül (Şehir Plancısı)
+  - Eşdeğer Ödül (74368): Selahattin Tüysüz (Mimar, Ekip Başı), Hasan Sıtkı Gümüşsoy (Mimar), Erhan Vural (Mimar), Pelin Tüysüz (Mimar), Nursen Gümüşsoy Kısar (Peyzaj Mimarı), Serkan Sınmaz (Şehir Plancısı)
+  - Eşdeğer Ödül (71642): Mehmet Cemil Aktaş (Peyzaj Mimarı, Ekip Başı), Pınar Kesim Aktaş (Mimar), Şeyma Kahraman (Peyzaj Mimarı), Rümeysa Konuk (Peyzaj Mimarı), Ecem Sevin (Peyzaj Mimarı), Ezgi Umut Türkoğlu (Peyzaj Mimarı), Başak İncekara (Şehir Plancısı)
+  - 1. Mansiyon (17968): Cihan Sevindik (Mimar, Ekip Başı), Sıddık Güvendi (Mimar), Eda Ekim Yılmaz (Peyzaj Mimarı), Özge Müberra Akyüz (Şehir Plancısı)
+  - 2. Mansiyon (63415): İbrahim Alp (Şehir Plancısı), Sena Miray Karakaş (Mimar), Jülide Alp (Şehir Plancısı), Nur Soybelli Sezgin (Peyzaj Mimarı)
+  - 3. Mansiyon (38950): Gamze Çevik (Peyzaj Mimarı, Ekip Başı), Nur Hilal Makuloğlu (Peyzaj Mimarı), Ferdi İnanlı (Peyzaj Mimarı), Meryem Müzeyyen Fındıkgil (Mimar), Nurçe Düzalan Salman (Mimar), Ayça Öncü Yıldız (Şehir Plancısı), Süleyman Can Çinkılıç (Peyzaj Mimarı), Halil Eroğlu (Mimar), Canan Acar (Peyzaj Mimarı), Murat Şirin (Peyzaj Mimarı), Burak Baş (Peyzaj Mimarı), Celal Durmagel (Peyzaj Mimarı)
+  - 4. Mansiyon (25370): Emrehan Özcan (Şehir Plancısı, Ekip Başı), Doruk Görkem Özkan (Peyzaj Mimarı), Emre Kul (Peyzaj Mimarı), Berna Diler (Mimar), Serkan Köçer (Mimar)
+  - 5. Mansiyon (75391): Fatma Sezgin (Mimar, Şehir Plancısı, Ekip Başı), Süreyya Topaloğlu (Mimar), Firdevs Ünal (Mimar), Dilek Yürük (Peyzaj Mimarı)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1m30506vsx779SFACpkCB6UvdS3CnHQL9
+- _Not: Arşiv klasöründe 1_sartname / 2_soru_yanit alt klasörleri zaten var; kopyalar (…_kopya_2) da bulunuyor._
+
+### 2020011 — Salacak Kentsel Tasarım Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Etüd ve Projeler Daire Başkanlığı  
+- **Tür:** Serbest, ulusal, kentsel tasarım yarışması (tek aşamalı)
+- **Takvim:** ilan: 2020-06-18; soru_son: 2020-07-09; cevap_ilan: 2020-07-13; teslim: 2020-09-01; kargo_son: 2020-09-03; juri: 2020-09-11; kimlik_tespit: 2020-09-14; kolokyum_odul: 2020-09-19
+- **Ödüller:** esdeger_odul: 3 × 150.000 TL; mansiyon: 5 × 50.000 TL; satin_alma: Toplam 100.000 TL
+- **Asli jüri:** Evren Başbuğ (Mimar), Can Çinici (Mimar), Ahmet Zekai Görgülü (Şehir Plancısı, Mimar), Ersen Gürsel (Mimar, Jüri Başkanı), Ceyda Özbilen (Peyzaj Mimarı)
+- **Kazananlar:**
+  - Eşdeğer Ödül (91527): Bünyamin Derman (Mimar, Ekip Başı), Dilek Derman (Mimar), Mehmet Kadıoğlu (Şehir Plancısı), Başak Taş Özdemir (Peyzaj Mimarı)
+  - Eşdeğer Ödül (31628): Mehmet Cemil Aktaş (Peyzaj Mimarı, Ekip Başı), Pınar Kesim Aktaş (Mimar), Rümeysa Konuk (Peyzaj Mimarı), Ecem Sevin (Peyzaj Mimarı), Şeyma Kahraman (Peyzaj Mimarı), Ezgi Umut Türkoğlu (Peyzaj Mimarı), Başak İncekara (Şehir Plancısı)
+  - Eşdeğer Ödül (15289): Fatma Zeynep Altınbaşlı (Mimar, Ekip Başı), Tuna Han Koç (Mimar), Barış Ekmekçi (Peyzaj Mimarı), Ayşe Yıkıcı (Şehir ve Bölge Plancısı)
+  - 1. Mansiyon (47035): Ervin Garip (Y. Mimar, Ekip Başı), Banu Garip (Y. Mimar), Kamer Özaydan (Peyzaj Mimarı), Nesibe Atakul (Şehir Plancısı)
+  - 2. Mansiyon (None): İbrahim Tolga Han (Mimar, Ekip Başı), A. Eren Öztürk (Peyzaj Mimarı), Kerem Ganiç (Mimar), Zeynep Gülşah Aygün (Peyzaj Mimarı), Emre Sinan Sayın (Mimar), Mert Kalkan (Mimar), Ozan Önder Özener (Mimar), Reyhan Ganiç (Şehir Plancısı)
+  - 3. Mansiyon (90416): Ece Avcı (Mimar, Ekip Başı), Bahadır Kantarcı (Mimar), Yasemin Çetinkaya (Şehir Plancısı), Ece Kaya (Peyzaj Mimarı)
+  - 4. Mansiyon (28379): Murat Z. Memlük (Peyzaj Mimarı), Gökhan Aksoy (Mimar), Mehmet Nazım Özer (Şehir Plancısı), Sevgi Çalı Bulak (Peyzaj Mimarı), Ebru Dehmen Memioğlu (Peyzaj Mimarı), İsa Eren Akbıyık (Peyzaj Mimarı), Kıvanç Tunçkale (Peyzaj Mimarı), Ece Metin (Peyzaj Mimarı), Faruk Sarıhan (Peyzaj Mimarı)
+  - 5. Mansiyon (83175): Oğuzhan Yılmaz (Mimar, Ekip Başı), Betül Tokdemir (Peyzaj Mimarı), Ebru Çakmak (Şehir Plancısı)
+  - Satın Alma (71462): Sema Serim (Mimar, Ekip Başı), Duygu Ovacık Çoruh (Mimar), Umut Doğan (Şehir Plancısı), Özlem Atak Doğan (Mimar), Yusuf Doğan (Peyzaj Mimarı)
+  - Satın Alma (10723): Yaşar Metin Keskin (Mimar, Ekip Başı), Mehmet Zafer Akdemir (Mimar), Gonca Ertaş (Şehir Plancısı), Merve Tanfer (Peyzaj Mimarı), Ferhat Bulduk (Mimar), Ufuk Ergun (Mimar)
+  - Satın Alma (36284): Alişan Çırakoğlu (Mimar, Ekip Başı), Ilgın Avcı (Mimar), Tuğyan Kepkep (Peyzaj Mimarı), Şeyma Çakır (Şehir Plancısı)
+  - Satın Alma (92831): Deniz Aslan (Mimar), İpek Yürekli (Mimar), Arda İnceoğlu (Mimar), Elif Ütebay (Mimar), Selin Etkinöz Tunçer (Peyzaj Mimarı), Gamze Özer (Şehir Plancısı)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1vJtjJq3PDZMdHGR9ftnZtjTpfSg8cJtb
+- _Not: 2. Mansiyon (45) rumuzu kimlik tutanağında yazılmamış._
+
+### 2020010 — Meserret Sokak Ulusal Fikir Proje Yarışması
+- **İdare:** T.C. Merkezefendi Belediyesi (Denizli)  
+- **Tür:** Ulusal fikir proje yarışması — profesyonel ve öğrenci kategorileri
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:**
+  - Profesyonel — Eşdeğer Ödül (A15437): Merve Özgür (Mimar, Ekip Temsilcisi), Berke Meder (Mimar), Onursal Engel (Mimar)
+  - Profesyonel — Eşdeğer Ödül (A71628): Merve Akdağ Öner (Mimar, Ekip Temsilcisi)
+  - Profesyonel — Eşdeğer Ödül (A83752): Gizem Asıcı (Mimar, Ekip Temsilcisi), Yıldırım Erbaz (Mimar), Özge Uzunyayla (Mimar), Kemal Gülcü (Mimar)
+  - Öğrenci — Eşdeğer Ödül (B84627): Talia Nur Koç, Taha Nacar
+  - Öğrenci — Eşdeğer Ödül (B46082): Ayşe Selcan Şimşek, Gülnur Aktaş
+  - Öğrenci — Eşdeğer Ödül (35291): Umut Sarı, İlhan Tunç
+  - Öğrenci — Teşvik Ödülü (B26073): Hatice Şen, Nergis Dinçer
+  - Öğrenci — Teşvik Ödülü (B14652): Nilay Otçu, Ümmü Burcu Serin
+  - Öğrenci — Teşvik Ödülü (B35916): Mehmet Dikici
+  - Öğrenci — Teşvik Ödülü (B58039): Simay Turan, Gülse Barın, Durmuş Alper Aksu, İzzet İlgün
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1_uMmzLTKSyKz50mBHAJZ48FLvxGGz0Ra
+- _Not: Kazananlar ödül listesi tutanaklarından (OCR, isim yazımları kontrol edilmeli). Jüri ve takvim için şartname tam okunmadı; tutanak imzalarında Sevince Bayrak, Murat Şahin, Mehmet Dinçer, Eda Ekim, Seden Cinasal Avcı vb. görünüyor._
+
+### 2020009 — Bakırköy Cumhuriyet (Özgürlük) Meydanı Kentsel Tasarım Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Etüd ve Projeler Daire Başkanlığı  
+- **Tür:** Serbest, ulusal, kentsel tasarım yarışması
+- **Takvim:** ilan: 2020-03-09; soru_son: 2020-04-16; cevap_ilan: 2020-04-20; teslim: 2020-07-27; kargo_son: 2020-07-29; juri: 2020-08-08; kolokyum_odul: 2020-08-15
+- **Ödüller:** esdeger_odul: 3 × 100.000 TL; mansiyon: 5 × 30.000 TL; satin_alma: Toplam 50.000 TL
+- **Asli jüri:** Enise Burcu Derinboğaz (Peyzaj Mimarı), Gökçer Okumuş (Şehir Plancısı, Mimar), Feride Önal (Mimar, Jüri Başkanı), Kaya Sönmezler (Mimar), Birge Yıldırım Okta (Mimar)
+- **Kazananlar:**
+  - Eşdeğer Ödül (None): 
+  - Eşdeğer Ödül (None): 
+  - Eşdeğer Ödül (None): 
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1C1rlouxLZW1RXva9Bh7qq81sf-XX--tg
+- _Not: Takvim COVID nedeniyle güncellenmiş (07.05.2020 zeyilnamesi). Eşdeğer ödül raporu idare (uygulanabilirlik) değerlendirmesidir, jüri raporu değil._
+
+### 2020008 — Uşak Belediyesi Yayalaştırılan Sokaklar Mimarlık-Kentsel Tasarım Fikir Proje Yarışması
+- **İdare:** Uşak Belediyesi (TMMOB Mimarlar Odası Uşak Temsilciliği danışmanlığında)  
+- **Tür:** Serbest, bölgesel, tek aşamalı fikir proje yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Yfb9Mp0xO70rNa1G1hlZhs4zcCq2QhgZ
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı yok; jüri ve takvim için şartname tam okunmadı._
+
+### 2020007 — Taksim Kentsel Tasarım Yarışması (Taksim Urban Design Competition)
+- **İdare:** İstanbul Büyükşehir Belediyesi, Kültür Varlıkları Daire Başkanlığı  
+- **Tür:** Uluslararası, iki kademeli kentsel tasarım yarışması (dil: İngilizce; dijital teslim)
+- **Takvim:** ilan: 2020-03-02; soru_son_1: 2020-03-20; cevap_ilan_1: 2020-03-24; teslim_1: 2020-07-12; juri_1: 2020-07-18/22; ikinci_kademe_bildirim: 2020-07-24; soru_son_2: 2020-08-04; cevap_2: 2020-08-08; teslim_2: 2020-09-11; juri_2: 2020-09-17/20; kimlik_tespit: 2020-09-20; kolokyum_odul: 2020-09-26
+- **Ödüller:** birinci_kademe: İkinci kademeye geçen 20 projeye 5.000 € (her biri); esdeger_odul: 3 × 50.000 €; esdeger_mansiyon: 5 × 10.000 €; maket: Eşdeğer ödül başına istenirse ek 20.000 TL
+- **Asli jüri:** Ayşe Zeynep Ahunbay (Mimar), Arman Akdoğan (Mimar), İpek Akpınar Aksugür (Mimar), Can Kubin (Şehir Plancısı), Arzu Kutkam Nuhoğlu (Peyzaj Mimarı), Kerem Piker (Mimar, Jüri Başkanı), Rainer Schmidt (Peyzaj Mimarı)
+- **Kazananlar:**
+  - Eşdeğer Ödül (46Q35YX7): Şerif Süveydan (Mimar), Burcu Sevinç Yılmaz (Mimar), Rıfat Yılmaz (Mimar), Süleyman Yıldız (Mimar), Sezer Bahtiyar (Mimar), Murat Güvenç (Kentsel Tasarımcı), Herman Salm (Peyzaj Mimarı)
+  - Eşdeğer Ödül (48P12T05): Bünyamin Derman (Mimar), Dilek Derman (Mimar), Mehmet Kadıoğlu (Şehir Plancısı), Redife Kolçak (Peyzaj Mimarı)
+  - Eşdeğer Ödül (79CS5H8Y): Kutlu İnanç Bal (Mimar, Ekip Başı), Hakan Evkaya (Mimar), Barış Ekmekçi (Peyzaj Mimarı), Münire Sağat (Peyzaj Mimarı), Olgu Çalışkan (Şehir Plancısı)
+  - Eşdeğer Mansiyon (31ne58fi): Elmira Jafari (Mimar), Erfan Farahmand (Peyzaj Mimarı), Ahmad Moradian (Kentsel Tasarımcı)
+  - Eşdeğer Mansiyon (AAT4KS1M): Jaime Daroca Guerrero (Mimar, Şehir Plancısı), Jose Mayoral Moratilla (Mimar, Şehir Plancısı), Jose Ramon Sierra Gomez de Leon (Mimar, Şehir Plancısı), Beril Serbes (Mimar), Amanda Castellano (Mimar), Alonso Rosa (Şehir Plancısı), Oscar Blasco (Peyzaj Mimarı), Sergi Carulla (Peyzaj Mimarı)
+  - Eşdeğer Mansiyon (ct914736): Zuhal Kol (Mimar, Kentsel Tasarımcı, Ekip Başı), Carlos Zarco Sanz (Mimar, Şehir Plancısı), Berna Yaylalı (Peyzaj Mimarı), Ozan Önder Özener (Mimar)
+  - Eşdeğer Mansiyon (D5A2H9P4): Hayriye Eşbah Tuncay (Peyzaj Mimarı), Ebru Erbaş Gürler (Peyzaj Mimarı), Ayşen Tabak Oflaz (Peyzaj Mimarı), Ayça Keskin (Peyzaj Mimarı), Bengi Su Doğru (Peyzaj Mimarı), Oya Eşbah (Peyzaj Mimarı), Paolo Belloni (Mimar), Stefano Rolla (Mimar), Fatih Terzi (Şehir Plancısı), Okan Murat Dede (Şehir Plancısı)
+  - Eşdeğer Mansiyon (LF125TVP): Sinan Günay (Mimar, Ekip Başı), Nurhayat Öz (Mimar), A. İrfan Ertiş (Mimar), Seda Gecü (Mimar), C. Alphan Köroğlu (Şehir Plancısı), Çiğdem Gez Köroğlu (Peyzaj Mimarı)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1kASA8XczWh46r-6riZWsg4nd7Xh7B0zE
+- _Not: Şartnameye göre jüri değişikliği: asli üye Manuel de Rivero yerine yedek Arman Akdoğan; danışman Korhan Gümüş yerine Oktay Özel görev yaptı (kimlik tutanağı imza listesi). Tutanaklar İngilizce (official_record_*)._
+
+### 2020006 — İzmir Büyükşehir Belediyesi Ana Transfer Merkezi Mimari Proje Yarışması
+- **İdare:** İzmir Büyükşehir Belediyesi, Etüd Projeler Dairesi Başkanlığı  
+- **Tür:** Mimari proje yarışması, iki kademeli
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1K_efIs_JwQkZH3I0ZJjcIpCCs7oqlrp3
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı yok; jüri ve takvim için şartname tam okunmadı. Şartname 27.02.2020 tarihli; klasörde yarışma kitabı (kitap.pdf, 119MB) var — sonuçlar orada olabilir._
+
+### 2020005 — İzmit Belediyesi Fethiye Caddesi Yeniden Düzenleme Yarışması
+- **İdare:** T.C. İzmit Belediyesi  
+- **Tür:** Serbest, ulusal, ortakçıl yarışma
+- **Takvim:** ilan: 2020-01-27; soru_son: 2020-02-14; cevap_ilan: 2020-02-17; teslim_ilk_plan: 2020-03-31; kargo_son_ilk_plan: 2020-04-02; juri_ilk_plan: 2020-04-04; kolokyum_ilk_plan: 2020-04-11; juri: 2020-06-19/21
+- **Ödüller:** esdeger_odul: 3 × 30.000 TL; mansiyon: 3 × 15.000 TL
+- **Asli jüri:** Arif Bıltır (Mimar), Barış Ekmekçi (Peyzaj Mimarı), İnci Olgun (Mimar), İsa Eren Akbıyık (Peyzaj Mimarı), Sevince Bayrak Göktaş (Mimar)
+- **Kazananlar:**
+  - Eşdeğer Ödül (16425): Mehmet Cemil Aktaş (Peyzaj Mimarı)
+  - Eşdeğer Ödül (21830): Bedirhan Koç (Mimar, Ekip Temsilcisi), Melis Uludağ (Mimar)
+  - Eşdeğer Ödül (47193): Burak Pelenk (Mimar, Ekip Temsilcisi), Eda Yazkurt Pelenk (Mimar), Soysal Cirit (Mimar), Elif Turna (Mimar), Enver Yiğit Doğan (Öğrenci)
+  - 1. Mansiyon (14735): Ömer Yeşildal (Y. Mimar, Ekip Temsilcisi), Ayça Yazıcı (Y. Mimar)
+  - 2. Mansiyon (28617): Edis Bengi Erciyes (Peyzaj Mimarı, Ekip Temsilcisi), İbrahim Tolga Han (Mimar), Enes Burhan Pilavcı (Mimar)
+  - 3. Mansiyon (13648): Hayriye Eşbah Tunçay (Peyzaj Mimarı, Ekip Temsilcisi), Ayşen Oflaz (Peyzaj Mimarı, Mimar), Ayça Keskin (Y. Peyzaj Mimarı), Melis Muslubaş (Peyzaj Mimarı), Bengi Su Doğru (Peyzaj Mimarı), Berna Yaylalı (Peyzaj Mimarı)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1SIygJfV-ijBqO0U7EpAWOn4bSKrUGBLk
+- _Not: Şartnamedeki jüriden değişiklik: Ali Kural ve Nermin Tirben (jüri başkanı) yerine yedekler Arif Bıltır ve İsa Eren Akbıyık asli olarak görev yaptı; danışman Hüseyin Erol yerine Özgür Bingöl. Takvim COVID nedeniyle ertelendi (zeyilname 2). Arşivde uygulama ihale dosyası renderları da var (1OBdspA6MGDyX1hpWmlg6oOPfIUG7QySO). Şartname yalnızca .docx olarak bulundu._
+
+### 2020004 — İstanbul Senin Haliç Kıyıları Tasarım Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Park Bahçe ve Yeşil Alanlar Daire Başkanlığı  
+- **Tür:** Ön seçimli, ulusal, ortakçıl yarışma — 7 bölge, her bölgede 6 davetli ekip
+- **Takvim:** ilan_resmi_gazete: 2020-01-20; onsecim_sonuc_ilan: 2020-02-17; yer_gorme: 2020-02-20; soru_son: 2020-03-05; cevap_ilan: 2020-03-09; teslim: 2020-06-15; kargo_son: 2020-06-17; juri: 2020-06-30; kimlik_tespit: 2020-07-01; kolokyum: 2020-07-11
+- **Ödüller:** her_bolge_icin: 1. Ödül 50.000 TL, 2. Ödül 30.000 TL, 3. Ödül 20.000 TL, 3 × Mansiyon 15.000 TL
+- **Asli jüri:** Ayşen Ciravoğlu (Mimar), Zekai Görgülü (Mimar, Şehir Plancısı, Jüri Başkanı), Tülin Hadi (Mimar), Aygen Kalkavan (Peyzaj Mimarı), Ahmet Mucip Ürger (Mimar)
+- **Kazananlar:**
+  - 1. Bölge — 1. Ödül (13746): Emre Şavural (Mimar), Fatih Yavuz (Mimar), Pelin Yoncacı Arslan (Mimar), Evrim Ecem Açmalı (Mimar), Murat Z. Memlük (Peyzaj Mimarı), Ebru Dehmen Memioğlu (Peyzaj Mimarı), Sevgi Çalı (Peyzaj Mimarı), Kıvanç Tunçkale (Peyzaj Mimarı), Faruk Sarıhan (Peyzaj Mimarı), İsa Eren Akbıyık (Peyzaj Mimarı), Mehmet Nazım Özer (Şehir Plancısı)
+  - 1. Bölge — 2. Ödül (47169): Zuhal Kol (Mimar, Kentsel Tasarımcı), Meliz Akyol Alay (Peyzaj Mimarı), Rana İmam (Mimar), Zehra Saday Aygün (Mimar)
+  - 1. Bölge — 3. Ödül (71635): Hasan Sıtkı Gümüşsoy (Mimar), Erhan Vural (Mimar), Yasemin Tonbul Erkek (Peyzaj Mimarı), Ersin Cihan Erkek (Peyzaj Mimarı)
+  - 1. Bölge — 1. Mansiyon (17016): Nevzat Oğuz Özer (Mimar), Yasemen Say Özer (Mimar), Şafak Özgür Özkan (Mimar), Ege Özer (Şehir Plancısı), Cansev Rakipsiz Özer (Şehir Plancısı)
+  - 1. Bölge — 2. Mansiyon (92145): Kerem Piker (Mimar)
+  - 2. Bölge — 1. Ödül (68924): Ervin Garip (Mimar), Banu Garip (Mimar)
+  - 2. Bölge — 2. Ödül (94675): Murat Arif Suyabatmaz (Mimar), Hakan Demirel (Mimar)
+  - 2. Bölge — 3. Ödül (52837): Yusuf Burak Dolu (Mimar), Fatma Sezgin (Şehir Plancısı), Simge Çil (Mimar), Beyza Emir (Mimar), Firdevs Ünal (Mimar), Pelin Yıldız (Mimar), Sıla Bozdeveci (Mimar), Serkan Ateş (Mimar)
+  - 2. Bölge — 1. Mansiyon (74285): Bünyamin Derman (Mimar), Dilek Derman (Mimar), İsmail Hakkı (Tunçay) (Mimar), Hasan Öğüt (Mimar)
+  - 2. Bölge — 2. Mansiyon (23197): Sinan Günay (Mimar), Nurhayat Öz (Mimar)
+  - 2. Bölge — 3. Mansiyon (10955): Evren Başbuğ (Mimar), Oğuz Bodur (Mimar), Elif Geylani (Mimar), Nuran Altun (Peyzaj Mimarı), Mehmet Kaymaz (Mimar), Sara Kerimi (Mimar), Cansu Çelikyürek (Mimar), Dilşah Şatıroğlu (Mimar), Görkem Çekirge (Peyzaj Mimarı), Turkan Alp Önsal (Mimar)
+  - 3. Bölge — 1. Ödül (74619): Cemil Hamdi Okumuş (Peyzaj Mimarı), Ezel Yağmur Çebi Okumuş (Mimar, Peyzaj Mimarı), Paşa Kaya (Mimar, Peyzaj Mimarı), Emrah Bal (Mimar), Arzu Kalın (Peyzaj Mimarı), Emre Kul (Peyzaj Mimarı)
+  - 3. Bölge — 2. Ödül (85439): Barış Ekmekçi (Peyzaj Mimarı), Münire Sagat (Peyzaj Mimarı), Hakan Evkaya (Mimar), Kutlu İnanç Bal (Mimar)
+  - 3. Bölge — 3. Ödül (18769): Birge Yıldırım Okta (Mimar), Gürkan Okta (Mimar), Zeynep Şahin Ercan (Mimar)
+  - 3. Bölge — 1. Mansiyon (68253): İbrahim Tolga Han (Mimar), Kerem Ganiç (Mimar), Mert Kalkan (Mimar), A. Eren Öztürk (Peyzaj Mimarı), Çağlar Yılmaz (Mimar), Ozan Önder Özener (Mimar)
+  - 3. Bölge — 2. Mansiyon (36741): Burak Pelenk (Mimar), Eda Ekim Yılmaz (Peyzaj Mimarı), Ceyda Özbilen (Peyzaj Mimarı)
+  - 3. Bölge — 3. Mansiyon (01924): Arman Tolga Akdoğan (Mimar)
+  - 4. Bölge — 1. Ödül (15309): Doğu Kaptan (Mimar), Fatma Gençdoğuş Karabacak (Mimar, Kentsel Tasarımcı), Erkan Göray (Şehir Plancısı), Emre Uzer (Peyzaj Mimarı)
+  - 4. Bölge — 2. Ödül (24196): Ziya İmren (Mimar), Cansu Canaran (Şehir Plancısı), Banu Aksel Gürün (Şehir Plancısı), Ergün Özyörük (Peyzaj Mimarı, Mimar)
+  - 4. Bölge — 3. Ödül (53109): R. Anıl Binay (Mimar, Kentsel Tasarımcı), Deren Uysal (Mimar), Mert Uslu (Mimar), Nilay Özcan Uslu (Mimar), Selen Özdoğan (Şehir Plancısı)
+  - 4. Bölge — 1. Mansiyon (16232): Hasan Özbay (Mimar, Şehir Plancısı), Tamer Başbuğ (Mimar), Aslı Özbay (Mimar), Berkay Barış Çalışkan (Mimar)
+  - 4. Bölge — 2. Mansiyon (58246): Can Kubin (Şehir Plancısı), Zeynep Eraydın (Şehir Plancısı), Onur Yüncü (Mimar), Serdar Özbay (Şehir Plancısı), Yüksel Çetinkaya (Peyzaj Mimarı), Mustafa Raşit Şahin (Şehir Plancısı)
+  - 4. Bölge — 3. Mansiyon (52187): Arda İnceoğlu (Mimar), Başak Eren (Mimar), İpek Yürekli (Mimar)
+  - 5. Bölge — 1. Ödül (17539): A. Oktan Nalbantoğlu (Peyzaj Mimarı), B. Haldun Erdoğan (Mimar), Meryem Müzeyyen Fındıkgil (Mimar), Erhan Öncü (Şehir Plancısı, Mimar), Nurçe Düzalan Salman (Mimar), Ayça Öncü Yıldız (Şehir Plancısı), Gamze Çevik (Peyzaj Mimarı), Ferdi İnanlı (Peyzaj Mimarı), Süleyman Can Çinkılıç (Peyzaj Mimarı), Halil Eroğlu (Mimar), Murat Şirin (Peyzaj Mimarı), Burak Baş (Peyzaj Mimarı), Semih Söpçeler (Peyzaj Mimarı)
+  - 5. Bölge — 2. Ödül (12506): Serkan Yetgin (Mimar), Ayşen Balin Koyunoğlu (Peyzaj Mimarı), Necati Caner Altay (Şehir Plancısı), Rengin Haksal Akkaya (Peyzaj Mimarı), Yeşil Özerdem Yetgin (Mimar)
+  - 5. Bölge — 3. Ödül (17964): Sıddık Güvendi (Mimar), Cihan Sevindik (Mimar), Özge Müberra Akyüz (Şehir Plancısı), Gökşen Ezgi Boz (Peyzaj Mimarı)
+  - 5. Bölge — 1. Mansiyon (69028): Enise Burcu Derinboğaz (Peyzaj Mimarı), Alper Derinboğaz (Mimar)
+  - 5. Bölge — 2. Mansiyon (64901): Selami Demiralp (Peyzaj Mimarı), Alican Turgay Sezer (Peyzaj Mimarı)
+  - 6. Bölge — 1. Ödül (79384): Hatice Büşra Al Özdilek (Mimar), Ozan Özdilek (Mimar), Bihter Öztürk (Mimar)
+  - 6. Bölge — 2. Ödül (16097): Seden Cinasal (Mimar), Aslı Özbek (Mimar), Nihat Eyce (Mimar), Ramazan Avcı (Mimar), Savaş Zafer Şahin (Şehir Plancısı), Emrah Söylemez (Şehir Plancısı)
+  - 6. Bölge — 3. Ödül (57319): Meltem Erdem Kaya (Peyzaj Mimarı), H. Serdar Kaya (Şehir Plancısı, Mimar), S. Elif Serdar Yakut (Peyzaj Mimarı), Melisa Aksun (Peyzaj Mimarı), Mine Çiçek (Mimar), Ezgi Güler (Şehir Plancısı), Nergis Aşar (Peyzaj Mimarı)
+  - 6. Bölge — 1. Mansiyon (38529): Cem Sorguç (Mimar), Serra Ayhan (Mimar), Zeynep Hagur Sorguç (Peyzaj Mimarı), Elif Çelik Tangör (Mimar), Özgür Bingöl (Mimar), İlke Barka (Mimar), Deniz Gezgin (Mimar)
+  - 6. Bölge — 2. Mansiyon (90624): Hakan Tüzün Şengün (Mimar), Seda Kurt Şengün (Peyzaj Mimarı)
+  - 6. Bölge — 3. Mansiyon (38619): İhsan Murat Tabanlıoğlu (Mimar), Melkan Gürsel (Mimar)
+  - 7. Bölge — 1. Ödül (23278): Selahattin Tüysüz (Mimar), Serkan Sınmaz (Şehir Plancısı), Mehmet Ziya Alpertong (Peyzaj Mimarı)
+  - 7. Bölge — 2. Ödül (82417): Deniz Aslan (Mimar, Peyzaj Tasarımcısı), Sami Ata Turak (Orman Müh.), Deniz Zeynep Günöz (Peyzaj Mimarı), Melike Tuğçe Çelik (Peyzaj Mimarı), Yunus Enes Mete (Mimar), Pelin Su Karagöz (Mimar), Talip Doğu Ayan (Kentsel Tasarımcı, Peyzaj Mimarı)
+  - 7. Bölge — 3. Ödül (25307): Ayhan Usta (Mimar), Gülay Usta (Mimar), Ali Kemal Şeremet (Mimar), Engin Aktaş (Peyzaj Mimarı), Selin Karaibrahimoğlu (Şehir Plancısı)
+  - 7. Bölge — 1. Mansiyon (42836): Alişan Çırakoğlu (Mimar), Ilgın Avcı (Mimar)
+  - 7. Bölge — 2. Mansiyon (61352): Feride Önal (Mimar), Mehmet Zafer Akdemir (Mimar), Ali Kılıç (Mimar), Ercan Koç (Şehir Plancısı), Ayça Yeşim Çağlayan (Peyzaj Mimarı), Zeki Şerifoğlu (Mimar), Duygu Çıbuk (Mimar), Ekin Saraçgil (Mimar), Özgün Özbudak (Mimar), Delal Demirtaş (Mimar)
+  - 7. Bölge — 3. Mansiyon (25381): Deniz Dokgöz (Mimar), Ferhat Hacıalibeyoğlu (Mimar), Orhan Ersan (Mimar)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1xIdjtNLgpU1fB1IT0aN_9sdMFzFRtmLa
+- _Not: Takvim COVID nedeniyle güncellenmiş (23.04.2020 şartnamesi). 3_rapor klasöründe plan raporları (200MB+) şartname eki olarak duruyor._
+
+### 2020003 — İstanbul Senin Kent Mobilyaları ve Oyun-Rekreasyon Ürünleri Tasarımı Yarışması
+- **İdare:** İstanbul Büyükşehir Belediyesi, Park Bahçe ve Yeşil Alanlar Daire Başkanlığı (İSTON A.Ş. işbirliğiyle)  
+- **Tür:** Serbest, ulusal, ortakçıl tasarım yarışması — 2 kategori (Kent Mobilyaları; Oyun-Rekreasyon Ürünleri)
+- **Takvim:** ilan: 2020-01-20; soru_son: 2020-02-14; cevap_ilan: 2020-02-17; teslim_ilk_plan: 2020-04-08; kargo_son_ilk_plan: 2020-04-10; juri_ilk_plan: 2020-04-15; kolokyum_ilk_plan: 2020-04-25; kimlik_tespit: 2020-06-28
+- **Ödüller:** her_kategori_icin: 1. 80.000 TL, 2. 50.000 TL, 3. 30.000 TL, 4. 25.000 TL, 5. 20.000 TL; 5 × Mansiyon 15.000 TL; satin_alma: Her kategori için 20.000 TL
+- **Asli jüri:** Ümit Altun (Endüstri Ürünleri Tasarımcısı), İlke Barka (Mimar), Gülay Gamze Güven (Endüstri Ürünleri Tasarımcısı, Jüri Başkanı), Murat Z. Memlük (Peyzaj Mimarı), Ece Yalım (Endüstri Ürünleri Tasarımcısı)
+- **Kazananlar:**
+  - Kategori 1 (Kent Mobilyaları) — 1. Ödül (51327): Çiğdem Eren (Dr. Mimar), Başak Bakkaloğlu (Mimar), Cemal Çobanoğlu (Y. İç Mimar), Umut Erkin Güngör (Endüstri Ürünleri Tasarımcısı)
+  - Kategori 1 (Kent Mobilyaları) — 2. Ödül (96351): Elif Kadayıf (Endüstri Ürünleri Tasarımcısı), Murat Erbaş (Endüstri Ürünleri Tasarımcısı)
+  - Kategori 1 (Kent Mobilyaları) — 3. Ödül (46024): Ahmet Aykut Erol (Endüstri Ürünleri Tasarımcısı)
+  - Kategori 1 (Kent Mobilyaları) — 4. Ödül (13624): Çağrı Demirbaş (Endüstri Ürünleri Tasarımcısı)
+  - Kategori 1 (Kent Mobilyaları) — 5. Ödül (72410): Hande Cebeci (Mimar)
+  - Kategori 1 (Kent Mobilyaları) — 1. Mansiyon (75357): Efe Gözen (Y. Mimar)
+  - Kategori 1 (Kent Mobilyaları) — 2. Mansiyon (24619): Gökhan Ertürk (Endüstri Ürünleri Tasarımcısı)
+  - Kategori 1 (Kent Mobilyaları) — 3. Mansiyon (18032): İdil Çubukgil (Endüstri Ürünleri Tasarımcısı), Altıner Yıldırım (Mimar)
+  - Kategori 1 (Kent Mobilyaları) — 4. Mansiyon (48217): Teberdar Gürbey (Endüstri Ürünleri Tasarımcısı)
+  - Kategori 1 (Kent Mobilyaları) — 5. Mansiyon (64912-A): Ayşen Yudum Boytorun (Mimar)
+  - Kategori 1 (Kent Mobilyaları) — Satın Alma (17594): Ömer Altuğ Gönülal (Mimar), Fulya Kuşbabalı (Mimar)
+  - Kategori 1 (Kent Mobilyaları) — Satın Alma (11030): Evren Başbuğ (Y. Mimar, Ekip Temsilcisi), Oğuz Bodur (Mimar), Elif Geylani (Mimar), Oğuzhan Zeytinoğlu (Mimar), Cansu Çelikyürek (Y. Mimar), Nilay Altınay (İç Mimar), Dilşah Şatıroğlu (Mimar), Sara Kerimi (Mimar), Mehmet Kaymaz (Mimar)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — 1. Ödül (61803): Ozan Gürsoy (Y. Mimar, Ekip Temsilcisi), Umut Baykan (Y. Mimar)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — 2. Ödül (37190): Hüseyin Öztürk (Y. Peyzaj Mimarı)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — 3. Ödül (16840): Meryem Merve Topdaş (İç Mimar)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — 4. Ödül (78261): Murat Erbaş (Endüstri Ürünleri Tasarımcısı)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — 5. Ödül (19638): Deniz Özgür Gönç (Endüstri Ürünleri Tasarımcısı), Özlem Perşembe (Endüstri Ürünleri Tasarımcısı), Tuğçe Telci (Endüstri Ürünleri Tasarımcısı)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — 1. Mansiyon (14729): Muharrem Şeyda (Endüstri Ürünleri Tasarımcısı)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — 2. Mansiyon (48576): Uğur Güler (Mimar)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — 3. Mansiyon (17452): Sedat Dulkadiroğlu (Mimar)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — 4. Mansiyon (14926): Alper Arkun (Endüstri Ürünleri Tasarımcısı)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — 5. Mansiyon (75398): Yağmur Yenice (Mimar, Ekip Temsilcisi), Merve Dokumacı (Mimar)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — Satın Alma (31428): Gözde Dalaklı (Mimar), Oğuzhan Sadık Demircan (Mimar)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — Satın Alma (52084): Semih Çağlar Alkan (Endüstri Ürünleri Tasarımcısı)
+  - Kategori 2 (Oyun-Rekreasyon Ürünleri) — Satın Alma (18529): Furkan Şanlı (Mimar, Ekip Temsilcisi), Burak Emre Ekşi (Mimar)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1lTNnH1iz5f1cxgkHbKwhiGzkHuWnqJsd
+- _Not: Teslim/jüri tarihleri COVID nedeniyle ertelendi; kesin teslim tarihi zeyilnamede (şartnamede ilk plan var). Kimlik tespiti 28.06.2020._
+
+### 2020002 — Kentsel ve Ekolojik Omurga Olarak Meles Çayı Ulusal Kentsel Tasarım Fikir Projesi Yarışması
+- **İdare:** İzmir Büyükşehir Belediyesi  
+- **Tür:** Ulusal kentsel tasarım fikir projesi yarışması
+- **Takvim:** sartname_tarihi: 2020-01-17
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1bLe0MDXkijtRwnFLfFQn2IeiJs56IkCz
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı yok; jüri ve takvim için şartname tam okunmadı. Şartname 17 Ocak 2020 tarihli; klasörde şartname ekleri (2-1…2-11.pdf) ve veri klasörleri var._
+
+### 2020001 — İzmir Ticaret Odası Binası Yenileme Fikir Projesi Yarışması
+- **İdare:** İzmir Ticaret Odası (İZTO)  
+- **Tür:** Fikir projesi yarışması
+- **Takvim:** 
+- **Ödüller:** 
+- **Kazananlar:** — None
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1i0cdFWkRnEqHHmxvuUS9tB0Bu7k788h-
+- _Not: Kısa kayıt: arşivde kimlik/sonuç tutanağı yok; jüri ve takvim için şartname tam okunmadı. Şartname Ocak 2020 tarihli._
