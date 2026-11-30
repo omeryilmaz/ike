@@ -1,6 +1,6 @@
 # Yarışma Arşivi Özeti
 
-Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **66**
+Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **70**
 
 
 ## 2026
@@ -2449,12 +2449,31 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **66**
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1999003 — Muğla Dalaman Havalimanı Yeni Dış Hatlar Terminal Binası Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** T.C. Devlet Hava Meydanları İşletmesi (DHMİ) Genel Müdürlüğü  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1999-10-08/12
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Abdi Güzer (Doç. Dr., Jüri Başkanı), Orhan Şahinler, Ersen Gürsel, Cihat Fındıkoğlu, Erkut Şahinbaş, Mehmet Eğilmez (DHMİ), Halis Ertunç (DLH)
+- **Kazananlar:**
+  - 1. Ödül (73497): Emre Arolat
+  - 2. Ödül (43715): Ersin Pöğün, Volkan Duruk, Kıvılcım Duruk, Yüksel Pöğün, Can Aysan
+  - 3. Ödül (61042): Yakup Hazan
+  - 4. Ödül (57306): Murat Tabanlıoğlu
+  - 5. Ödül (14875): Can Çinici, Serdar Uçar, Çağlayan Çağbayır
+  - 6. Ödül (13131): Ali Evrenay Özveren
+  - 7. Ödül (32488): Kerem Yazgan, E. Özgür Özakın, H. Ertuğ Uçar, Mehmet V. Kütükçüoğlu
+  - 8. Ödül (12119): Hasan Özbay, Baran İdil, A. Tamer Başbuğ, Mürşit Günday, Faruk Eşim, Hayri Anamurluoğlu
+  - Satın Alma (00782): Sevinç Hadi, Cem İlhan, Şebnem Kürşat, Serdar Makinacı, Tülin Hadi
+  - Satın Alma (12388): Erhan A. Balkan, M. Fatih Gorbon, F. Şule Gorbon
+  - Satın Alma (22210): Selim Velioğlu, Özlem Berk, Cüneyt Bükülmez
+  - Satın Alma (22899): F. Semih Goral, Hüseyin Bütüner, Hilmi Güner, Eren Başak
+  - Satın Alma (25361): Hayri Anamurluoğlu, Baran İdil, Faruk Eşim, Hasan Özbay, Mustafa Mürşit Günday, Tamer Başbuğ
+  - Satın Alma (16728): Nimet Aydın
+  - Satın Alma (01100): Mustafa Yücesan, Hülya Şalk
+  - Satın Alma (10347): İlhan Selim Kural, Altuğ İşeri, Sinem Konu, Şebnem Sözer
+  - Satın Alma (77283): A. Öner İlhan, M. Nedim Dikmen
+  - Satın Alma (54821): Orhan Özgüner
+- _Not: Mehmet Eğilmez'in 1. ödüle muhalefet şerhi var. Jüri raporuna göre 'yüzyılın son mimari proje yarışması'._
 
 
 ## 1998
@@ -2531,12 +2550,13 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **66**
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1997019 — Isparta Çarşamba Pazarı Kentsel Tasarım ve Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** Isparta Belediyesi  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Takvim:** juri_on_toplanti: 1996-11-04
+- **Ödüller:** 1: 1.200.000.000 TL; 2: 900.000.000 TL; 3: 700.000.000 TL; mansiyon: 5 × 400.000.000 TL; satin_alma: 600.000.000 TL (toplam, jüri emrine)
+- **Asli jüri:** Işık Aydemir (Prof.), Ahmet ... (okunamadı), Ekin Çoban (okuma belirsiz), Hakkı Eser, Osman Aydın, Hasan Özbay, Baran İdil, Hakkı Bardakçı, G. Gülek Özer
+- **Kazananlar:** — Yalnız şartname öncesi jüri toplantı tutanağı (04.11.1996) bulundu; sonuç yok. Orijinal tutanak.pdf (1CgYSAfMN-0nQ_Lfd5S986gh2euPIq7ME) okunmadı.
+- _Not: Jüri adları ve görevleri OCR'dan, belirsiz._
 
 ### 1997009 — Konya Selçuklu Cemile Düzel Kız Meslek Lisesi Mimari Proje Yarışması
 - **İdare:** None  
@@ -2546,12 +2566,21 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **66**
 - **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
-### 1997006 — Kocaeli Derince Belediye Sarayı Alışveriş Merkezi Büro Kompleksi ve Çevre Düzenlemesi Mimari Proje Yarışması
-- **İdare:** None  
-- **Tür:** None
-- **Takvim:** 
+### 1997006 — Kocaeli Derince Belediye Sarayı, Alışveriş Merkezi, Büro Kompleksi ve Çevre Düzenlemesi Ulusal Mimari Proje Yarışması
+- **İdare:** T.C. Derince Belediyesi  
+- **Tür:** Ulusal mimari proje yarışması
+- **Takvim:** juri: 1997-10-25/26; sergi: 1997-11-24/12-07; kolokyum: 1997-12-07
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
+- **Asli jüri:** Turgut Övünç (Prof., Jüri Başkanı), Harun Özer (Prof.), Hüseyin Cengiz (Doç. Dr.), Zekeriya Polat (Prof.), Lütfi Yazıcıoğlu (Yrd. Doç. Dr.)
+- **Kazananlar:**
+  - 1. Ödül (41001): Mehmet Soylu, Mete Öz
+  - 2. Ödül (28897): Yavuz Selim Sepin
+  - 3. Ödül (34220): Ahmet Yertutan, Süleyman Bayrak
+  - 1. Mansiyon (00200): Yalçın Gültekin
+  - 2. Mansiyon (None): Ekin Çoban
+  - 3. Mansiyon (None): Ayşe Sevil Kahvecioğlu, Hüseyin L. Kahvecioğlu, Nurbin Paker
+  - 4. Mansiyon (47582): Sait Kozacıoğlu, Teoman Başaran
+  - 5. Mansiyon (17396): Feride Önal
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 
@@ -2590,20 +2619,40 @@ Toplam işlenen yarışma: **277** · Sonucu arşivde olan: **66**
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1996017 — Bursa Yıldırım Belediyesi Kültür Merkezi Mimari Proje Yarışması
-- **İdare:** None  
+- **İdare:** Bursa Yıldırım Belediyesi  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** teslim: 1996-07-22; juri: 1996-07-29/31
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** A. Demir (Prof., Jüri Başkanı), M. Ünügür (Prof. Dr.), C. Bayülgen (Prof. Dr.), T. Alton, K. Durusoy, E. Yenal, Nejat Gökay (yedekten)
+- **Kazananlar:**
+  - 1. Ödül (93443): Cem Açıkkol
+  - 2. Ödül (96528): Hüsnü Ceyhan, Ercan Türkaslan
+  - 3. Ödül (73124): Tan Kamil Gürel, Ela Çil
+  - 1. Mansiyon (12107): Tamer Başbuğ, Hasan Özbay, Baran İdil
+  - 2. Mansiyon (65731): Celal Abdi Güzer, Ayşe P. Take
+  - 3. Mansiyon (95648): Özlem Berk, Selim Velioğlu, Hüseyin L. Kahvecioğlu
+  - 4. Mansiyon (92969): Mustafa Mürşit Günday
+  - 5. Mansiyon (16001): Mehmet Soylu, Mete Öz
+- _Not: Asli üye Muzaffer Serdar katılamadı; 28 sıra no'lu proje yarışma dışı._
 
-### 1996016 — Bandırma Belediyesi Cin Çukuru Kent Merkezi Düzenleme Yarışması
-- **İdare:** None  
+### 1996016 — Bandırma Belediyesi Cinçukuru Kent Merkezi Geliştirme Ulusal Mimari Proje Yarışması
+- **İdare:** T.C. Bandırma Belediyesi  
 - **Tür:** None
-- **Takvim:** 
+- **Takvim:** juri: 1996-08-09/11
 - **Ödüller:** 
-- **Kazananlar:** — Sonuç/kimlik tutanağı arşivde bulunamadı.
-- _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
+- **Asli jüri:** Merih Karaaslan, Bora Akçay, Murat Uluğ, Kaan Özer, Durgut Ergin
+- **Kazananlar:**
+  - 1. Ödül (43417): Kerem Yazgan, Mehmet Kütükçüoğlu
+  - 2. Ödül (37159): Cem Açıkkol
+  - 3. Ödül (28941): Alparslan Batur, Oğuz Özer
+  - 1. Mansiyon (42718): Kenan Güvenç, Gülnur Özdağlar Güvenç, Süreyya Atalay
+  - 2. Mansiyon (07583): Sevinç Hadi, Tülin Hadi, Cem İlhan
+  - 3. Mansiyon (76996): Hüseyin Kahvecioğlu, Nurbin Paker, Sevil Kahvecioğlu
+  - Satın Alma (10001): Mehmet Soylu, Mete Öz
+  - Satın Alma (34576): Mine İnceoğlu, Necati İnceoğlu, Arda İnceoğlu
+  - Satın Alma (34790): Mustafa Emre Ergül
+  - Satın Alma (27119): Rasim Özveren
+- _Not: 1. Ödül tatbik kabiliyeti var._
 
 
 ## 1995
