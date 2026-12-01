@@ -10671,14 +10671,63 @@
   "idare": "DİSK, KESK, TMMOB ve TTB (10 Ekim anma)",
   "tur": "Uluslararası fikir ve tasarım projesi yarışması",
   "yer": "Ankara — Gar Meydanı (10 Ekim 2015 saldırısının anma yeri)",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "soru_son": "2019-12-06",
+   "yer_gorme": "2019-12-21",
+   "teslim": "2020-02-24",
+   "juri": "2020-02-29/03-01",
+   "kolokyum_odul": "2020-03-03",
+   "sonuc_ilan": "2020-03-05"
+  },
+  "juri": {
+   "danisman": [
+    "Emin Koramaz (TMMOB YK Başkanı)",
+    "Sinan Adıyaman (TTB Merkez Konsey Başkanı)",
+    "Arzu Çerkezoğlu (DİSK Başkanı)",
+    "Aysun Gezen (KESK Eş Başkanı)",
+    "Mehmet Bozgeyik (KESK Eş Başkanı)",
+    "Mehtap Sakinci Coşgun (10 Ekim Barış ve Dayanışma Derneği Başkanı)",
+    "Nalan Otan (Ankara BB Temsilcisi)"
+   ],
+   "asli": [
+    "Jale Erzen (Sanat Tarihçisi, Prof. Dr.)",
+    "Baykan Günay (Şehir Plancısı, Prof. Dr.)",
+    "Güven Arif Sargın (Mimar, Prof. Dr.)",
+    "Heba Safey Eldeen (Mimar, Prof. Dr.)",
+    "İclal Dinçer (Mimar, Şehir Plancısı, Prof. Dr.)",
+    "Stavros Stavrides (Mimar, Prof. Dr.)",
+    "Bülent Batuman (Mimar, Doç. Dr.)",
+    "Gaye Çulcuoğlu (Peyzaj Mimarı, Dr.)",
+    "Jean-François Pérouse (Şehirci, Dr.)",
+    "Jerzy Grochulski (Mimar, Dr.)",
+    "Metin Yurdanur (Heykeltıraş)"
+   ],
+   "yedek": [
+    "Gül Köksal (Mimar, Doç. Dr.)",
+    "Tolga Ünlü (Şehir Plancısı, Doç. Dr.)",
+    "Emel Akın (Mimar, Dr.)"
+   ],
+   "raportor": [
+    "Bilge Bektaş (Şehir Plancısı)",
+    "Özlem Deniz Uğur (Mimar)",
+    "Songül Üzgün (Mimar)"
+   ],
+   "raportor_yardimcisi": [
+    "Ayça Orhon (Mimar)",
+    "Murat Yıldız (Şehir Plancısı)"
+   ]
+  },
+  "oduller": {
+   "1": "10.000 USD",
+   "2": "8.000 USD",
+   "3": "6.000 USD",
+   "esdeger_mansiyon": "3 x 1.000 USD"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "1ERsoysjU8H59qpk5gY7p8WFqZspxGe6j"
+   "sartname": "2019004_1_sartname_23.11.2019.pdf (1sj8F3rhP_NeifATNJYUjOMbhNFvZGeJp)"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Sitede (v3) 2020022 '10 Ekim Anıtı ve Anma Yeri Proje Yarışması' ayrı kayıt olarak var; ilişki kontrol edilmeli.",
   "paylasim": {
@@ -10860,14 +10909,48 @@
   "idare": "Muğla (DEKAMER yerleşkesi) — idare şartnameden teyit edilmeli",
   "tur": "Fikir yarışması (ekip başı mimar)",
   "yer": "Muğla, Ortaca/Dalyan — İztuzu Kumsalı, DEKAMER yerleşkesi",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2019-05-13",
+   "soru_son": "2019-05-30",
+   "cevap_ilan": "2019-05-31",
+   "teslim": "2019-07-16",
+   "kargo_son": "2019-07-17",
+   "juri": "2019-07-22/26"
+  },
+  "juri": {
+   "danisman": [
+    "Mehmet Emin Birpınar (ÇŞB Bakan Yardımcısı, Prof. Dr.)",
+    "Mehmet Ali Kahraman (Tabiat Varlıklarını Koruma Genel Müdürü)",
+    "Mustafa Kolçak (TVKGM Genel Müdür Yrd. V.)"
+   ],
+   "asli": [
+    "Orhan İnce (Çevre Mühendisi, Prof. Dr.)",
+    "Yakup Kaska (Biyolog, Prof. Dr.)",
+    "Deniz Aslan (Y. Mimar, Peyzaj Tasarımcısı, Doç. Dr.)",
+    "Bünyamin Derman (Mimar)",
+    "Beyhan Oktar (Çevre Mühendisi, Dr.)"
+   ],
+   "yedek": [
+    "Mehtap Aldemir (Mimar)",
+    "Mehmet Nazım Özer (Şehir ve Bölge Plancısı)"
+   ],
+   "raportor": [
+    "Özlem Aksoy (Biyolog)",
+    "Dilek Deliçay (Çevre Mühendisi)",
+    "Alperen Kerküklü (İnşaat Mühendisi, Mimar)"
+   ]
+  },
+  "oduller": {
+   "1": "50.000 TL",
+   "2": "40.000 TL",
+   "3": "30.000 TL",
+   "mansiyon": "4 x 15.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "1uw1AtY4RlVa57Ydrks4q7-fM5vk0ve1O",
+   "sartname": "2019001 şartname (13PuE4ZDcBIrtRbuMcOVzrBiKeV8trzjt)",
    "sartname_16052019": "1ERz-gP_rBLdDfW69pxrRLe2AQGrY7JgS",
    "duzeltme_ilani": "1Jgzkr0JbCAniM0hpkvVs-0K3zQ9FCMnP"
   },
@@ -11228,14 +11311,54 @@
   "idare": "Akhisar Belediyesi",
   "tur": "Ulusal mimarlık ve kentsel tasarım fikir yarışması",
   "yer": "Manisa, Akhisar — Eski Belediye Meydanı ve yakın çevresi",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2018-11-28",
+   "soru_son": "2018-12-21",
+   "cevap_ilan": "2018-12-25",
+   "teslim": "2019-02-01",
+   "kargo_son": "2019-02-04"
+  },
+  "juri": {
+   "danisman": [
+    "Salih Hızlı (Akhisar Belediye Başkanı)",
+    "Adnan Kazmaoğlu (Mimar)",
+    "Mine Zeren (Mimar, Prof. Dr.)",
+    "Azmi Açıkdil (Mimar)",
+    "Mehmet Çelik (İnşaat Mühendisi)"
+   ],
+   "asli": [
+    "A. Emel Göksu (Şehir Plancısı, Prof. Dr.)",
+    "Ayhan Usta (Mimar, Prof. Dr.)",
+    "Deniz Dokgöz (Mimar, Doç. Dr., Jüri Başkanı)",
+    "Seçkin Kutucu (Mimar, Dr. Öğr. Üyesi)",
+    "Arzu Kutkam Nuhoğlu (Peyzaj Yüksek Mimarı)"
+   ],
+   "yedek": [
+    "Evren Erdin (Şehir Plancısı, Doç. Dr.)",
+    "Emre Torbaoğlu (Yüksek Mimar)",
+    "Defne Akşin Akyol (Peyzaj Yüksek Mimarı)"
+   ],
+   "raportor": [
+    "Nergiz Hızlı (Mimar)",
+    "D. Nur Akdere (Mimar)",
+    "Kübra Taşköprü (Yüksek Şehir Plancısı)"
+   ],
+   "raportor_yardimcisi": [
+    "Demet Uyar (Mimar)",
+    "Kürşat Yılmaz (Mimar)"
+   ]
+  },
+  "oduller": {
+   "1": "60.000 TL",
+   "2": "40.000 TL",
+   "3": "25.000 TL",
+   "mansiyon": "5 x 10.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "1DXGluEkid8zEKEzHsVEjxYbLBF1f7eod"
+   "sartname": "2018007 şartname (1V-kkZVWHJam_Ip7eQYNeA_cmsz59xj9J)"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı.",
   "paylasim": {
@@ -11262,14 +11385,54 @@
   "idare": "İstanbul Sanayi Odası",
   "tur": "Serbest ulusal tasarım yarışması (tüm tasarım ve sanat alanlarına açık)",
   "yer": "İstanbul, Beyoğlu — Odakule Binası pasajı (Meşrutiyet ve İstiklal caddeleri arası)",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2018-11-12",
+   "soru_son": "2018-12-14",
+   "cevap_ilan": "2018-12-18",
+   "teslim": "2019-02-12",
+   "kargo_son": "2019-02-14",
+   "juri": "2019-02-22",
+   "sonuc_ilan": "2019-02-26"
+  },
+  "juri": {
+   "danisman": [
+    "İrfan Özhamaratlı (İSO Yönetim Kurulu Başkan Yrd.)",
+    "Memduh Hacıoğlu (İSO Meclis Onur Üyesi)",
+    "Nazmi Durbakayım (Teknik Yapı YK Başkanı)",
+    "Neslihan Pala (Heykeltıraş, Prof.)",
+    "Selçuk Tecimen (Bilgisayar Mühendisi)"
+   ],
+   "asli": [
+    "Murat Gül (Mimar, Prof. Dr., Jüri Başkanı)",
+    "Yasin Çağatay Seçkin (Mimar, Prof. Dr.)",
+    "Ece Ceylan Baba (Mimar, Doç. Dr.)",
+    "Özgür Bingöl (Mimar, Doç. Dr.)",
+    "Sertaç Erten (Şehir Plancısı, Dr.)",
+    "Beyza Şat Güngör (Peyzaj Mimarı, Dr. Öğr. Üyesi)",
+    "Ahmet Zeki Turan (Endüstri Ürünleri Tasarımcısı, Doç. Dr.)"
+   ],
+   "yedek": [
+    "Gülname Turan (Endüstri Ürünleri Tasarımcısı, Prof. Dr.)",
+    "Arzu Nuhoğlu (Peyzaj Mimarı)",
+    "Ebru Firidin Özgür (Şehir Plancısı, Doç. Dr.)",
+    "Tolga Sayın (Mimar, Dr. Öğr. Üyesi)"
+   ],
+   "raportor": [
+    "Cevriye Bağdatlı (Uzman)",
+    "Özgür Esra Kahveci (Mimar)"
+   ]
+  },
+  "oduller": {
+   "1": "50.000 TL",
+   "2": "35.000 TL",
+   "3": "20.000 TL",
+   "mansiyon": "5 x 10.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "1VHjnkQNBtSqrZcmgLFHQmsyvXWrU9-j1"
+   "sartname": "2018006 şartname (1I4mLZj7_5LB8Q3eoOzemXk_QzZAxsbiu)"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı.",
   "paylasim": {
@@ -11296,14 +11459,56 @@
   "idare": "Lüleburgaz Belediyesi",
   "tur": "Mimari proje yarışması",
   "yer": "Lüleburgaz, Kırklareli",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2018-11-08",
+   "soru_son": "2018-11-16",
+   "cevap_ilan": "2018-11-23",
+   "teslim": "2019-01-18",
+   "juri": "2019-01-26",
+   "sonuc_ilan": "2019-02-04",
+   "sergi_bitis": "2019-02-10"
+  },
+  "juri": {
+   "danisman": [
+    "Keewon Hong (Kore Cumhuriyeti İstanbul Başkonsolosu)",
+    "Tevfik Erkan Olgay (Tuğgeneral, 65. Mekanize Piyade Tugay Komutanı)",
+    "Murat Gerenli (Belediye Başkanı)",
+    "Rasim Aslan (Başkan Yardımcısı)",
+    "Gökhan Kaya Atay (Başkan Yardımcısı)",
+    "Mehmet İbrikçi (Fen İşleri Müdürü)"
+   ],
+   "asli": [
+    "Aydan Balamir (Mimar)",
+    "Ayşen Savaş (Mimar)",
+    "Boğaçhan Dündaralp (Mimar)",
+    "Feride Önal (Mimar)",
+    "Yıldırım Gigi (Mimar)",
+    "Sunay Erdem (Peyzaj Mimarı)",
+    "Erdinç Keskin (İnşaat Mühendisi)"
+   ],
+   "yedek": [
+    "Gülnaz Güzeloğlu Yıldırım (Mimar)",
+    "Pınar Gökbayrak (Mimar)",
+    "Alper Tüfekçioğlu (Peyzaj Mimarı)",
+    "Kadir Kılınç (İnşaat Mühendisi)"
+   ],
+   "raportor": [
+    "Burcu Bağcı Uçar (Mimar)",
+    "Emre Dülger (Mimar)",
+    "Zeynep Altan (Endüstri Mühendisi)"
+   ]
+  },
+  "oduller": {
+   "1": "50.000 TL",
+   "2": "40.000 TL",
+   "3": "30.000 TL",
+   "mansiyon": "5 x 15.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "1w5T9UFEjBB0MZgCZ78G1B0gjZkjpJfCg",
+   "sartname": "2018005_1_ŞARTNAME YARIŞMA.pdf (1s1RNKJrCdaiCs5XK_cISHT6GI-Eh1iXn)",
    "soru_yanit": "1a7kCJS8zlPROswVHpmAFjxAfim9UQH1p",
    "ombudsman": "1CgnuKdwA8M86H_Int9l_zSGtH8KS4hQ-",
    "katilim_tutanagi": "1OoA8WddsZsT-vxoDlXCWO7hQemWFNgNt"
@@ -11333,14 +11538,61 @@
   "idare": "İller Bankası A.Ş.",
   "tur": "Fikir yarışması (4734 sayılı KİK)",
   "yer": null,
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2018-06-11",
+   "soru_son": "2018-07-02",
+   "cevap_ilan": "2018-07-09",
+   "teslim": "2018-09-10",
+   "juri": "2018-09-20"
+  },
+  "juri": {
+   "danisman": [
+    "Refik Tuzcuoğlu (ÇŞB Müsteşar Yardımcısı)",
+    "Yusuf Büyük (İller Bankası Genel Müdürü)",
+    "Banu Aslan Can (ÇŞB Yapı İşleri Genel Müdürü)",
+    "Yusuf Hakan Bektaş (İller Bankası Daire Başkanı)"
+   ],
+   "asli": [
+    "Y. Erdal Kayapınar (Yüksek Şehir Plancısı)",
+    "Gülser Çelebi (Mimar, Prof. Dr.)",
+    "Dicle Aydın (Mimar, Prof. Dr.)",
+    "Tuncer Çakmaklı (Mimar)",
+    "Gürol Baroncelli Sağıroğlu (Mimar)",
+    "İkram Çetin (Mimar)",
+    "Ayşegül Umutlu (Çevre Yüksek Mühendisi)"
+   ],
+   "yedek": [
+    "İdil Ayçam (Mimar, Doç. Dr.)",
+    "Köksal Alver (Kent Sosyoloğu, Prof. Dr.)",
+    "Hayri Ulvi (Şehir Plancısı, Dr.)",
+    "Merve Tuna Kayılı (Mimar, Dr.)"
+   ],
+   "raportor": [
+    "Ali Rıza Demirel (Şehir ve Bölge Plancısı)",
+    "İlknur Tekin (Mimar)",
+    "Umut Ayanoğlu (Mimar)"
+   ],
+   "raportor_yardimcisi": [
+    "Filiz Çelebi (Mimar)",
+    "Gülay Emerce (Uzman)",
+    "Gökhan Doğan (Uzman)",
+    "Özlem Duran (Y. Mimar)",
+    "Berna Çengel Koç (Mimar)",
+    "Ferdi Tağa (Uzman Yrd.)"
+   ]
+  },
+  "oduller": {
+   "1": "100.000 TL",
+   "2": "80.000 TL",
+   "3": "60.000 TL",
+   "mansiyon": "3 x 20.000 TL",
+   "satin_alma": "Her biri 6.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "16H2lxHZEPQ42Qq59Qp7QkELQdECYeeWM"
+   "sartname": "2018004_1_ŞARTNAME_1_Kamu Binaları.pdf (1AEwLzuSPIFyIlKJwc73q7Fy9gu86Tttx)"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Şartname Haziran 2018.",
   "paylasim": {
@@ -11367,14 +11619,43 @@
   "idare": "Türk Serbest Mimarlar Derneği (TSMD)",
   "tur": "Ulusal fikir yarışması (TSMD gönüllülük esaslı yarışma yönetmeliği)",
   "yer": null,
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2018-04-25",
+   "soru_son": "2018-05-02",
+   "cevap_ilan": "2018-05-04",
+   "teslim": "2018-06-14",
+   "juri": "2018-06-18",
+   "sonuc_ilan": "2018-06-21",
+   "kolokyum_odul": "2018-06-22"
+  },
+  "juri": {
+   "danisman": [
+    "Evnur Dinç Korkan (Aile adına)",
+    "Önder Kaya (Mimar)"
+   ],
+   "asli": [
+    "Yurdanur Sepkin (Mimar, Jüri Başkanı)",
+    "Aytek İtez (Mimar)",
+    "İlhan Kural (Mimar)",
+    "Ercan Çoban (Mimar)",
+    "Yeşim Hatırlı (Mimar)"
+   ],
+   "yedek": [
+    "Hacer Ayrancıoğlu Yetiş (Mimar)",
+    "Tülin Çetin (Mimar)"
+   ],
+   "raportor": [
+    "Derya Yazman Noyan (Şehir Plancısı)"
+   ]
+  },
+  "oduller": {
+   "not": "Para ödülü yok; seçilen proje ve 3 eşdeğer projeye Orhan Dinç koleksiyonundan kitap ve CD"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "1Oshs0kBfvykwA5tb6ptHSfXLAdC9vyXs"
+   "sartname": "2018003_1_79,orhandincmezariulusalfikiryarismasisartnamesipdf.pdf (1tpWp9HT-H15Wj2Q5oXdW0-ZS66ApZcD-)"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Şartname Nisan 2018.",
   "paylasim": {
@@ -11401,14 +11682,58 @@
   "idare": "Çanakkale Belediyesi",
   "tur": "Ulusal mimari proje yarışması",
   "yer": "Çanakkale Merkez, Kemalpaşa Mah., 178 ada 20-22, 47, 48 parseller (6.756 m², mevcut Belediye İş Merkezi ve Katlı Otopark)",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2018-04-17",
+   "soru_son": "2018-05-11",
+   "cevap_ilan": "2018-05-14",
+   "yer_gorme_son": "2018-06-13",
+   "teslim": "2018-07-10",
+   "kargo_son": "2018-07-13",
+   "juri": "2018-07-20",
+   "sonuc_ilan": "2018-07-25"
+  },
+  "juri": {
+   "danisman": [
+    "Ülgür Gökhan (Belediye Başkanı)",
+    "M. Kemal Albayrak (İmar ve Şehircilik Müdürü)",
+    "Abdullah Kelkit (Peyzaj Mimarı, Prof. Dr.)",
+    "Emin Ulugergerli (Jeofizik Müh., Doç. Dr.)",
+    "İpek Sakarya (Şehir Plancısı, Dr. Öğr. Üyesi)"
+   ],
+   "asli": [
+    "Emre Aysu (Mimar, Şehir Plancısı, Prof. Dr., Jüri Başkanı)",
+    "Hasan Ömer Korman (Mimar, Şehir Plancısı)",
+    "Yasemen Say Özer (Mimar, Doç. Dr.)",
+    "Tankut Balkır (İnşaat Yüksek Mühendisi)",
+    "Ali Emrah Ünlü (Mimar)"
+   ],
+   "yedek": [
+    "Arbil Ötkünç (Mimar, Doç. Dr.)",
+    "İsmail Çalışkan (İnşaat Mühendisi)",
+    "Özgür Şahan Özer (Şehir Plancısı)"
+   ],
+   "raportor": [
+    "Seyyide Gültekin (İnşaat Teknikeri)",
+    "Suzan Demir (İnşaat Teknikeri)",
+    "Merve Erdik (Mimar)"
+   ],
+   "raportor_yardimcisi": [
+    "Aynur Atan (Harita Kadastro Teknikeri)",
+    "Ahmet Yuran (Sanat Tarihçi)"
+   ]
+  },
+  "oduller": {
+   "1": "60.000 TL",
+   "2": "50.000 TL",
+   "3": "40.000 TL",
+   "mansiyon": "5 x 20.000 TL",
+   "satin_alma": "Toplam 30.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "1XU8EvkRpwIOYVP9opOxD9kNo5VJhafM6"
+   "sartname": "2018002_1_sartname.pdf (1pf3VSP03jQaMuhUZraj5TdzxLQfewE-q)"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı.",
   "paylasim": {
@@ -11435,14 +11760,54 @@
   "idare": "Mersin Büyükşehir Belediyesi",
   "tur": "Fikir projesi yarışması",
   "yer": "Mersin — Tevfik Sırrı Gür Stadyumu ile Çamlıbel Limanı arası kıyı",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2018-03-26",
+   "soru_son": "2018-04-16",
+   "cevap_ilan": "2018-04-19",
+   "yer_gorme_son": "2018-05-21",
+   "teslim": "2018-06-08"
+  },
+  "juri": {
+   "danisman": [
+    "Burhanettin Kocamaz (Mersin BB Başkanı)",
+    "İbrahim Genç (Yenişehir Belediye Başkanı)",
+    "Neşet Tarhan (Mezitli Belediye Başkanı)",
+    "Yalçın Yüksel (İnşaat Mühendisi, Prof. Dr.)",
+    "Ahmet Turgut (Yüksek Şehir Plancısı)"
+   ],
+   "asli": [
+    "Zekai Görgülü (Mimar, Şehir Plancısı, Prof. Dr., Jüri Başkanı)",
+    "Celal Abdi Güzer (Mimar, Prof. Dr.)",
+    "Hakan Demirel (Yüksek Mimar)",
+    "Levent Ünverdi (Şehir Plancısı, Dr.)",
+    "Yasemin Sarıkaya Levent (Şehir Plancısı, Yrd. Doç. Dr.)",
+    "Ömer Sakar (Mimarlar Odası Mersin Şube Başkanı)",
+    "Şeniz Ateş (Peyzaj Mimarı)"
+   ],
+   "yedek": [
+    "Esra Şahin Burat (Mimar, Doç. Dr.)",
+    "Elif Örnek Özden (Şehir Plancısı, Yrd. Doç.)",
+    "İpek Durukan (Mimar, Yrd. Doç. Dr.)",
+    "Onur Güngör (Peyzaj Mimarı, Yrd. Doç. Dr.)"
+   ],
+   "raportor": [
+    "Aras Özlem Doğan Topaloğlu (Mimar)",
+    "Havva Çakmak (Mimar)"
+   ],
+   "raportor_yardimcisi": [
+    "Mevlüt Eker (Şehir Plancısı)",
+    "İbrahim Can Ata (Şehir Plancısı)"
+   ]
+  },
+  "oduller": {
+   "esdeger_odul": "5 x 50.000 TL",
+   "satin_alma": "Toplam 20.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "1Hku_X5ySSmG6JuZQ3pXQraSO4N50ncNz"
+   "sartname": "2018001 şartname (1aUZ_6Y32H0imAHyDFsQzhngbjY3v9hRM)"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı.",
   "paylasim": {
@@ -11470,13 +11835,46 @@
   "tur": "Ulusal mimari proje yarışması",
   "yer": null,
   "takvim": {},
-  "juri": {},
+  "juri": {
+   "danisman": [
+    "Muhittin Selvitopu (Karabağlar Belediye Başkanı)",
+    "Hüseyin Hepşengünler (Mimar, Başkan Yardımcısı)",
+    "Özkan Yıldız (Sosyolog, Prof. Dr.)",
+    "Tuncer Baş (Alevi Derneği Başkanı, Dr.)",
+    "Mahir Polat (Sanat Tarihçi)",
+    "Ömer Yılmaz (Mimar)"
+   ],
+   "asli": [
+    "Nevzat Sayın (Mimar)",
+    "Mehmet Kütükçüoğlu (Mimar)",
+    "Hikmet Sivri Gökmen (Prof. Dr.)",
+    "Tamer Başbuğ (Mimar)",
+    "Deniz Dokgöz (Mimar, Doç. Dr.)",
+    "Muzaffer Tunçağ (İnşaat Müh.)"
+   ],
+   "yedek": [
+    "Orhan Ersan (Mimar)",
+    "Ebru Yılmaz (Mimar, Yrd. Doç. Dr.)",
+    "Sinan Omacan (Mimar)"
+   ],
+   "raportor": [
+    "Nil Yaprak (Mimar)",
+    "Yasemin Musal (Mimar)",
+    "Seda İlhan (Mimar)"
+   ],
+   "raportor_yardimcisi": [
+    "Özden Özgen",
+    "Raziye Aygün Öğrendi",
+    "Leyla Tarla",
+    "Ali İhsan İlhan"
+   ]
+  },
   "oduller": {},
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "0B3fZgOL--WoEdXFqMFJRWDRVLVk",
+   "sartname": "2017016 şartname taslağı (1yWQiKCcGZMsQb05cV0eEMvVnH5mcK7CB) — tarih ve ödüller 'belirlenecek'",
    "teknik_sartname": "0B3fZgOL--WoEOGlhNE5tSThZZXM"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı.",
@@ -11504,14 +11902,49 @@
   "idare": "Lüleburgaz Belediyesi",
   "tur": "Fikir yarışması",
   "yer": "Kırklareli, Lüleburgaz — Tosbağa Dere",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2017-10-02",
+   "soru_son": "2017-10-23",
+   "cevap_ilan": "2017-10-30",
+   "teslim": "2017-12-26",
+   "juri": "2018-01-06",
+   "sonuc_ilan": "2018-01-12",
+   "kolokyum_odul": "2018-02-03"
+  },
+  "juri": {
+   "danisman": [
+    "Emin Halebak (Belediye Başkanı)",
+    "Rasim Aslan (Belediye Başkan Yardımcısı)",
+    "Gökhan Kaya Atay (Plan Proje Müdürü)",
+    "Nalan Koç (Fen İşleri Müdürü)",
+    "Nermin Adak (İmar ve Şehircilik Müdürü)"
+   ],
+   "asli": [
+    "Hüseyin Sinan Omacan (Mimar, Jüri Başkanı)",
+    "Hakan Evkaya (Mimar)",
+    "Boğaçhan Dündaralp (Mimar)",
+    "Belemir Dalokay (Peyzaj Mimarı)",
+    "Murat Cemal Yalçıntan (Şehir Plancısı)"
+   ],
+   "yedek": [
+    "Sevince Bayrak Göktaş (Mimar)",
+    "Ümit Tarık Yaşar (Peyzaj Mimarı)",
+    "Aslı Öğüt Erbil (Şehir Plancısı)"
+   ],
+   "raportor": [
+    "Burcu Bağcı Uçar (Mimar)",
+    "Emre Dülger (Mimar)",
+    "Zeynep Tüfekçioğlu (Endüstri Mühendisi)"
+   ]
+  },
+  "oduller": {
+   "esdeger_odul": "5 x 60.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "0B3fZgOL--WoEdjRPdVVmbDNQak0",
+   "sartname": "2017015 şartname (1vf-FVUSm0Skx5V_AaKHHnMNtFc49l7Pj)",
    "katilim_tutanagi": "0B3fZgOL--WoEZGpGT2VCMk13dDQ"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. 4_tutanak'ta yalnız katılım tutanağı.",
@@ -11600,14 +12033,52 @@
   "idare": "TOKİ",
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2017-06-05",
+   "soru_son": "2017-06-23",
+   "cevap_ilan": "2017-07-05",
+   "teslim": "2017-08-25",
+   "juri": "2017-09-07"
+  },
+  "juri": {
+   "danisman": [
+    "Fatma Varank (ÇŞB Müsteşar Yard. V., Mimar)",
+    "Uğur İnan (TOKİ Daire Başkanı, Y. Şehir ve Bölge Plancısı)",
+    "Beşir Ayvazoğlu (Araştırmacı-Yazar)",
+    "Ömer L. Arı (Y. Mühendis)",
+    "İsmail Coşkun (Sosyolog, Prof. Dr.)",
+    "Kamil Bulut (Bakkallar Odası Başkanı)"
+   ],
+   "asli": [
+    "Murat Gül (Mimar, Prof. Dr., Jüri Başkanı)",
+    "Zekiye Yenen (Mimar, Şehir Plancısı, Prof. Dr.)",
+    "Yasin Çağatay Seçkin (Mimar, Doç. Dr.)",
+    "Hicran Çakmak (Mimar)",
+    "Mustafa Levent Sungur (İnşaat Mühendisi)",
+    "Bünyamin Derman (Y. Mimar)",
+    "İbrahim Hakkı Yiğit (Y. Mimar)"
+   ],
+   "yedek": [
+    "Bülent Özturan (Mimar)",
+    "Serhat Günkan (İnşaat Mühendisi)",
+    "İlyas Fehim Çelik (Mimar)",
+    "Timuçin Kurt (Y. Şehir ve Bölge Plancısı)"
+   ],
+   "raportor": [
+    "Veysel Gençdal (Mimar)",
+    "Ahmet Kutluğ Gayretli (Mimar)",
+    "Evrim Keskin (Mimar)",
+    "Başak Betül Karabulut (Mimar)"
+   ]
+  },
+  "oduller": {
+   "her_bolge_icin": "1. Ödül 125.000 TL, 2. Ödül 100.000 TL, 3. Ödül 75.000 TL, 3 Mansiyon 35.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "0B3fZgOL--WoESHdJcjI1NGFOVUk",
+   "sartname": "2017012_1_iklim-7-bolge-sartname-2017.pdf (1ugFp3Ne4JUpqLW7wfq0syynvjidOSFsL)",
    "katilim_tutanagi": "0B3fZgOL--WoEdlQtVzRLV0FrYmM"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Klasörde yalnız katılım tutanağı var.",
@@ -11814,14 +12285,58 @@
   "idare": "T.C. Çevre ve Şehircilik Bakanlığı",
   "tur": null,
   "yer": null,
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2017-03-15",
+   "soru_son": "2017-04-05",
+   "cevap_ilan": "2017-04-07",
+   "teslim": "2017-05-23",
+   "juri": "2017-05-27",
+   "sonuc_ilan_1asama": "2017-05-31",
+   "asama2_baslangic": "2017-06-05"
+  },
+  "juri": {
+   "danisman": [
+    "Refik Tuzcuoğlu (ÇŞB Müsteşar Yardımcısı V.)",
+    "Yusuf Büyük (İller Bankası Genel Müdürü)",
+    "Banu Aslan Can (ÇŞB Yapı İşleri Genel Müdürü)"
+   ],
+   "asli": [
+    "Y. Erdal Kayapınar (Y. Şehir Plancısı)",
+    "Tuncer Çakmaklı (Y. Müh. Mimar)",
+    "Hasan Özbay (Y. Mimar)",
+    "Koray Velibeyoğlu (Şehir Plancısı, Doç. Dr.)",
+    "Olgu Çalışkan (Şehir Plancısı, Yrd. Doç. Dr.)",
+    "Adnan Kaplan (Peyzaj Mimarı, Prof. Dr.)",
+    "Köksal Alver (Kent Sosyoloğu, Prof. Dr.)"
+   ],
+   "yedek": [
+    "Emine Malkoç True (Peyzaj Mimarı, Doç. Dr.)",
+    "Murat Sönmez (Mimar, Yrd. Doç. Dr.)",
+    "Tolga Hazan (Mimar)",
+    "M. Nazım Özer (Y. Şehir Plancısı)"
+   ],
+   "raportor": [
+    "Belma Yaman (Mimar)",
+    "S. Ahu Demiralp (Mimar)",
+    "Birgül Süer (Mimar)"
+   ],
+   "raportor_yardimcisi": [
+    "Onur Oruç (Y. Mimar)",
+    "Gülay Emerce (Uzman)",
+    "İrfan Durum (Uzman)",
+    "Gökçe Hacıbekiroğlu (Şehir Plancısı)"
+   ]
+  },
+  "oduller": {
+   "esdeger_odul": "3 x 75.000 TL",
+   "esdeger_mansiyon": "5 x 15.000 TL",
+   "satin_alma": "Her biri 5.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "0B3fZgOL--WoEOXhLcUZxS2dUOUk",
+   "sartname": "2017005_1_sartname.pdf (15WpG4vjD6Do0U62nR9I4Hmv0PAh_akq7)",
    "sartname_eki": "0B3fZgOL--WoEeHV1YnpFSnhSUXc"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli.",
@@ -11874,14 +12389,57 @@
   "idare": "Bandırma Onyedi Eylül Üniversitesi (teyit edilmeli)",
   "tur": null,
   "yer": "Balıkesir, Bandırma",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2017-02-07",
+   "soru_son": "2017-03-02",
+   "cevap_ilan": "2017-03-06",
+   "yer_gorme_son": "2017-04-03",
+   "teslim": "2017-04-25",
+   "kargo_son": "2017-04-27",
+   "juri": "2017-04-29",
+   "kolokyum_odul": "2017-05-06"
+  },
+  "juri": {
+   "danisman": [
+    "Süleyman Özdemir (Bandırma Onyedi Eylül Üniv. Rektörü)",
+    "Ahmet Edip Uğur (Balıkesir BB Başkanı)",
+    "Dursun Mirza (Bandırma Belediye Başkanı)",
+    "Muzaffer Akdoğan (Yapı İşleri ve Teknik Daire Başkan V.)",
+    "Ömer Yılmaz (Mimar)"
+   ],
+   "asli": [
+    "Hilmi Güner (Mimar)",
+    "Tülin Hadi (Mimar, Jüri Başkanı)",
+    "Doğu Kaptan (Mimar)",
+    "Murat Memlük (Peyzaj Mimarı)",
+    "Savaş Zafer Şahin (Şehir Plancısı)"
+   ],
+   "yedek": [
+    "Bayazıt Oğuz Ayoğlu (Peyzaj Mimarı)",
+    "Oknur Çalışkan (Mimar)",
+    "Murat Yıldız (Şehir Plancısı)"
+   ],
+   "raportor": [
+    "Mustafa Yıldırım (İnşaat Mühendisi)",
+    "Ümit Güneş (Elektrik Mühendisi)",
+    "Elif Demiroğlu (Şehir Plancısı)"
+   ],
+   "raportor_yardimcisi": [
+    "Mehmet Üneş (İnşaat Mühendisi)",
+    "Sezer Ünal (Peyzaj Mimarı)"
+   ]
+  },
+  "oduller": {
+   "1": "100.000 TL",
+   "2": "80.000 TL",
+   "3": "60.000 TL",
+   "mansiyon": "5 x 40.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "0B3fZgOL--WoEWHFSR2xHTGM4M2M",
+   "sartname": "2017003_1_sartname.pdf (1qmKEbFin5KlcyXbCqBu2dxwDWWY_ARJM)",
    "sartname_20170207": "0B3fZgOL--WoEMndXZm1GQmxNbzQ"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. 4_tutanak klasörü boş/okunmadı. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli.",
@@ -11909,14 +12467,57 @@
   "idare": "Bursa — idare teyit edilmeli",
   "tur": null,
   "yer": "Bursa, Çekirge",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2017-01-31",
+   "soru_son": "2017-02-20",
+   "cevap_ilan": "2017-02-24",
+   "yer_gorme_son": "2017-03-17",
+   "teslim": "2017-04-03",
+   "juri": "2017-04-08/10"
+  },
+  "juri": {
+   "danisman": [
+    "Mustafa Dündar (Osmangazi Belediye Başkanı)",
+    "Hasan Hüseyin Erdönmez (Jeofizik Müh., Teknik Başkan Yardımcısı)",
+    "Cem Kürşad Hasanoğlu (İnş. Y. Müh., Teknik Başkan Yardımcısı)",
+    "Ali Uzsezer (İnş. Y. Müh., Kentsel Tasarım Müdürü)",
+    "Sezai Özokutanoğlu (İnşaat Müh., Plan ve Proje Müdürü)",
+    "Selahattin Dinç (Y. Mimar, Bursa BB)",
+    "Doğan Yavaş (Sanat Tarihçisi, Yrd. Doç. Dr.)"
+   ],
+   "asli": [
+    "Nilüfer Akıncıtürk (Mimar, Prof. Dr.)",
+    "Alper Çabuk (Peyzaj Mimarı, Prof. Dr.)",
+    "Beyhan Bayhan (İnşaat Mühendisi, Doç. Dr.)",
+    "Turgut Yalkı (Şehir Plancısı)",
+    "Han Tümertekin (Mimar)",
+    "Ömer Selçuk Baz (Mimar)",
+    "Osman Ayradilli (Mimar)"
+   ],
+   "yedek": [
+    "Murat Özyaba (Şehir Plancısı, Dr.)",
+    "Sevilay Çetinkaya (Şehir Plancısı)",
+    "Meltem Akyazı (Y. Mimar)",
+    "İlke Çalışkan (Mimar)"
+   ],
+   "raportor": [
+    "Dilek Altan Türkmen (Y. Şehir Plancısı)",
+    "Gökşen Yücedağ (Y. Mimar)",
+    "Fulya Türkmen (Y. Mimar)"
+   ]
+  },
+  "oduller": {
+   "1": "100.000 TL",
+   "2": "60.000 TL",
+   "3": "40.000 TL",
+   "mansiyon": "30.000 / 25.000 / 20.000 / 15.000 TL",
+   "not": "2. aşamaya geçen her ekibe 5.000 TL (ödüllere dahil)"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "0B3fZgOL--WoEYnVtdTZyNjBxWlE"
+   "sartname": "2017002 şartname (1SO9ZcUrqSlSAuJh64kuBuqPJw9hOI3TQ)"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Şartname 31.01.2017. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli.",
   "paylasim": {
