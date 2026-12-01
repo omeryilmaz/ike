@@ -993,8 +993,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2019004 — Emek, Barış ve Demokrasi Anıt Meydanı ve Anma Yeri Uluslararası Fikir ve Tasarım Projesi Yarışması
 - **İdare:** DİSK, KESK, TMMOB ve TTB (10 Ekim anma)  
 - **Tür:** Uluslararası fikir ve tasarım projesi yarışması
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** soru_son: 2019-12-06; yer_gorme: 2019-12-21; teslim: 2020-02-24; juri: 2020-02-29/03-01; kolokyum_odul: 2020-03-03; sonuc_ilan: 2020-03-05
+- **Ödüller:** 1: 10.000 USD; 2: 8.000 USD; 3: 6.000 USD; esdeger_mansiyon: 3 x 1.000 USD
+- **Asli jüri:** Jale Erzen (Sanat Tarihçisi, Prof. Dr.), Baykan Günay (Şehir Plancısı, Prof. Dr.), Güven Arif Sargın (Mimar, Prof. Dr.), Heba Safey Eldeen (Mimar, Prof. Dr.), İclal Dinçer (Mimar, Şehir Plancısı, Prof. Dr.), Stavros Stavrides (Mimar, Prof. Dr.), Bülent Batuman (Mimar, Doç. Dr.), Gaye Çulcuoğlu (Peyzaj Mimarı, Dr.), Jean-François Pérouse (Şehirci, Dr.), Jerzy Grochulski (Mimar, Dr.), Metin Yurdanur (Heykeltıraş)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1h9BiRRq2UQiE3diHJB7PcoS5lkITUIbG
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Sitede (v3) 2020022 '10 Ekim Anıtı ve Anma Yeri Proje Yarışması' ayrı kayıt olarak var; ilişki kontrol edilmeli._
@@ -1021,8 +1022,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2019001 — İztuzu Kumsalı Deniz Kaplumbağaları Bakım İstasyonu ve Günübirlik Alan Ekolojik Tasarımı Fikir Yarışması
 - **İdare:** Muğla (DEKAMER yerleşkesi) — idare şartnameden teyit edilmeli  
 - **Tür:** Fikir yarışması (ekip başı mimar)
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2019-05-13; soru_son: 2019-05-30; cevap_ilan: 2019-05-31; teslim: 2019-07-16; kargo_son: 2019-07-17; juri: 2019-07-22/26
+- **Ödüller:** 1: 50.000 TL; 2: 40.000 TL; 3: 30.000 TL; mansiyon: 4 x 15.000 TL
+- **Asli jüri:** Orhan İnce (Çevre Mühendisi, Prof. Dr.), Yakup Kaska (Biyolog, Prof. Dr.), Deniz Aslan (Y. Mimar, Peyzaj Tasarımcısı, Doç. Dr.), Bünyamin Derman (Mimar), Beyhan Oktar (Çevre Mühendisi, Dr.)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1BokGriu8HqDm8G2drJ63E7jPYYqY25_K
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._
@@ -1059,8 +1061,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2018007 — Kentsel Belleğin İzleri Üzerinden Akhisar Eski Belediye Meydanı ve Yakın Çevresi Ulusal Mimarlık ve Kentsel Tasarım Fikir Yarışması
 - **İdare:** Akhisar Belediyesi  
 - **Tür:** Ulusal mimarlık ve kentsel tasarım fikir yarışması
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2018-11-28; soru_son: 2018-12-21; cevap_ilan: 2018-12-25; teslim: 2019-02-01; kargo_son: 2019-02-04
+- **Ödüller:** 1: 60.000 TL; 2: 40.000 TL; 3: 25.000 TL; mansiyon: 5 x 10.000 TL
+- **Asli jüri:** A. Emel Göksu (Şehir Plancısı, Prof. Dr.), Ayhan Usta (Mimar, Prof. Dr.), Deniz Dokgöz (Mimar, Doç. Dr., Jüri Başkanı), Seçkin Kutucu (Mimar, Dr. Öğr. Üyesi), Arzu Kutkam Nuhoğlu (Peyzaj Yüksek Mimarı)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1LIwxCT9KR89mCo2oR7XEewp5_uOy4sTc
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._
@@ -1068,8 +1071,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2018006 — İstanbul Sanayi Odası Odakule Pasajı Ulusal Tasarım Yarışması
 - **İdare:** İstanbul Sanayi Odası  
 - **Tür:** Serbest ulusal tasarım yarışması (tüm tasarım ve sanat alanlarına açık)
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2018-11-12; soru_son: 2018-12-14; cevap_ilan: 2018-12-18; teslim: 2019-02-12; kargo_son: 2019-02-14; juri: 2019-02-22; sonuc_ilan: 2019-02-26
+- **Ödüller:** 1: 50.000 TL; 2: 35.000 TL; 3: 20.000 TL; mansiyon: 5 x 10.000 TL
+- **Asli jüri:** Murat Gül (Mimar, Prof. Dr., Jüri Başkanı), Yasin Çağatay Seçkin (Mimar, Prof. Dr.), Ece Ceylan Baba (Mimar, Doç. Dr.), Özgür Bingöl (Mimar, Doç. Dr.), Sertaç Erten (Şehir Plancısı, Dr.), Beyza Şat Güngör (Peyzaj Mimarı, Dr. Öğr. Üyesi), Ahmet Zeki Turan (Endüstri Ürünleri Tasarımcısı, Doç. Dr.)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Uyn5PnWZaUbXR8DbF7WJcKGN-K5Yk-Wb
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._
@@ -1077,8 +1081,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2018005 — Lüleburgaz Belediyesi Kore Savaşı Anma Alanı ve Ziyaretçi Merkezi Mimari Proje Yarışması
 - **İdare:** Lüleburgaz Belediyesi  
 - **Tür:** Mimari proje yarışması
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2018-11-08; soru_son: 2018-11-16; cevap_ilan: 2018-11-23; teslim: 2019-01-18; juri: 2019-01-26; sonuc_ilan: 2019-02-04; sergi_bitis: 2019-02-10
+- **Ödüller:** 1: 50.000 TL; 2: 40.000 TL; 3: 30.000 TL; mansiyon: 5 x 15.000 TL
+- **Asli jüri:** Aydan Balamir (Mimar), Ayşen Savaş (Mimar), Boğaçhan Dündaralp (Mimar), Feride Önal (Mimar), Yıldırım Gigi (Mimar), Sunay Erdem (Peyzaj Mimarı), Erdinç Keskin (İnşaat Mühendisi)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1oC0Tc15T3HsZjCRaLSCRMOMQqEFEpVn4
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Şartname Kasım 2018. Klasörde ombudsman raporu ve katılım tutanağı var (okunmadı)._
@@ -1086,8 +1091,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2018004 — Kamu Binaları Tasarımı Fikir Yarışması
 - **İdare:** İller Bankası A.Ş.  
 - **Tür:** Fikir yarışması (4734 sayılı KİK)
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2018-06-11; soru_son: 2018-07-02; cevap_ilan: 2018-07-09; teslim: 2018-09-10; juri: 2018-09-20
+- **Ödüller:** 1: 100.000 TL; 2: 80.000 TL; 3: 60.000 TL; mansiyon: 3 x 20.000 TL; satin_alma: Her biri 6.000 TL
+- **Asli jüri:** Y. Erdal Kayapınar (Yüksek Şehir Plancısı), Gülser Çelebi (Mimar, Prof. Dr.), Dicle Aydın (Mimar, Prof. Dr.), Tuncer Çakmaklı (Mimar), Gürol Baroncelli Sağıroğlu (Mimar), İkram Çetin (Mimar), Ayşegül Umutlu (Çevre Yüksek Mühendisi)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1oY-P8m9M60WZrO935ThoiF8d2AMzpSCg
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Şartname Haziran 2018._
@@ -1095,8 +1101,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2018003 — Orhan Dinç Mezarı Ulusal Fikir Yarışması
 - **İdare:** Türk Serbest Mimarlar Derneği (TSMD)  
 - **Tür:** Ulusal fikir yarışması (TSMD gönüllülük esaslı yarışma yönetmeliği)
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2018-04-25; soru_son: 2018-05-02; cevap_ilan: 2018-05-04; teslim: 2018-06-14; juri: 2018-06-18; sonuc_ilan: 2018-06-21; kolokyum_odul: 2018-06-22
+- **Ödüller:** not: Para ödülü yok; seçilen proje ve 3 eşdeğer projeye Orhan Dinç koleksiyonundan kitap ve CD
+- **Asli jüri:** Yurdanur Sepkin (Mimar, Jüri Başkanı), Aytek İtez (Mimar), İlhan Kural (Mimar), Ercan Çoban (Mimar), Yeşim Hatırlı (Mimar)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1iaWgLezCwvgg6A3hjidbJSmYNk1D5IuJ
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı. Şartname Nisan 2018._
@@ -1104,8 +1111,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2018002 — Çanakkale Belediyesi Çarşı, Yaşam Merkezi ve Otopark ile Yakın Çevresi Ulusal Mimari Proje Yarışması
 - **İdare:** Çanakkale Belediyesi  
 - **Tür:** Ulusal mimari proje yarışması
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2018-04-17; soru_son: 2018-05-11; cevap_ilan: 2018-05-14; yer_gorme_son: 2018-06-13; teslim: 2018-07-10; kargo_son: 2018-07-13; juri: 2018-07-20; sonuc_ilan: 2018-07-25
+- **Ödüller:** 1: 60.000 TL; 2: 50.000 TL; 3: 40.000 TL; mansiyon: 5 x 20.000 TL; satin_alma: Toplam 30.000 TL
+- **Asli jüri:** Emre Aysu (Mimar, Şehir Plancısı, Prof. Dr., Jüri Başkanı), Hasan Ömer Korman (Mimar, Şehir Plancısı), Yasemen Say Özer (Mimar, Doç. Dr.), Tankut Balkır (İnşaat Yüksek Mühendisi), Ali Emrah Ünlü (Mimar)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1ZaKk99jOj1MCOzoMsH0v4qLXft6SUt0I
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._
@@ -1113,8 +1121,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2018001 — Mersin Büyükşehir Belediyesi Tevfik Sırrı Gür Stadyumu ile Çamlıbel Limanı Arası Kıyı ve Rekreasyon Düzenlemesi Fikir Projesi Yarışması
 - **İdare:** Mersin Büyükşehir Belediyesi  
 - **Tür:** Fikir projesi yarışması
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2018-03-26; soru_son: 2018-04-16; cevap_ilan: 2018-04-19; yer_gorme_son: 2018-05-21; teslim: 2018-06-08
+- **Ödüller:** esdeger_odul: 5 x 50.000 TL; satin_alma: Toplam 20.000 TL
+- **Asli jüri:** Zekai Görgülü (Mimar, Şehir Plancısı, Prof. Dr., Jüri Başkanı), Celal Abdi Güzer (Mimar, Prof. Dr.), Hakan Demirel (Yüksek Mimar), Levent Ünverdi (Şehir Plancısı, Dr.), Yasemin Sarıkaya Levent (Şehir Plancısı, Yrd. Doç. Dr.), Ömer Sakar (Mimarlar Odası Mersin Şube Başkanı), Şeniz Ateş (Peyzaj Mimarı)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1zbniQjOpPc4Y0nKtNGKjZBWrnOk96p6Z
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname tam okunmadı._
@@ -1127,6 +1136,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 - **Tür:** Ulusal mimari proje yarışması
 - **Takvim:** 
 - **Ödüller:** 
+- **Asli jüri:** Nevzat Sayın (Mimar), Mehmet Kütükçüoğlu (Mimar), Hikmet Sivri Gökmen (Prof. Dr.), Tamer Başbuğ (Mimar), Deniz Dokgöz (Mimar, Doç. Dr.), Muzaffer Tunçağ (İnşaat Müh.)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı._
@@ -1134,8 +1144,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2017015 — Lüleburgaz Tosbağa Dere Rekreasyon Alanı Fikir Yarışması
 - **İdare:** Lüleburgaz Belediyesi  
 - **Tür:** Fikir yarışması
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2017-10-02; soru_son: 2017-10-23; cevap_ilan: 2017-10-30; teslim: 2017-12-26; juri: 2018-01-06; sonuc_ilan: 2018-01-12; kolokyum_odul: 2018-02-03
+- **Ödüller:** esdeger_odul: 5 x 60.000 TL
+- **Asli jüri:** Hüseyin Sinan Omacan (Mimar, Jüri Başkanı), Hakan Evkaya (Mimar), Boğaçhan Dündaralp (Mimar), Belemir Dalokay (Peyzaj Mimarı), Murat Cemal Yalçıntan (Şehir Plancısı)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. 4_tutanak'ta yalnız katılım tutanağı._
@@ -1161,8 +1172,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2017012 — 7 İklim 7 Bölge Mahalle Yarışması
 - **İdare:** TOKİ  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2017-06-05; soru_son: 2017-06-23; cevap_ilan: 2017-07-05; teslim: 2017-08-25; juri: 2017-09-07
+- **Ödüller:** her_bolge_icin: 1. Ödül 125.000 TL, 2. Ödül 100.000 TL, 3. Ödül 75.000 TL, 3 Mansiyon 35.000 TL
+- **Asli jüri:** Murat Gül (Mimar, Prof. Dr., Jüri Başkanı), Zekiye Yenen (Mimar, Şehir Plancısı, Prof. Dr.), Yasin Çağatay Seçkin (Mimar, Doç. Dr.), Hicran Çakmak (Mimar), Mustafa Levent Sungur (İnşaat Mühendisi), Bünyamin Derman (Y. Mimar), İbrahim Hakkı Yiğit (Y. Mimar)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Klasörde yalnız katılım tutanağı var._
@@ -1216,8 +1228,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2017005 — Çevre ve Şehircilik Bakanlığı mahalle yarışması
 - **İdare:** T.C. Çevre ve Şehircilik Bakanlığı  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2017-03-15; soru_son: 2017-04-05; cevap_ilan: 2017-04-07; teslim: 2017-05-23; juri: 2017-05-27; sonuc_ilan_1asama: 2017-05-31; asama2_baslangic: 2017-06-05
+- **Ödüller:** esdeger_odul: 3 x 75.000 TL; esdeger_mansiyon: 5 x 15.000 TL; satin_alma: Her biri 5.000 TL
+- **Asli jüri:** Y. Erdal Kayapınar (Y. Şehir Plancısı), Tuncer Çakmaklı (Y. Müh. Mimar), Hasan Özbay (Y. Mimar), Koray Velibeyoğlu (Şehir Plancısı, Doç. Dr.), Olgu Çalışkan (Şehir Plancısı, Yrd. Doç. Dr.), Adnan Kaplan (Peyzaj Mimarı, Prof. Dr.), Köksal Alver (Kent Sosyoloğu, Prof. Dr.)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
@@ -1234,8 +1247,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2017003 — Bandırma Onyedi Eylül Üniversitesi yarışması
 - **İdare:** Bandırma Onyedi Eylül Üniversitesi (teyit edilmeli)  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2017-02-07; soru_son: 2017-03-02; cevap_ilan: 2017-03-06; yer_gorme_son: 2017-04-03; teslim: 2017-04-25; kargo_son: 2017-04-27; juri: 2017-04-29; kolokyum_odul: 2017-05-06
+- **Ödüller:** 1: 100.000 TL; 2: 80.000 TL; 3: 60.000 TL; mansiyon: 5 x 40.000 TL
+- **Asli jüri:** Hilmi Güner (Mimar), Tülin Hadi (Mimar, Jüri Başkanı), Doğu Kaptan (Mimar), Murat Memlük (Peyzaj Mimarı), Savaş Zafer Şahin (Şehir Plancısı)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. 4_tutanak klasörü boş/okunmadı. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
@@ -1243,8 +1257,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2017002 — Çekirge yarışması (Bursa)
 - **İdare:** Bursa — idare teyit edilmeli  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2017-01-31; soru_son: 2017-02-20; cevap_ilan: 2017-02-24; yer_gorme_son: 2017-03-17; teslim: 2017-04-03; juri: 2017-04-08/10
+- **Ödüller:** 1: 100.000 TL; 2: 60.000 TL; 3: 40.000 TL; mansiyon: 30.000 / 25.000 / 20.000 / 15.000 TL; not: 2. aşamaya geçen her ekibe 5.000 TL (ödüllere dahil)
+- **Asli jüri:** Nilüfer Akıncıtürk (Mimar, Prof. Dr.), Alper Çabuk (Peyzaj Mimarı, Prof. Dr.), Beyhan Bayhan (İnşaat Mühendisi, Doç. Dr.), Turgut Yalkı (Şehir Plancısı), Han Tümertekin (Mimar), Ömer Selçuk Baz (Mimar), Osman Ayradilli (Mimar)
 - **Kazananlar:** — None
 - **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı yok; takvim/jüri/ödül için şartname okunmadı. Şartname 31.01.2017. Ad/idare klasör ve dosya adından; şartnameden teyit edilmeli._
@@ -1354,16 +1369,18 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2016010 — Şehitkamil Belediyesi Sanat Merkezi Ulusal Mimari Fikir Projesi Yarışması
 - **İdare:** Şehitkamil Belediyesi  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2016-03-21; soru_son: 2016-04-13; cevap_ilan: 2016-04-18; sartname_son: 2016-06-13; teslim: 2016-06-14; juri: 2016-06-29
+- **Ödüller:** 1: 50.000 TL; 2: 40.000 TL; 3: 30.000 TL; mansiyon: 5 x 10.000 TL; satin_alma: Toplam 20.000 TL
+- **Asli jüri:** Celal Abdi Güzer (Mimar, Prof. Dr., Jüri Başkanı), Ercan Çoban (Mimar), Faruk Eşim (Mimar), E. Görün Arun (Prof. Dr., HKÜ Dekanı), A. Muhtar Küçükkömürcü (Y. Mimar)
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Ad v3 sitesindeki 2016010 kaydından. 4_tutanak klasöründe dosya listelenemedi._
 
 ### 2016009 — Kırşehir Gezegenevi yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2016-03-18; soru_son: 2016-04-25; cevap_ilan: 2016-04-29; teslim: 2016-07-18; kargo_son: 2016-07-20; juri: 2016-07-23; kolokyum_odul: 2016-07-30
+- **Ödüller:** 1: 30.000 TL; 2: 20.000 TL; 3: 15.000 TL; mansiyon: 5 x 8.000 TL
+- **Asli jüri:** Can Çinici (Mimar), Orçun Ersan (Mimar), Celal Abdi Güzer (Mimar, Jüri Başkanı), Meral Özdengiz Başak (Mimar), Mimar Sinan Gömcü (İnşaat Mühendisi)
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
 
@@ -1403,8 +1420,9 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2016005 — Lüleburgaz Yüzme Akademisi yarışması
 - **İdare:** Lüleburgaz Belediyesi  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2016-01-22; soru_son: 2016-02-09; cevap_ilan: 2016-02-13; teslim_1asama: 2016-03-24; juri_1asama: 2016-03-30; sonuc_1asama: 2016-04-04; soru_son_2asama: 2016-04-14; cevap_2asama: 2016-04-18; teslim: 2016-05-17; juri: 2016-05-23; sonuc_ilan: 2016-05-27; sergi: 2016-05-30; kolokyum_odul: 2016-06-04
+- **Ödüller:** 1: 60.000 TL; 2: 50.000 TL; 3: 40.000 TL; mansiyon: 3 x 30.000 TL
+- **Asli jüri:** Hüseyin Sinan Omacan (Y. Mimar, Jüri Başkanı), Ali Cengizkan (Mimar, Prof. Dr.), Feride Önal (Mimar, Doç. Dr.), Yakup Hazan (Y. Mimar, Restorasyon Uzmanı), Deniz Dokgöz (Mimar, Doç. Dr.), A. Yeşim Çağlayan (Peyzaj Mimarı, Yrd. Doç. Dr.), Erdinç Keskin (İnşaat Mühendisi, Yrd. Doç. Dr.)
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. 4_tutanak'ta 1. aşama tutanak ve raporları (3.9MB, okunmadı) — iki aşamalı olabilir._
 
@@ -1436,16 +1454,18 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 ### 2016002 — Sivas Kızılırmak yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** onsecim_ilan: 2016-01-15; onsecim_basvuru_son: 2016-02-22; ilan: 2016-03-04; yer_gorme: 2016-03-26; soru_son: 2016-04-08; cevap_ilan: 2016-04-15; teslim: 2016-07-19; kargo_son: 2016-07-22; juri: 2016-07-29; sonuc_ilan: 2016-08-02
+- **Ödüller:** 1: 120.000 TL; 2: 90.000 TL; 3: 70.000 TL; mansiyon: 5 x 40.000 TL
+- **Asli jüri:** İbrahim Alp (Şehir Plancısı), Ferhat Hacıalibeyoğlu (Y. Mimar, Yrd. Doç. Dr.), Nilgül Karadeniz (Y. Peyzaj Mimarı, Prof. Dr.), Nurbin Paker (Y. Mimar, Doç. Dr.), Mustafa Halim Perçin (Y. Peyzaj Mimarı, Prof. Dr., Jüri Başkanı), Mehmet Nazım Özer (Y. Şehir Plancısı), Uğur Tuztaşı (Y. Mimar, Yrd. Doç. Dr.)
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
 
 ### 2016001 — Sivas köprü yarışması
 - **İdare:** None  
 - **Tür:** None
-- **Takvim:** 
-- **Ödüller:** 
+- **Takvim:** ilan: 2016-01-04; soru_son: 2016-01-22; cevap_ilan: 2016-01-25; teslim: 2016-03-08; kargo_son: 2016-03-11; juri: 2016-03-18
+- **Ödüller:** 1: 75.000 TL; 2: 50.000 TL; 3: 30.000 TL; mansiyon: 3 x 15.000 TL; satin_alma: Toplam 25.000 TL
+- **Asli jüri:** A. Tamer Başbuğ, Arda İnceoğlu, Ozan Önder Özener, Uğur Tuztaşı, Mustafa Adnan Öğüt
 - **Kazananlar:** — None
 - _Not: Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli._
 
@@ -2473,6 +2493,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - Satın Alma (10347): İlhan Selim Kural, Altuğ İşeri, Sinem Konu, Şebnem Sözer
   - Satın Alma (77283): A. Öner İlhan, M. Nedim Dikmen
   - Satın Alma (54821): Orhan Özgüner
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1_6ecEDhBb0EpZBbzAHdK2Vv32H7GZXVi
 - _Not: Mehmet Eğilmez'in 1. ödüle muhalefet şerhi var. Jüri raporuna göre 'yüzyılın son mimari proje yarışması'._
 
 
@@ -2519,6 +2540,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (None): Bülent Tarım, Ece Tarım
   - 4. Mansiyon (None): Mehmet Soylu, Hüsnü Ceyhan, Mete Öz, M. Mürşit Günday
   - 5. Mansiyon (None): Namık Erkal
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1XobJdnbaqlU-qE9c2M-AWV2S-lHcdh0m
 - _Not: oduller.pdf'in bu yarışmaya ait olduğu içerikten çıkarıldı (BTSO Organize Sanayi; klasör adı 'bursa_organize_sanayi_buro_binasi')._
 
 ### 1997023 — TBMM Milletvekili Çalışma Binası Mimari Proje Yarışması
@@ -2539,6 +2561,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - Satın Alma (79347): Ela Çil, Tan Kamil Gürel, Yavuz İnce
   - Satın Alma (15748): Özlem Berk, Selim Velioğlu
   - Satın Alma (47581): Yakup Hazan
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1pIukUXaAx6pyI4VuUpOIJbMM-_o7EfKe
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1997021 — Konya Çifte Kümbetler Parkı ve Çevresi Kentsel Tasarım Proje Yarışması
@@ -2581,6 +2604,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (None): Ayşe Sevil Kahvecioğlu, Hüseyin L. Kahvecioğlu, Nurbin Paker
   - 4. Mansiyon (47582): Sait Kozacıoğlu, Teoman Başaran
   - 5. Mansiyon (17396): Feride Önal
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1sc8kxd5qeXoymbK92pXDw3gZLnkaixJn
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 
@@ -2633,6 +2657,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (95648): Özlem Berk, Selim Velioğlu, Hüseyin L. Kahvecioğlu
   - 4. Mansiyon (92969): Mustafa Mürşit Günday
   - 5. Mansiyon (16001): Mehmet Soylu, Mete Öz
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1zqqv_CTvjJCotAZj1wyQSo4NkSIa64C4
 - _Not: Asli üye Muzaffer Serdar katılamadı; 28 sıra no'lu proje yarışma dışı._
 
 ### 1996016 — Bandırma Belediyesi Cinçukuru Kent Merkezi Geliştirme Ulusal Mimari Proje Yarışması
@@ -2652,6 +2677,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - Satın Alma (34576): Mine İnceoğlu, Necati İnceoğlu, Arda İnceoğlu
   - Satın Alma (34790): Mustafa Emre Ergül
   - Satın Alma (27119): Rasim Özveren
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/14t5COqZPEchOBuM967r_nGDvnGzoNySh
 - _Not: 1. Ödül tatbik kabiliyeti var._
 
 
@@ -2704,6 +2730,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (11096): Hasan Özbay, Tamer Başbuğ, Baran İdil
   - 4. Mansiyon (70123): Okan Duruzman (okuma belirsiz), Nedim Sülün
   - 5. Mansiyon (12445): Edip Önder Us
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1VkSwrfoOYoyVQEF2z8Qsi_Djz3ox037_
 - _Not: 13 ve 24 sıra no'lu projeler yarışma dışı._
 
 ### 1995023 — İstanbul Gaziosmanpaşa 300 Yataklı Devlet Hastanesi Mimari Proje Yarışması
@@ -2726,6 +2753,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - Satın Alma (23553): Haldun Ertekin, Ahmet Melih Uçar
   - Satın Alma (15377): Osman Ümit Sirel (okuma belirsiz)
   - Satın Alma (83995): 
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1TwFgCQGOBFj1WM9O5xY_VMMVrioOJLHT
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1995022 — İstanbul Dünya Ticaret Merkezi Kentsel Tasarım Davetli Proje Yarışması
@@ -2758,6 +2786,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 2. Mansiyon (13579): Orhan Akyürek, Mustafa Aytöre, Faruk Eşim, Hayri Anamurluoğlu
   - 3. Mansiyon (41360): Okan Durlu (okuma belirsiz), Nedim Sülün
   - Satın Alma (23807): Yakup Hazan
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/19vvlAKE3ongT0sJZd4Czr9VvxGXudrPb
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1995019 — 500 Yataklı Tip Devlet Hastanesi Mimari Proje Yarışması
@@ -2791,6 +2820,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (22895): Nuran Ünsal
   - 4. Mansiyon (95529): Tümay Korucuoğlu, Bilge Korucuoğlu
   - 5. Mansiyon (74909): N. Cüneyt Akbulut, Z. Simin Akbulut
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1VN_fkJawkiTjyhjHjwdYw7w0zUehTIhI
 - _Not: Yarışmacılara 'Genel Müdür Hakkı Ustaömer' imzalı sonuç yazısı gönderilmiş (TH ve İdil Mimarlık nüshası)._
 
 ### 1995006 — Çankaya Belediyesi Hizmet Binası ve Çevre Düzenlemesi Ulusal Mimari Proje Yarışması
@@ -2820,6 +2850,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 - **Asli jüri:** Muammer Onat (Prof., Jüri Başkanı), Doğan Kuban (Prof.), Önder Seren, Erkan (soyadı okunamadı), Nilgün Çuha (Dr.), İhsan Seçkin
 - **Kazananlar:**
   - Birincilik (53701): M. C. Umut İnan
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/15mZmMb24ojH7b4TfNwF1LA01VlYEKTQC
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1994004 — Tariş Genel Müdürlüğü Hizmet Binası Mimari Proje Yarışması
@@ -2869,6 +2900,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - Satın Alma (11079): Hasan Özbay, Tamer Başbuğ, Baran İdil
   - Satın Alma (12010): Suzan Kamışlı, Erhan Kamışlı
   - Satın Alma (13333): Tuncer Çakmaklı
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1GpmBIpJxbT_gpwJpfhtQhG7lICrWLn4a
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1993016 — KOSGEB Hizmet Binası Mimari Proje Yarışması
@@ -2896,6 +2928,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - Satın Alma (25193): Selim Velioğlu, Sinan M. Şener
   - Satın Alma (00301): Özkan Sunar, Cem İlhan
   - Satın Alma (51978): Ömer Faruk Kurdak, Sevda Kuşlu
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1fBYoxgDjUiR-yO_RSTP3GjY3ImWv13Vd
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1993013 — Konya 200 Yataklı Onkoloji Hastanesi Mimari Proje Yarışması
@@ -2937,6 +2970,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (27956): Hüseyin L. Kahvecioğlu, Ayşe Sevil Kahvecioğlu, Nurbin Paker
   - 4. Mansiyon (93745): Salim Alp, Nilgün Alp
   - 5. Mansiyon (95351): Edip Önder Us, Oğuzhan Özturan
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Q9_m_L60JRZShD0rQAhsGHdBA9ADKYM8
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1993008 — Gaziantep Yapı Sektörü Merkezi YASEM Ulusal Mimari Proje Yarışması
@@ -3005,6 +3039,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (43872): Yusuf Dino
   - 4. Mansiyon (10071): Tamer Başbuğ, Hasan Özbay, Baran İdil
   - 5. Mansiyon (15068): Hüsmen Ersöz
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1NX38HLg5_myO_PENlIYjFZ6hRrAxJowh
 - _Not: 1. Ödül tatbik kabiliyeti oybirliği._
 
 ### 1992029 — Aydın Belediye Sarayı ve Çevre Düzenlemesi Mimari Proje Yarışması
@@ -3028,6 +3063,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 1. Mansiyon (12912): Suzan Kamışlı, Erhan Kamışlı
   - 2. Mansiyon (65296): Özgür Ecevit, Azize Ecevit, Nüket Ünsal
   - 3. Mansiyon (10077): Hasan Özbay, Baran İdil, Tamer Başbuğ
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1iq9sJxodNS6JwALwDy2BVhr151Sb3TsH
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1992019 — Kütahya Belediyesi Alışveriş Merkezi ve Sosyal Tesisleri Kompleksi Mimari Proje Yarışması
@@ -3043,6 +3079,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 1. Mansiyon (10075): Hasan Özbay, Tamer Başbuğ, Baran İdil
   - 2. Mansiyon (68125): Taner Erdoğan, Şeniz Erdoğan
   - 3. Mansiyon (77007): Hüseyin Akdeniz
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1sEwKlYZl8PwF3wP8DYgkmzmP1F2m_s97
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1992004 — Ankara Ulus Tarihi Kent Merkezi Saraçlar Çarşısı Mimari Proje Yarışması
@@ -3068,6 +3105,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (00011): Güntekin Aydoğan
   - 4. Mansiyon (25375): Edip Önder Us, Oğuzhan Özturan
   - 5. Mansiyon (33379): Cem Açıkkol
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1KfjCPV__QaB66AKQz2vXvcU2VgVuSgqF
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1992001 — Atatürk Kültür Merkezi Cumhurbaşkanlığı Senfoni Orkestrası Konser Salonu ve Koro Çalışma Binaları
@@ -3096,6 +3134,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (13275): Özgür Ecevit, Yahya Kesser
   - 4. Mansiyon (33333): Arif Birkan İzgin, Şener Nuhut
   - 5. Mansiyon (10068): Tamer Başbuğ, Hasan Özbay
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1vGL5ZwW6EHsPu1aKyBvzOh0g3-kuDKIQ
 - _Not: 8 proje şartnameye aykırılıktan yarışma dışı._
 
 ### 1991020 — Bursa Cumhuriyet Alanı ve Atatürk Caddesi Düzenlemesi Proje Yarışması
@@ -3121,6 +3160,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (92817): M. Serdar Işık, Faruk Koçak, İbrahim Bakır, S. Şenol Aydın, Çiğdem Çiftçi, Derya Erenler
   - 4. Mansiyon (12121): Faruk Eşim, Hayri Anamurluoğlu, Sualp Gürüşçioğlu
   - 5. Mansiyon (83281): Ali Hazım Günvar
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1pHUwyYo7FeGGPKvo6wAD_I2ZtYhi_OGD
 - _Not: Asli jüri üyesi Vedat Dalokay değerlendirme sırasında vefat etti. Kolokyum yapılmadı._
 
 ### 1991017 — İstanbul Bakırköy Surdışı Adalet Binaları Mimari Proje Yarışması
@@ -3144,6 +3184,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 1. Mansiyon (10066): Hasan Özbay, Tamer Başbuğ, Baran İdil
   - 2. Mansiyon (12345): Erdal Özyurt, Haydar Karabey
   - 3. Mansiyon (22591): Mehmet Ertan Yollu
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1LXaJh0cBAf0Rp888Dik-2qZ1cgzhsyVX
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1991007 — Güzel Ankara Projesi Kent Omurgası Kuzey Bölümü Kentsel Tasarım Yarışması
@@ -3181,6 +3222,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 - **Asli jüri:** Şevki Vanlı (Jüri Başkanı), Ünal Tümer, Coşkun Erkal, Mehmet Yerebasar
 - **Kazananlar:**
   - 1. (Birincilik) (None): Mehmet Soylu, Mete Öz
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/157tch-rxLPDIzRNcN9XuemSohPFt9uA0
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1990016 — (Adsız klasör 1990016)
@@ -3209,6 +3251,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 1. Satın Alma (56046): Ahmet Yertutan, Süleyman Bayrak
   - 2. Satın Alma (35921): Mete Öz, Mehmet Soylu
   - 3. Satın Alma (31258): B. Haldun Erdoğan, Hüseyin Keçeci
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1vO_nnMGqSCZD1DXYY0oqCAI00UxXofc2
 - _Not: 1. Ödül için tatbik kabiliyeti var kararı._
 
 ### 1990007 — İzmir Fuarı Kültürpark Çevre Düzenlemesi ve Fuar Kompleksi Mimari Proje Yarışması
@@ -3228,6 +3271,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - Mansiyon (28490): N. Oğuz Özer, M. Saygın Sansoy, Yasemin Say Özer, M. Ömür Artırma Sansoy
   - Mansiyon (17960): Mustafa Yücesan, Kenan Özdemir
   - Mansiyon (88414): İ. Levent Timurhan
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/148TwHBulptArw8S8YjZL7SMOA8_R5cuR
 - _Not: 1. ödül için tatbik kabiliyeti var kararı; uygulama İzmir 1 No'lu Koruma Kurulu onayına tabi._
 
 ### 1990006 — İstanbul Beşiktaş Meydanı ve Çevresi Kentsel Tasarım Proje Yarışması
@@ -3306,6 +3350,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (None): 
   - 4. Mansiyon (None): 
   - 5. Mansiyon (None): 
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1PvSPzlsYNb_GvM3ul4aCw9gltYObqhPf
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1988008 — Gaziantep 100 Yıl Atatürk Kültür Parkı ve Çevresi Kentsel Tasarım Yarışması
@@ -3331,6 +3376,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - Mansiyon (derece belirsiz) (10012): Tuğrul Akçal (?)
   - 4. Mansiyon (?) (22422): Çiğdem Yücel, Adnan Aksu, Mustafa Koçyiğit (?), Ümit Yöre (?)
   - Mansiyon (derece belirsiz) (57795): Salih Zeki Sabaz (?), Fatih Açıkalın (?)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1cD8zFrAu026RtFyVZ0gdoohGeD4BuCZm
 - _Not: 10 no'lu proje şartnameye uymadığı için yarışma dışı._
 
 ### 1988004 — MSB Maslak Askeri Hastanesi
@@ -3383,6 +3429,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (23540): Affan Yatman, Nesrin Yatman
   - 4. Mansiyon (00080): Dr. Ender Ergün, Yalçın Gültekin
   - 5. Mansiyon (19871): M. Mürşit Günday, M. Fatih Özgöz
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1rFROuh1wqtS5bvxo54JnArp1MAMoD-A9
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1987003 — Bursa Zafer ve Şehreküstü Meydanları Kentsel Tasarım ve Mimari Proje Yarışması
@@ -3443,6 +3490,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (00013): Nilgün Sargın (?)
   - 4. Mansiyon (13616): Naci Günel
   - 5. Mansiyon (17710): İlgi Yüce Aşkun, Alpay Aşkun, Osman Beytekin
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1aD_ZMj-HgdQa8cd-pUux1kTExUb3CWOg
 - _Not: 4, 8, 12, 27, 29, 31, 34 no'lu projeler maliyet tavanı vb. nedenle yarışma dışı. Jüri başkanı Merih Karaaslan 1. Ödül kararına karşı oy kullandı._
 
 ### 1986007 — Gaziantep Belediyesi Hizmet Binası Mimari Proje Yarışması
@@ -3460,6 +3508,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (31386/B): Yalçın Oğuz, Beate Oğuz, Şenol Gökçe
   - 4. Mansiyon (34981): Abdullah Çağıl, Öğlen Çağıl (?), Jülide Dikmen, Nedim Dikmen
   - 5. Mansiyon (36501): Serdar Sandıkçı, Göktürk Gültek (?)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1LNZ6L2yz0WKwFGyEejfBIWg1s9myhA6C
 - _Not: Açılabilir kayıtlı: 1 (Feridun Fadıloğlu, Aysun Eren, Handan Api), 6 (Selçuk Uysal, Necdet Tanatmış...), 14 (Deniz Eryılmaz, Oya Çerşil)._
 
 ### 1986006 — Elazığ El Sanatları Atölyeleri ve Fuar Alanı Düzenlemesi Sınırlı Proje Yarışması
@@ -3485,6 +3534,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (31111): Doç. Dr. Hasan Olgun (?), N. Çiçek Gedik, M. Murat Uluğ
   - 4. Mansiyon (10724): Mustafa Davran Eşkinat
   - 5. Mansiyon (07070): Metin Erkun, Burhanettin Haldun Erdoğan, Kürşat Aybak
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/168KIHTuM94Xmp6l3Ynqhbd4NbqubawHF
 - _Not: Danışman jüri üyeleri Ercan Evren ve Fahri Toğuç 37 no'lu projeyi tercih ettiklerini rapora yazdı._
 
 ### 1986003 — Ankara Ulus Tarihi Kent Merkezi Çevre Düzenlemesi Proje Yarışması
@@ -3506,6 +3556,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
 - **Asli jüri:** Adnan Taşpınar, İbrahim Kobaner, Alhan Gedik, Özcan Ergiydiren
 - **Kazananlar:**
   - Birincilik (54321-A): Erdoğan Elmas
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1ctN3xncPHcrivsxcgH5ncPMH3pOR-YpZ
 - _Not: Mimari danışman raporu birinci projenin uygulanabilirliğini sorguluyor._
 
 ### 1985024 — Altındağ Belediyesi Belediye Sarayı ve Çevre Düzenlemesi Proje Yarışması
@@ -3544,6 +3595,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Ödül (10999): Erkin Erten
   - 4. Mansiyon (18196): Ümit Güzel Yardımoğlu, M. Reşat Sümerkan, M. Ali Yardımoğlu
   - 5. Mansiyon (36140): Necdet Kırhan Yazıcı, Sonay Çevik, Gülhan Aydıntan
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1v2cmXGCqZmrUxeD4l7J4WXLh0V8b-11N
 - _Not: 1 ve 9 no'lu projeler maliyet tavanını aştığı için yarışma dışı._
 
 ### 1985017 — İzmir Bornova Fen Lisesi Mimari Proje Yarışması
@@ -3561,6 +3613,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (47147): Sinan Şenil, Hadi Diler
   - 4. Mansiyon (11414): Mazhar Berke, İsmail Keçeli, Özgül Elçi, Nükhet Pakiz Erbay
   - 5. Mansiyon (25310): Şahsuvar Talay, Mehmet Şanlı, Mehmet Fevzi Sözen
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Yh1H0O3eMRyUma0b1wPwIbEFRzhSMH07
 - _Not: Açılabilir kayıtlı projeler: 4 (Semih Göğüş, Zeki Ağaçgözgü), 5 (Ersan Çetinkale), 13 (Naci Günel), 29 (Aytek/Neşe/Mustafa K. İtez), 34 (Osman Akkocaoğlu)._
 
 ### 1985015 — İstanbul Çamlıca Dinlenme ve Rekreasyon Merkezi Mimari Proje Yarışması
@@ -3576,6 +3629,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 1. Mansiyon (12367): Emine Eken, H. Serdar Gürol, Başol Tosun
   - 2. Mansiyon (22885): Nuran Karaaslan, Merih Karaaslan
   - 3. Mansiyon (42474): Çiçek Tuncer
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1MSCNqv88rK-WDU__PEfzSOEEgluWt-2-
 - _Not: 5 ve 20 sıra no'lu projeler çatı örtüsü şartı nedeniyle yarışma dışı._
 
 ### 1985014 — İstanbul Yenikapı Kültür ve Eğlence Parkı Mimari Proje ve Çevre Düzenlemesi Yarışması
@@ -3601,6 +3655,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (27649): Şükrü Ünal
   - 4. Mansiyon (71284): Yakup Hazan
   - 5. Mansiyon (11133): Alpay Aşkun, P. İlgi Yüce Aşkun
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Hw2kKCHgCsA5Aij_ILnSQCXHRPa4fBok
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1985011 — Batıkent Gençlik ve Toplum Merkezi ile İslam Kültür Merkezi Ulusal Mimari Proje Yarışması
@@ -3615,6 +3670,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Ödül (56379): Aynur Gençata, Cengiz Gençata
   - 1. Mansiyon (15703): Edip Önder Us, Nuran Karaaslan, Merih Karaaslan
   - 2. Mansiyon (43970): Ergun Aksel (okuma belirsiz)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1I4YaVwYmBHlL7QP-kO42t2AAKgyYyBpx
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1985008 — Ankara Şehirlerarası Otobüs Terminali ve Çevre Düzenlemesi Proje Yarışması
@@ -3640,6 +3696,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (69867): Arif Nafiz Aköz, İsmail Erdoğmuş
   - 4. Mansiyon (36185): Ayşe Bayoğlu, Osman Ümit Sirel, Erkan Bıçak
   - 5. Mansiyon (21108): Jülide Dikmen, M. Nedim Dikmen
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/18V--E85lVd_eqAAL558rU7-x0BMIT8pT
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1985006 — Ankara Kenti Altınpark Düzenlemesi Proje Yarışması
@@ -3656,6 +3713,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - Mansiyon (12312): Ümit Asutay
   - Mansiyon (07549): Özkan Elgin
   - Mansiyon (None): Togrul Derves, M. Adnan Ohal, Kaya Aksel
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/18t6Ku9Zc36OZO_DNlx32uzCOHWDgD5Jo
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1985005 — Ankara Gölbaşı Polis Okulu Ek Tesisleri Mimari Proje Yarışması
@@ -3673,6 +3731,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (61285): Sirel (ad okunamadı), Sirel (ad okunamadı)
   - 4. Mansiyon (17186): Melih Baturalp, Ahmet Epikman
   - 5. Mansiyon (36353): Selçuk Uysal (okuma belirsiz)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1zt1nHGVaZneKvCUwe88yHwiA_qSZGEEt
 - _Not: Jüri Ocak–Şubat 1986'da toplandı._
 
 
@@ -3704,6 +3763,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 1. Satın Alma (52634): Mehmet Altuntaş, Ünal Tümer
   - 2. Satın Alma (42472): Çiçek Tuncer, Ebubekir Özmert
   - 3. Satın Alma (12679): İsmail Turhan Erdem (okuma belirsiz)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1sgiueAG1s1fOPR7jQC55OBXPy6-sXP_4
 - _Not: Jüri Şubat 1985'te toplandı._
 
 ### 1984022 — Yarının Yaşamı için Konut ve Çevresi Uluslararası Proje Yarışması
@@ -3737,6 +3797,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (18595): Sinan Atasoy, Saadettin Özdönmez
   - 4. Mansiyon (40025): Hasan Özbay, Tamer Başbuğ
   - 5. Mansiyon (24710): A. Sayıl Özmen, Jülide Dikmen, M. Nedim Dikmen, Haluk Özmen
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1yxK1do5H1Qh_9-YxjWIGhF5fZOtUINRh
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1984017 — Milli Güvenlik Kurulu Genel Sekreterliği Hizmet Binası
@@ -3772,6 +3833,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 5. Mansiyon (00001): Hüseyin Özcan Başeğmezler
   - Satın Alma (28484): Abdullah Çağıl, Özlen Çağıl
   - Satın Alma (18961): Selim Velioğlu, Ünlü Bilge
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1oDb5taLslzkAY5Dkx343XBGgMPA5L6gL
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1984014 — İzmir Basmane Turizm ve Ticaret Merkezi Proje Yarışması
@@ -3827,6 +3889,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 1. Mansiyon (42606): Haldun Erdoğan, Hasan Çelik
   - 2. Mansiyon (10230): Hayri Anamurluoğlu, Faruk Eşim, Murat Ünal, Bozkurt Gürsoytrak
   - 3. Mansiyon (18181): Abdullah Dutlu (okuma belirsiz)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1ww45HonbfgC3MwAJNkCml8zBZBcAXUm0
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1984006 — Çanakkale Gelibolu Yarımadası Kabatepe Sembolik Şehitliği Ulusal Proje Yarışması
@@ -3844,6 +3907,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (86315): Özgür Ecevit
   - 4. Mansiyon (53984/A): Erdal Kemahlıoğlu
   - 5. Mansiyon (13579/B): Nihat Gündüz, Rahmi Aksungur (heykeltıraş)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1Hy9IH_svq87kpS73yFNoLBhbYbzHsqLi
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1984004 — Aydın İkinci Hükümet Konağı Mimari Proje Yarışması
@@ -3861,6 +3925,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (42608): Hasan Çelik
   - 4. Mansiyon (20883): A. Suat Bakal
   - 5. Mansiyon (74144): Ömer Faruk Sade
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1ej6lyINmJBl4fy7_E3rfj06QY_SZEO2w
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1984002 — Adana Kültür ve Eğlence Vadisi Kentsel Tasarım Yarışması
@@ -3912,6 +3977,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (None): 
   - 4. Mansiyon (None): 
   - 5. Mansiyon (None): 
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1bA_Sgd0TqerqEn0kQ0ievDgRCsPMt_vE
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1983007 — Cumhurbaşkanlığı Hizmet Binası Mimari Proje Yarışması
@@ -3959,6 +4025,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (16343): Yusuf Dino
   - 4. Mansiyon (19877): Yalçın İleri
   - 5. Mansiyon (33585): Yıldırım Sağlıkova
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1mZSKivgExDgFewYuIdwUClIK5iouKbNU
 - _Not: Yer görmeye bizzat gitmeyen 2 davetlinin projelerinin, sıralamadan sonra yarışma dışı bırakılmasına 4-1 karar verildi (karşı oy Sezar Aygen); tutanakta hangileri olduğu belirtilmiyor._
 
 ### 1981006 — Gecekondu Önleme Bölgeleri ve Geri Kalmış Yörelerde Kiralık Konut
@@ -4059,6 +4126,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 2. aşamaya kalan (13349): Mehmet Aksoy (heykeltıraş), Canan Erselçuk
   - 2. aşamaya kalan (53820): Ali Teoman Germaner (heykeltıraş), Yalçın Gültekin
   - 2. aşamaya kalan (81822): Tamer Başoğlu (heykeltıraş)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1sDHrafIOhLKxroEgqRwC_J5wheguFXX6
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 ### 1978003 — Bayındırlık Bakanlığı Genel Müdürlükleri Binaları Mimari Proje Yarışması
@@ -4075,6 +4143,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 3. Mansiyon (None): 
   - 4. Mansiyon (None): 
   - 5. Mansiyon (None): 
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/15P0qSbL-BAPZqQddfJl0zXiQ6BvPO541
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 
@@ -4095,6 +4164,7 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - Mansiyon (20178): Cafer Bozkurt, H. Haydar Karabey (?)
   - Mansiyon (17069): M. Aslan Karaali, İhsan Yurdaöver, Necmettin Kasımoğlu
   - Mansiyon (11111): İrem Acaroğlu, Suavi Akansel, Ercan Acaroğlu (?)
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1rj3o0z1mgZ3gqCBNcClZ5W3z9t_E19n8
 - _Not: Kısa kayıt: ad klasör adından; şartname okunmadı._
 
 
@@ -4126,4 +4196,5 @@ Toplam işlenen yarışma: **351** · Sonucu arşivde olan: **98**
   - 1. Mansiyon (27173): Faruk Akça, M. Cemal Bolgil
   - 2. Mansiyon (12124): İsmet Elker, Cüneyt Elker
   - 3. Mansiyon (17131): Somer Ural, Yusuf Özkarakoç, S. Mete Ünügür
+- **Paylaşım klasörü:** https://drive.google.com/drive/folders/1nQHUrfvv4xuJzgeqN9663FFMfDj2e2ya
 - _Not: 3, 10, 11, 12 no'lu projeler eksikler nedeniyle yarışma dışı._
