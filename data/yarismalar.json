@@ -13109,14 +13109,51 @@
   "idare": "Şehitkamil Belediyesi",
   "tur": null,
   "yer": "Gaziantep, Şehitkamil",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2016-03-21",
+   "soru_son": "2016-04-13",
+   "cevap_ilan": "2016-04-18",
+   "sartname_son": "2016-06-13",
+   "teslim": "2016-06-14",
+   "juri": "2016-06-29"
+  },
+  "juri": {
+   "danisman": [
+    "M. Rıdvan Fadıloğlu (Şehitkâmil Belediye Başkanı)",
+    "Tamer Yılmaz (Hasan Kalyoncu Üniv. Rektörü, Prof. Dr.)",
+    "Deniz Köken (Gaziantep BB Genel Sekreteri)",
+    "B. Sıtkı Severoğlu (Mimar)",
+    "M. Murat Özgüler (İnşaat Mühendisi, Başkan Yardımcısı)"
+   ],
+   "asli": [
+    "Celal Abdi Güzer (Mimar, Prof. Dr., Jüri Başkanı)",
+    "Ercan Çoban (Mimar)",
+    "Faruk Eşim (Mimar)",
+    "E. Görün Arun (Prof. Dr., HKÜ Dekanı)",
+    "A. Muhtar Küçükkömürcü (Y. Mimar)"
+   ],
+   "yedek": [
+    "Serdar Uslubaş (Mimar)",
+    "A. Turan Köksal (Mimar, Yrd. Doç. Dr.)",
+    "Serkan Özatıcı (İnşaat Mühendisi)"
+   ],
+   "raportor": [
+    "Barış Beyaz (Mimar)",
+    "Aysun Kaleoğlu (Y. Mimar)"
+   ]
+  },
+  "oduller": {
+   "1": "50.000 TL",
+   "2": "40.000 TL",
+   "3": "30.000 TL",
+   "mansiyon": "5 x 10.000 TL",
+   "satin_alma": "Toplam 20.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "0B3fZgOL--WoENXlJVXJOYnM4VWs"
+   "sartname": "2016010_1_yarisma_sartnamesi.pdf (1eKAjLdWNC1eB46BSBopnj-S0RpS3LOWk)"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli. Ad v3 sitesindeki 2016010 kaydından. 4_tutanak klasöründe dosya listelenemedi.",
   "belgeler": []
@@ -13129,14 +13166,51 @@
   "idare": null,
   "tur": null,
   "yer": "Kırşehir",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2016-03-18",
+   "soru_son": "2016-04-25",
+   "cevap_ilan": "2016-04-29",
+   "teslim": "2016-07-18",
+   "kargo_son": "2016-07-20",
+   "juri": "2016-07-23",
+   "kolokyum_odul": "2016-07-30"
+  },
+  "juri": {
+   "danisman": [
+    "Yaşar Bahçeci (Kırşehir Belediye Başkanı)",
+    "Levent Polat (İmar Müdürü)",
+    "Şirvan Çelebi Babaoğlu (Başkan Danışmanı)",
+    "Belemir Dalokay (Peyzaj Mimarı)",
+    "Ömer Yılmaz (Mimar)"
+   ],
+   "asli": [
+    "Can Çinici (Mimar)",
+    "Orçun Ersan (Mimar)",
+    "Celal Abdi Güzer (Mimar, Jüri Başkanı)",
+    "Meral Özdengiz Başak (Mimar)",
+    "Mimar Sinan Gömcü (İnşaat Mühendisi)"
+   ],
+   "yedek": [
+    "Burak Pelenk (Mimar)",
+    "Onur Özkoç (Mimar)",
+    "Fatih Kaya (İnşaat Mühendisi)"
+   ],
+   "raportor": [
+    "Behice Merve Altuntaş (Mimar)",
+    "Ahmet Temel (Mimar)"
+   ]
+  },
+  "oduller": {
+   "1": "30.000 TL",
+   "2": "20.000 TL",
+   "3": "15.000 TL",
+   "mansiyon": "5 x 8.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "0B3fZgOL--WoESFlITzZ2Ym9EWms"
+   "sartname": "2016009_1_201609_sartname.pdf (1BFvTVjp9H78IRwAA1MpgIQzZCvVBU1LG)"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
   "belgeler": []
@@ -13405,14 +13479,61 @@
   "idare": "Lüleburgaz Belediyesi",
   "tur": null,
   "yer": "Kırklareli, Lüleburgaz",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2016-01-22",
+   "soru_son": "2016-02-09",
+   "cevap_ilan": "2016-02-13",
+   "teslim_1asama": "2016-03-24",
+   "juri_1asama": "2016-03-30",
+   "sonuc_1asama": "2016-04-04",
+   "soru_son_2asama": "2016-04-14",
+   "cevap_2asama": "2016-04-18",
+   "teslim": "2016-05-17",
+   "juri": "2016-05-23",
+   "sonuc_ilan": "2016-05-27",
+   "sergi": "2016-05-30",
+   "kolokyum_odul": "2016-06-04"
+  },
+  "juri": {
+   "danisman": [
+    "Emin Halebak (Lüleburgaz Belediye Başkanı)",
+    "Kevser Özkan (Başkan Yardımcısı)",
+    "Rasim Aslan (Başkan Yardımcısı)",
+    "Necmi İnci (Başkan Yardımcısı)",
+    "Gökhan Kaya Atay (Plan Proje Müdürü)"
+   ],
+   "asli": [
+    "Hüseyin Sinan Omacan (Y. Mimar, Jüri Başkanı)",
+    "Ali Cengizkan (Mimar, Prof. Dr.)",
+    "Feride Önal (Mimar, Doç. Dr.)",
+    "Yakup Hazan (Y. Mimar, Restorasyon Uzmanı)",
+    "Deniz Dokgöz (Mimar, Doç. Dr.)",
+    "A. Yeşim Çağlayan (Peyzaj Mimarı, Yrd. Doç. Dr.)",
+    "Erdinç Keskin (İnşaat Mühendisi, Yrd. Doç. Dr.)"
+   ],
+   "yedek": [
+    "Ozan Öztepe (Y. Mimar)",
+    "Yıldırım Gigi (Y. Mimar)",
+    "Murat Özyavuz (Peyzaj Mimarı, Doç. Dr.)",
+    "Saadet Gökçe Gök (İnşaat Yüksek Mühendisi)"
+   ],
+   "raportor": [
+    "Zeynep Tüfekçioğlu (Endüstri Mühendisi)",
+    "Burcu Bağcı (Mimar)",
+    "Gizem Pilavcı (Mimar)"
+   ]
+  },
+  "oduller": {
+   "1": "60.000 TL",
+   "2": "50.000 TL",
+   "3": "40.000 TL",
+   "mansiyon": "3 x 30.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "0B3fZgOL--WoEQU1YUXc5ZUl3dlE",
+   "sartname": "2016005_1_201605_Sartname.pdf (1fT56bDG7ntee8IlTkkqknEUtQzELr8U4)",
    "asama1_tutanak_raporlar": "0B3fZgOL--WoEamZWS2dJZmhydjg",
    "katilim_tutanagi": "0B3fZgOL--WoEdzRtRnZDQzZySEk"
   },
@@ -13603,14 +13724,64 @@
   "idare": null,
   "tur": null,
   "yer": "Sivas, Kızılırmak",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "onsecim_ilan": "2016-01-15",
+   "onsecim_basvuru_son": "2016-02-22",
+   "ilan": "2016-03-04",
+   "yer_gorme": "2016-03-26",
+   "soru_son": "2016-04-08",
+   "cevap_ilan": "2016-04-15",
+   "teslim": "2016-07-19",
+   "kargo_son": "2016-07-22",
+   "juri": "2016-07-29",
+   "sonuc_ilan": "2016-08-02"
+  },
+  "juri": {
+   "danisman": [
+    "Sami Aydın (Sivas Belediye Başkanı, Mimar)",
+    "Kazım Özgan (Başkan Yardımcısı, Mimar)",
+    "Osman Yıldırım (STSO Başkanı)",
+    "Meltem Sarıoğlu Cebeci (Çevre Mühendisi, Prof. Dr.)",
+    "Kenan Çelik (İnşaat Mühendisi)",
+    "Serdar İnce (Mimar)",
+    "Ozan Önder Özener (Y. Mimar, Yrd. Doç. Dr.)"
+   ],
+   "asli": [
+    "İbrahim Alp (Şehir Plancısı)",
+    "Ferhat Hacıalibeyoğlu (Y. Mimar, Yrd. Doç. Dr.)",
+    "Nilgül Karadeniz (Y. Peyzaj Mimarı, Prof. Dr.)",
+    "Nurbin Paker (Y. Mimar, Doç. Dr.)",
+    "Mustafa Halim Perçin (Y. Peyzaj Mimarı, Prof. Dr., Jüri Başkanı)",
+    "Mehmet Nazım Özer (Y. Şehir Plancısı)",
+    "Uğur Tuztaşı (Y. Mimar, Yrd. Doç. Dr.)"
+   ],
+   "yedek": [
+    "İlker Atmaca (Y. Şehir Plancısı)",
+    "Koray Özcan (Y. Şehir Plancısı, Doç. Dr.)",
+    "Ayşe Özdemir (Y. Peyzaj Mimarı, Yrd. Doç. Dr.)",
+    "Mehmet Uysal (Y. Mimar, Doç. Dr.)"
+   ],
+   "raportor": [
+    "Emre Akın (İnşaat Mühendisi)",
+    "Ertuğrul Karakaş (İnşaat Mühendisi)"
+   ],
+   "raportor_yardimcisi": [
+    "Ömer Faruk Bulut (Mimar)",
+    "Muhammet Kuşçu (İnşaat Mühendisi)",
+    "Hamit Tüylü (Harita Mühendisi)"
+   ]
+  },
+  "oduller": {
+   "1": "120.000 TL",
+   "2": "90.000 TL",
+   "3": "70.000 TL",
+   "mansiyon": "5 x 40.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "0B3fZgOL--WoET1gzX2JRdGlTRkk"
+   "sartname": "2016002_1_201602_Sartname.pdf (1a5PJkonnwsSxBcRy5QWuO-74FcvMzOpV)"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
   "belgeler": []
@@ -13623,14 +13794,56 @@
   "idare": null,
   "tur": null,
   "yer": "Sivas",
-  "takvim": {},
-  "juri": {},
-  "oduller": {},
+  "takvim": {
+   "ilan": "2016-01-04",
+   "soru_son": "2016-01-22",
+   "cevap_ilan": "2016-01-25",
+   "teslim": "2016-03-08",
+   "kargo_son": "2016-03-11",
+   "juri": "2016-03-18"
+  },
+  "juri": {
+   "danisman": [
+    "Sami Aydın (Sivas Belediye Başkanı, Mimar)",
+    "Kazım Özgan (Başkan Yardımcısı, Mimar)",
+    "Abdurrahim Ceyhan (Başkan Yardımcısı, İnşaat Mühendisi)",
+    "Necmettin Güneş (İnşaat Y. Mühendisi, Yrd. Doç. Dr.)",
+    "Kenan Çelik (İnşaat Mühendisi)"
+   ],
+   "asli": [
+    "A. Tamer Başbuğ",
+    "Arda İnceoğlu",
+    "Ozan Önder Özener",
+    "Uğur Tuztaşı",
+    "Mustafa Adnan Öğüt"
+   ],
+   "yedek": [
+    "Yenal Akgün",
+    "M. Ziya İmren",
+    "E. Murat Tonus"
+   ],
+   "raportor": [
+    "Emre Akın",
+    "Ertuğrul Karakaş"
+   ],
+   "raportor_yardimcisi": [
+    "Ömer Faruk Bulut (Mimar)",
+    "Muhammet Kuşçu (İnşaat Mühendisi)",
+    "Hamit Tüylü (Harita Mühendisi)"
+   ]
+  },
+  "oduller": {
+   "1": "75.000 TL",
+   "2": "50.000 TL",
+   "3": "30.000 TL",
+   "mansiyon": "3 x 15.000 TL",
+   "satin_alma": "Toplam 25.000 TL"
+  },
   "katilim": null,
   "kazananlar": null,
   "kazananlar_notu": null,
   "kaynak": {
-   "sartname": "0B3fZgOL--WoETTFmNzFDZy1iaUk"
+   "sartname": "2016001_1_kopru_sartname.pdf (1ADe-5BGWzVa13n9afSXonX6KCDvcmGpr); jüri unvan sütunları PDF'te ayrık, unvanlar eklenmedi"
   },
   "notlar": "Kısa kayıt: arşivde sonuç/kimlik tutanağı bulunamadı; ad klasör adından, şartnameden teyit edilmeli.",
   "belgeler": []
