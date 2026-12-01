@@ -107,3 +107,14 @@ Kaynak: Drive › yarismaylayap › __arsiv (on yıl › yıl › YYYYNNN_isim)
 - Sonuçlu: 1973008 (5 ödül + 3 mansiyon + 6 satın alma, adlar tam — jüri raporu metin katmanlı), 1977002 (derece–sıra–rumuz kesin; 1.-3. Ödül adları OCR'da yok), 1978003 (yalnız derece–sıra no), 1978007 (yalnız 1. aşama: 10 eşdeğer yapıt; ad–sıra eşlemesi tahmini; 2. aşama sonucu yok).
 - 1976001: `Bildiriler_ve_tutanaklar.pdf` yalnız görüntü → OCR gerekli. 1979004: sonuç belgesi yok (şartname, ihtiyaç programı, soru-cevap var).
 - Klasörlerde çok sayıda taranmış JPG sayfa var (şartname/jüri raporu sayfaları); okunmadı.
+
+
+## Paylaşım klasörleri + şartnameler (2026-12-01 devamı)
+
+- 1970–1999 arası kazananı olan 51 yarışmanın paylaşım klasörü açıldı (<yıl>/<kod_klasor>/4_tutanak veya 3_rapor) ve 54 tutanak/rapor kopyalandı. Bu yılların kazananı olmayan yarışmaları ile 2011/2012 hâlâ paylaşım klasörsüz.
+- 2013–2018: bazı kayıtlar yıl klasörüne düz bağlı (ör. 2017 kayıtlarının hepsi yıl klasörü 1PAf-MSNe_hA5u1Lniv8FSV-m4BXHDWph); alt klasörlü yeniden düzen yapılmadı.
+- __arsiv/Sartnameler/2010_2019 (1GVL_nJdbzEFqhMajlWt934HsWpZkaUYL): 378 dosya, 88 yarışma koduyla dosya adından eşleşti; eşleşmeyen dosya yok. Sartnameler kökündeki diğer alt klasörler (2010 öncesi) listelenmedi.
+- 2016004 şartnamesi taranmış görüntü (metin yok) → OCR gerekli. 2017013 şartnamesi 10 MB üstü, indirilemedi. 2017016 şartnamesi taslak (tarih/ödül 'belirlenecek').
+- Şartnamesi bulunan ama takvim/jüri/ödülü henüz doldurulmamış: 2010002, 2011001, 2011002, 2012006, 2012016, 2013001, 2013003, 2013004, 2013005, 2013011, 2013013, 2013016, 2013017, 2013018, 2013025, 2014001, 2014005, 2014009, 2014011, 2014015, 2014016, 2014017, 2014018, 2014019, 2015002, 2015003, 2015004, 2015005, 2015006, 2015007, 2015008, 2015009, 2015010, 2015011, 2015012, 2015013, 2015015, 2015016, 2015017, 2015019, 2015021, 2015023, 2016003, 2016004, 2016008, 2016011, 2016012, 2016013, 2016014, 2016015, 2016016, 2016017, 2017001, 2017009, 2017013, 2017016
+- 2010–2019'da takvim/jüri/ödülü eksik olup Sartnameler'de dosyası olmayan: 2010010, 2011009, 2011014, 2011022, 2012003, 2012008, 2012015, 2013002, 2013009, 2013014, 2013019, 2013021, 2014003, 2014004, 2014007, 2014010, 2014014, 2015001, 2015014, 2015018, 2015020, 2015022, 2016006, 2016007, 2016018, 2016019, 2017004, 2017006, 2017007, 2017008, 2017010, 2017014, 2018008
+- Şartname kopyaları: 2016003–2019 arası çoğunun 1_sartname kopyası zaten vardı; 2016 öncesinin paylaşım klasörü olmadığından kopyalanmadı.
